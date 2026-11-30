@@ -54,7 +54,8 @@ model each 'local:alessio.bulckaen:esa.aries.sandbox:MachineLearning-IUCNGET-EXT
 	as MachineLearningRegion named machine_learning_areas_computed;
 	
 model each 'local:alessio.bulckaen:esa.aries.sandbox:MachineLearning-EUNIS2021plus-EXTENT-V320_items_completed'	
-	as MachineLearningRegion named machine_learning_eunis_areas_computed;
+	as MachineLearningRegion named machine_learning_eunis_areas_computed
+	over space(urn = 'local:srwohl:im.data.global:im-data-global-landcover_corine_extent');
 
 /**************
  *** MODELS ***
