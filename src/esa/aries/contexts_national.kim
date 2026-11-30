@@ -66,6 +66,7 @@ model each 'local:alessio.bulckaen:esa.aries.sandbox:MachineLearning-EUNIS2021pl
     esa.aries.contexts_national:NonComputedRuleBasedPriorityArea : (205,92,92)
 }, opacity = 0.75)	
 model type of esa.aries.contexts_national:RuleBasedClassification
+	named type_of_rule_based_classification
     observing
         distance to PriorityArea    		named priority_dist,
         distance to RuleBasedRegion 		named rb_dist
@@ -82,6 +83,7 @@ model type of esa.aries.contexts_national:RuleBasedClassification
     esa.aries.contexts_national:NonComputedMachineLearningPriorityArea : (232,97,0)
 }, opacity = 0.75)	
 model type of esa.aries.contexts_national:MachineLearningClassification
+	named type_of_machine_learning_classification
     observing
         distance to PriorityArea    		named priority_dist,
         distance to MachineLearningRegion 	named ml_dist

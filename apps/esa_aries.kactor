@@ -113,6 +113,12 @@ action main:
 
 /////////////////////////
 		(
+			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Cameroon simplified" #cm_nat): (
+				disable_ctxs("esa.aries.contexts_national.cameroon_2024","Cameroon simplified")
+				activate_national
+			)
+			separator(:empty)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("Cameroon: Guider - Mayo-Oulo CM-v2-01" #cm_v2_01): (
 				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm1_guider_mayo_oulo","Cameroon: CM-v2-01")
@@ -1151,9 +1157,13 @@ action main:
 				activate_noneu
 			)
 		) :name "Vietnam" #vietnam	
-
-
 	) :shelf #contexts
+	(
+		checkbutton("Cameroon" #nat_ca): (
+			disable_ctxs("esa.aries.contexts_national.cameroon_2024","Cameroon")
+			activate_nat_noneu		
+		)
+	) :shelf #countrylevel_contexts
 
 	(	
 			separator("Query Ecosystem Types according to:" :iconname "sprout-outline" )
@@ -1247,6 +1257,14 @@ action main:
 					)										
 					hybrid.disable					
 				) :hidden #eu_obs
+				(
+					checkbutton("Computed Rule-based tiles") : (
+						submit(esa.aries.contexts_national.type_of_rule_based_classification)
+					)
+					checkbutton("Computed Machine Learning tiles"): (
+						submit(esa.aries.contexts_national.type_of_machine_learning_classification)
+					)
+				) :hidden #nat_non_eu_obs
 	) :hidden #queries
 	(
 			label(context_label width="100%" :info #header_label)
@@ -1264,6 +1282,12 @@ action main:
 		label("Use the links below to check if your tile is already computed or currently generating: " width="100%" fsize="0.95em" :left)
 		button("EUNIS (Machine Learning)"): website_eunis_ml
 	):hidden #eu_computation_links
+	(
+		label("Which result are you interested in?" width="100%" fsize="0.95em" :left)
+		checkbutton("Rule-Based"): submit(esa.aries.contexts_national.type_of_rule_based_classification)	
+		checkbutton("Machine Learning"): submit(esa.aries.contexts_national.type_of_machine_learning_classification)	
+
+	)
 	
 		
 	action activate_noneu: (
@@ -1278,6 +1302,10 @@ action main:
 //	    noneu_computation_links.hide    
 		eu_obs.show
 		eu_computation_links.show
+	)
+	
+	action activate_national: (
+		national_obs.show
 	)
 
 	action disable_ctxs(context_name, context_label): (
