@@ -186,6 +186,11 @@ action main:
 
 			
 		(	
+			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Colombia simplified" #co_nat): (
+				disable_ctxs("esa.aries.contexts_national.colombia_2024","Colombia simplified")
+				activate_national
+			)			
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("Colombia: Nechí, Bajo Cauca, Antioquia - CO_v2_01" #co_v2_01): (
 				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co1","Colombia: Nechí, Bajo Cauca, Antioquia - CO_v2_01")
@@ -324,6 +329,11 @@ action main:
 		) :name "Colombia" #colombia
 		
 		(		
+			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Czech Republic simplified" #cz_nat): (
+				disable_ctxs("esa.aries.contexts_national.czechrepublic_2024","Czech Republic simplified")
+				activate_national
+			)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
 			
 //			checkbutton("CZ_v2_01 " #cz_v2_01): (
@@ -416,6 +426,11 @@ action main:
 		) :name "Czech Republic" #czec
 
 		(		
+			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Georgia simplified" #gg_nat): (
+				disable_ctxs("esa.aries.contexts_national.georgia_2024","Georgia simplified")
+				activate_national
+			)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("GG_v2_01" #gg_v2_01): (
 				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg1","Georgia: GG_v2_01")
@@ -505,6 +520,11 @@ action main:
 			)
 		) :name "Georgia" #georgia		
 		(		
+			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Greece simplified" #gr_nat): (
+				disable_ctxs("esa.aries.contexts_national.greece_2024","Greece simplified")
+				activate_national
+			)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("GR_v2_01 " #gr_v2_01): (
 				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr1","Greece: GR_v2_01")
@@ -595,6 +615,11 @@ action main:
 		) :name "Greece" #greece			
 
 		(	
+//			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
+//			checkbutton("Norway simplified" #no_nat): (
+//				disable_ctxs("esa.aries.contexts_national.norway_2024","Norway simplified")
+//				activate_national
+//			)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("NO_v2_01 " #no_v2_01): (
 				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no1","Norway: NO_v2_01")
@@ -700,6 +725,11 @@ action main:
 			)					
 		) :name "Norway" #norway
 		(
+			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Philippines simplified" #pl_nat): (
+				disable_ctxs("esa.aries.contexts_national.philippines_2024","Philippines simplified")
+				activate_national
+			)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("PL_v2_01" #pl_v2_01): (
 				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl1","Philippines: PL_v2_01")
@@ -797,6 +827,11 @@ action main:
 //			)
 		) :name "Philippines" #philippines		
 		(
+			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Slovakia simplified" #sl_nat): (
+				disable_ctxs("esa.aries.contexts_national.slovakia_2024","Slovakia simplified")
+				activate_national
+			)
 			checkbutton("SL_v2_01" #sl_v2_01): (
 				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl1","Slovakia: SL_v2_01")
 				activate_eu
@@ -879,6 +914,11 @@ action main:
 			)
 		) :name "Slovakia" #slovakia					
 		(
+			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("South Africa simplified" #sa_nat): (
+				disable_ctxs("esa.aries.contexts_national.southafrica_2024","South Africa simplified")
+				activate_national
+			)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("SA_v2_01" #sa_v2_01): (
 				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa1","South Africa: SA_v2_01")
@@ -976,6 +1016,11 @@ action main:
 //			)
 		) :name "South Africa" #sa
 		(
+			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Uganda simplified" #ug_nat): (
+				disable_ctxs("esa.aries.contexts_national.uganda_2024","Uganda simplified")
+				activate_national
+			)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("UG_v2_01" #ug_v2_01): (
 				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug1","Uganda: UG_v2_01")
@@ -1065,6 +1110,11 @@ action main:
 			)	
 		) :name "Uganda" #uganda
 		(	
+			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Vietnam simplified" #vn_nat): (
+				disable_ctxs("esa.aries.contexts_national.vietnam_2024","Vietnam simplified")
+				activate_national
+			)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)		
 			checkbutton("VN_v2_01" #vn_v2_01): (
 				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn1","Vietnam: VN_v2_01")
@@ -1158,13 +1208,6 @@ action main:
 			)
 		) :name "Vietnam" #vietnam	
 	) :shelf #contexts
-	(
-		checkbutton("Cameroon" #nat_ca): (
-			disable_ctxs("esa.aries.contexts_national.cameroon_2024","Cameroon")
-			activate_nat_noneu		
-		)
-	) :shelf #countrylevel_contexts
-
 	(	
 			separator("Query Ecosystem Types according to:" :iconname "sprout-outline" )
 			(
@@ -1286,8 +1329,7 @@ action main:
 		label("Which result are you interested in?" width="100%" fsize="0.95em" :left)
 		checkbutton("Rule-Based"): submit(esa.aries.contexts_national.type_of_rule_based_classification)	
 		checkbutton("Machine Learning"): submit(esa.aries.contexts_national.type_of_machine_learning_classification)	
-
-	)
+	):hidden #national_queries
 	
 		
 	action activate_noneu: (
@@ -1306,6 +1348,7 @@ action main:
 	
 	action activate_national: (
 		national_obs.show
+		national_queries.show
 	)
 
 	action disable_ctxs(context_name, context_label): (
