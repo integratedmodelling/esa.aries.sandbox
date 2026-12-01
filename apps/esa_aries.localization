@@ -8,6 +8,7 @@
     "ML_RESULTS" : "Machine Learning (ML) results",
     "RB_RESULTS" : "Rule-based (RB) results",
     "HM_RESULTS" : "Hybrid Modelling (HM) results",
-    "REF_DATA" : "Reference data"
+    "REF_DATA" : "Reference data",
+    "NATIONAL_CONTEXTS" : "Context at national scale to check computed tiles"
   }
 }
