@@ -114,8 +114,8 @@ action main:
 /////////////////////////
 		(
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
-			checkbutton("Cameroon simplified" #cm_nat): (
-				disable_ctxs("esa.aries.contexts_national.cameroon_2024","Cameroon simplified")
+			checkbutton("Cameroon overview" #cm_nat): (
+				disable_ctxs("esa.aries.contexts_national.cameroon_2024","Cameroon overview")
 				activate_national
 			)
 			separator(:empty)
@@ -187,8 +187,8 @@ action main:
 			
 		(	
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
-			checkbutton("Colombia simplified" #co_nat): (
-				disable_ctxs("esa.aries.contexts_national.colombia_2024","Colombia simplified")
+			checkbutton("Colombia overview" #co_nat): (
+				disable_ctxs("esa.aries.contexts_national.colombia_2024","Colombia overview")
 				activate_national
 			)			
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
@@ -330,8 +330,8 @@ action main:
 		
 		(		
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
-			checkbutton("Czech Republic simplified" #cz_nat): (
-				disable_ctxs("esa.aries.contexts_national.czechrepublic_2024","Czech Republic simplified")
+			checkbutton("Czech Republic overview" #cz_nat): (
+				disable_ctxs("esa.aries.contexts_national.czechrepublic_2024","Czech Republic overview")
 				activate_national
 			)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
@@ -427,8 +427,8 @@ action main:
 
 		(		
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
-			checkbutton("Georgia simplified" #gg_nat): (
-				disable_ctxs("esa.aries.contexts_national.georgia_2024","Georgia simplified")
+			checkbutton("Georgia overview" #gg_nat): (
+				disable_ctxs("esa.aries.contexts_national.georgia_2024","Georgia overview")
 				activate_national
 			)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
@@ -521,8 +521,8 @@ action main:
 		) :name "Georgia" #georgia		
 		(		
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
-			checkbutton("Greece simplified" #gr_nat): (
-				disable_ctxs("esa.aries.contexts_national.greece_2024","Greece simplified")
+			checkbutton("Greece overview" #gr_nat): (
+				disable_ctxs("esa.aries.contexts_national.greece_2024","Greece overview")
 				activate_national
 			)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
@@ -616,8 +616,8 @@ action main:
 
 		(	
 //			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
-//			checkbutton("Norway simplified" #no_nat): (
-//				disable_ctxs("esa.aries.contexts_national.norway_2024","Norway simplified")
+//			checkbutton("Norway overview" #no_nat): (
+//				disable_ctxs("esa.aries.contexts_national.norway_2024","Norway overview")
 //				activate_national
 //			)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
@@ -726,8 +726,8 @@ action main:
 		) :name "Norway" #norway
 		(
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
-			checkbutton("Philippines simplified" #pl_nat): (
-				disable_ctxs("esa.aries.contexts_national.philippines_2024","Philippines simplified")
+			checkbutton("Philippines overview" #pl_nat): (
+				disable_ctxs("esa.aries.contexts_national.philippines_2024","Philippines overview")
 				activate_national
 			)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
@@ -828,8 +828,8 @@ action main:
 		) :name "Philippines" #philippines		
 		(
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
-			checkbutton("Slovakia simplified" #sl_nat): (
-				disable_ctxs("esa.aries.contexts_national.slovakia_2024","Slovakia simplified")
+			checkbutton("Slovakia overview" #sl_nat): (
+				disable_ctxs("esa.aries.contexts_national.slovakia_2024","Slovakia overview")
 				activate_national
 			)
 			checkbutton("SL_v2_01" #sl_v2_01): (
@@ -915,8 +915,8 @@ action main:
 		) :name "Slovakia" #slovakia					
 		(
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
-			checkbutton("South Africa simplified" #sa_nat): (
-				disable_ctxs("esa.aries.contexts_national.southafrica_2024","South Africa simplified")
+			checkbutton("South Africa overview" #sa_nat): (
+				disable_ctxs("esa.aries.contexts_national.southafrica_2024","South Africa overview")
 				activate_national
 			)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
@@ -1017,8 +1017,8 @@ action main:
 		) :name "South Africa" #sa
 		(
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
-			checkbutton("Uganda simplified" #ug_nat): (
-				disable_ctxs("esa.aries.contexts_national.uganda_2024","Uganda simplified")
+			checkbutton("Uganda overview" #ug_nat): (
+				disable_ctxs("esa.aries.contexts_national.uganda_2024","Uganda overview")
 				activate_national
 			)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
@@ -1111,8 +1111,8 @@ action main:
 		) :name "Uganda" #uganda
 		(	
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
-			checkbutton("Vietnam simplified" #vn_nat): (
-				disable_ctxs("esa.aries.contexts_national.vietnam_2024","Vietnam simplified")
+			checkbutton("Vietnam overview" #vn_nat): (
+				disable_ctxs("esa.aries.contexts_national.vietnam_2024","Vietnam overview")
 				activate_national
 			)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)		
@@ -1329,6 +1329,12 @@ action main:
 		label("Which result are you interested in?" width="100%" fsize="0.95em" :left)
 		checkbutton("Rule-Based"): submit(esa.aries.contexts_national.type_of_rule_based_classification)	
 		checkbutton("Machine Learning"): submit(esa.aries.contexts_national.type_of_machine_learning_classification)	
+//		
+		separator(:empty)
+		label("Use the links below to download the results you are interested in, at national scale, as a project to open in QGIS: " width="100%" fsize="0.95em" :left)
+		button("Download"): qgis_download_norway
+//		 html("https://drive.google.com/file/d/1KLjCrXF-MUmFJVEuLJjvAeJQeTJHsoVC/view")
+//		
 	):hidden #national_queries
 	
 		
@@ -1382,3 +1388,7 @@ action website_iucnget_ml:
 @modal(width=1100, height=650, title="IUCN GET (Rule-based)")
 action website_iucnget_rb:
 	html("https://esa-weed-project.github.io/openeo_jobdb_viewer/#url=https%3A%2F%2Fcatalogue.weed.apex.esa.int%2Fcollections%2FRuleBased-EXTENT-V502-jobdb&refreshIntervalSeconds=30")
+@modal(width=1100, height=650, title="IUCN GET (Rule-based)")
+action qgis_download_norway:
+	html("https://drive.google.com/file/d/1KLjCrXF-MUmFJVEuLJjvAeJQeTJHsoVC/view?usp=drive_link")
+	
