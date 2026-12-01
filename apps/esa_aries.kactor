@@ -1332,7 +1332,7 @@ action main:
 //		
 		separator(:empty)
 		label("Use the links below to download the results you are interested in, at national scale, as a project to open in QGIS: " width="100%" fsize="0.95em" :left)
-		button("Download"): qgis_download_norway
+		button("Download"): qgis_download_all
 //		 html("https://drive.google.com/file/d/1KLjCrXF-MUmFJVEuLJjvAeJQeTJHsoVC/view")
 //		
 	):hidden #national_queries
@@ -1389,6 +1389,6 @@ action website_iucnget_ml:
 action website_iucnget_rb:
 	html("https://esa-weed-project.github.io/openeo_jobdb_viewer/#url=https%3A%2F%2Fcatalogue.weed.apex.esa.int%2Fcollections%2FRuleBased-EXTENT-V502-jobdb&refreshIntervalSeconds=30")
 @modal(width=1100, height=650, title="IUCN GET (Rule-based)")
-action qgis_download_norway:
-	html("https://drive.google.com/file/d/1KLjCrXF-MUmFJVEuLJjvAeJQeTJHsoVC/view?usp=drive_link")
+action qgis_download_all:
+	html("https://drive.google.com/drive/folders/1tMSXQmo4Hu3ZaA6Mf_anN1fGmIN9MOmX?usp=drive_link")
 	
