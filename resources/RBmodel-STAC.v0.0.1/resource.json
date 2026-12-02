@@ -1,0 +1,32 @@
+{
+  "urn" : "local:alessio.bulckaen:esa.aries.sandbox:RBmodel-STAC",
+  "version" : "0.0.1",
+  "adapterType" : "stac",
+  "localPath" : "esa.aries.sandbox/resources/RBmodel-STAC.v0.0.1",
+  "geometry" : "s2{bbox=[-179.9999886009931 179.99998860119308 20.127000000000002 81.947],proj=EPSG:4326}",
+  "projectName" : "esa.aries.sandbox",
+  "localName" : "RBmodel-STAC",
+  "type" : "OBJECT",
+  "resourceTimestamp" : 1796245314032,
+  "metadata" : {
+    "dc:comment" : "STAC catalog containing the information needed for the RB habitat mapping framework",
+    "dc:title" : "RB models for habitat mapping framework",
+    "dc:url" : "https://catalogue.weed.apex.esa.int/collections/RBmodel-STAC"
+  },
+  "parameters" : {
+    "collection" : "https://catalogue.weed.apex.esa.int/collections/RBmodel-STAC",
+    "band" : "0",
+    "collectionId" : "RBmodel-STAC"
+  },
+  "localPaths" : [ ],
+  "history" : [ ],
+  "notifications" : [ ],
+  "attributes" : [ ],
+  "spatialExtent" : null,
+  "dependencies" : null,
+  "outputs" : null,
+  "categorizables" : [ ],
+  "codelists" : [ ],
+  "availability" : null,
+  "exportFormats" : { }
+}
