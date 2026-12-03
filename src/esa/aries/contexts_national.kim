@@ -196,8 +196,7 @@ abstract attribute MachineLearningClassification
  *** RESOURCES ***
 ******************/
 
-//TODO:Create a resource with all priority areas 
-model each 'local:justus.muhando:esa.aries.sandbox:esa_weed_cameroon_validation_pa_20km_epsg32633'
+model each 'local:alessio.bulckaen:esa.aries.sandbox:esa_weed_cu_global_context_areas_epsg4326'
 	as esa.aries.contexts_national:PriorityArea;
 
 model each 'local:alessio.bulckaen:esa.aries.sandbox:RuleBased-V502_items_completed'
