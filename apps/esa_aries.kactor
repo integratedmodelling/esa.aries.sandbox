@@ -615,11 +615,11 @@ action main:
 		) :name "Greece" #greece			
 
 		(	
-//			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
-//			checkbutton("Norway overview" #no_nat): (
-//				disable_ctxs("esa.aries.contexts_national.norway_2024","Norway overview")
-//				activate_national
-//			)
+			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Norway overview" #no_nat): (
+				disable_ctxs("esa.aries.contexts_national.norway_2024","Norway overview")
+				activate_national
+			)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("NO_v2_01 " #no_v2_01): (
 				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no1","Norway: NO_v2_01")
@@ -832,6 +832,7 @@ action main:
 				disable_ctxs("esa.aries.contexts_national.slovakia_2024","Slovakia overview")
 				activate_national
 			)
+			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("SL_v2_01" #sl_v2_01): (
 				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl1","Slovakia: SL_v2_01")
 				activate_eu
