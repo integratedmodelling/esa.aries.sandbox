@@ -3,7 +3,7 @@ project private namespace esa.aries.contexts;
 /*
  * COLOMBIA
  */
-observe earth:Region named colombia_4326_30m_2024_co1
+observe earth:Region named colombia_4326_30m_2024_co1_nechi__bajo_cauca__antioquia
      over space(
      		shape = "EPSG:4326 POLYGON ((-74.63705770667165 7.960964798702609, -74.63689662931095 8.141871773271133, -74.81844737903323 8.141993552342004, -74.81852791974482 7.961083837775365, -74.63705770667165 7.960964798702609))",
      		grid = "30 m",
@@ -12,7 +12,7 @@ observe earth:Region named colombia_4326_30m_2024_co1
     	 	year = 2024
     	 );
 
-observe earth:Region named colombia_4326_30m_2024_co2
+observe earth:Region named colombia_4326_30m_2024_co2_nechi__bajo_cauca__antioquia
      over space(
      		shape = "EPSG:4326 POLYGON ((-74.63705770667165 7.960964798702609, -74.63689662931095 8.141871773271133, -74.81844737903323 8.141993552342004, -74.81852791974482 7.961083837775365, -74.63705770667165 7.960964798702609))",
      		grid = "30 m",
@@ -21,7 +21,7 @@ observe earth:Region named colombia_4326_30m_2024_co2
     	 	year = 2024
     	 );
 
-observe earth:Region named colombia_4326_30m_2024_co3
+observe earth:Region named colombia_4326_30m_2024_co3_san_jacinto_del_cauca__mojana
      over space(
      		shape = "EPSG:4326 POLYGON ((-74.63689662931095 8.141871773271133, -74.63673180952716 8.322777136134407, -74.81836496706067 8.322901657560594, -74.81844737903323 8.141993552342004, -74.63689662931095 8.141871773271133))",
      		grid = "30 m",
@@ -30,7 +30,7 @@ observe earth:Region named colombia_4326_30m_2024_co3
     	 	year = 2024
     	 );
 
-observe earth:Region named colombia_4326_30m_2024_co4
+observe earth:Region named colombia_4326_30m_2024_co4_cuatro_bocas__pinillos
      over space(
      		shape = "EPSG:4326 POLYGON ((-74.2727968900187 8.684062866367908, -74.27244473013808 8.864952187277275, -74.45432693824881 8.865261942261723, -74.45459107377087 8.684366205793744, -74.2727968900187 8.684062866367908))",
      		grid = "30 m",
@@ -39,7 +39,7 @@ observe earth:Region named colombia_4326_30m_2024_co4
     	 	year = 2024
     	 );
 
-observe earth:Region named colombia_4326_30m_2024_co5
+observe earth:Region named colombia_4326_30m_2024_co5_zipacon__cundinamarca
      over space(
      		shape = "EPSG:4326 POLYGON ((-74.27866541970394 4.704123461007182, -74.27847560652947 4.8850426018944075, -74.45885036041342 4.885212377454239, -74.45899272854533 4.704286921132404, -74.27866541970394 4.704123461007182))",
      		grid = "30 m",
@@ -48,7 +48,7 @@ observe earth:Region named colombia_4326_30m_2024_co5
     	 	year = 2024
     	 );
 
-observe earth:Region named colombia_4326_30m_2024_co6
+observe earth:Region named colombia_4326_30m_2024_co6_las_mercedes__la_apartada__cordoba
      over space(
      		shape = "EPSG:4326 POLYGON ((-75.18147208025518 7.961083837775365, -75.18155262096677 8.141993552342004, -75.36310337068906 8.141871773271133, -75.36294229332835 7.960964798702609, -75.18147208025518 7.961083837775365))",
      		grid = "30 m",
@@ -57,7 +57,7 @@ observe earth:Region named colombia_4326_30m_2024_co6
     	 	year = 2024
     	 );
 
-observe earth:Region named colombia_4326_30m_2024_co7
+observe earth:Region named colombia_4326_30m_2024_co7_sitionuevo__rap_caribe__magdalena
      over space(
      		shape = "EPSG:4326 POLYGON ((-74.4510443874645 10.854991649827516, -74.45071129953418 11.035864061005295, -74.63380428297484 11.036140681421536, -74.63402635111784 10.855263629594345, -74.4510443874645 10.854991649827516))",
      		grid = "30 m",
@@ -66,7 +66,7 @@ observe earth:Region named colombia_4326_30m_2024_co7
     	 	year = 2024
     	 );
 
-observe earth:Region named colombia_4326_30m_2024_co8
+observe earth:Region named colombia_4326_30m_2024_co8_magangue__mojana
      over space(
      		shape = "EPSG:4326 POLYGON ((-74.63585127600436 9.227278559408175, -74.6356638199212 9.408173523728724, -74.81783095872089 9.408314551906011, -74.81792468914534 9.227416829915857, -74.63585127600436 9.227278559408175))",
      		grid = "30 m",
@@ -75,7 +75,7 @@ observe earth:Region named colombia_4326_30m_2024_co8
     	 	year = 2024
     	 );
 
-observe earth:Region named colombia_4326_30m_2024_co9
+observe earth:Region named colombia_4326_30m_2024_co9_viota__rap_especial_central__cundinamarca
      over space(
      		shape = "EPSG:4326 POLYGON ((-74.45926117857468 4.342433218366825, -74.45912966566634 4.523360522796612, -74.63941676354305 4.523472776781888, -74.63950444244063 4.342540965470939, -74.45926117857468 4.342433218366825))",
      		grid = "30 m",
@@ -84,7 +84,7 @@ observe earth:Region named colombia_4326_30m_2024_co9
     	 	year = 2024
     	 );
     	 
-observe earth:Region named colombia_4326_30m_2024_co10
+observe earth:Region named colombia_4326_30m_2024_co10_san_antonio_del_tequendama__rap_especial_central__cundinamarca
      over space(
      		shape = "EPSG:4326 POLYGON ((-74.27884799195681 4.52320337498744, -74.27866541970394 4.704123461007182, -74.45899272854533 4.704286921132404, -74.45912966566634 4.523360522796612, -74.27884799195681 4.52320337498744))",
      		grid = "30 m",
@@ -93,7 +93,7 @@ observe earth:Region named colombia_4326_30m_2024_co10
     	 	year = 2024
     	 );
 
-observe earth:Region named colombia_4326_30m_2024_co11
+observe earth:Region named colombia_4326_30m_2024_co11_la_garrapata__caucasia__antioquia
      over space(
      		shape = "EPSG:4326 POLYGON ((-74.818683403537 7.599259719883851, -74.81860659325801 7.7801725486661, -75 7.780211316435186, -75 7.599297575821104, -74.818683403537 7.599259719883851))",
      		grid = "30 m",
@@ -102,7 +102,7 @@ observe earth:Region named colombia_4326_30m_2024_co11
     	 	year = 2024
     	 );
 
-observe earth:Region named colombia_4326_30m_2024_co12
+observe earth:Region named colombia_4326_30m_2024_co12_achi
      over space(
      		shape = "EPSG:4326 POLYGON ((-74.45484955756328 8.503468749230393, -74.45459107377087 8.684366205793744, -74.63639090920245 8.684582887631175, -74.63656323899798 8.503680852497212, -74.45484955756328 8.503468749230393))",
      		grid = "30 m",
@@ -111,7 +111,7 @@ observe earth:Region named colombia_4326_30m_2024_co12
     	 	year = 2024
     	 );
 
-observe earth:Region named colombia_4326_30m_2024_co13
+observe earth:Region named colombia_4326_30m_2024_co13_nechi__bajo_cauca__antioquia
      over space(
      		shape = "EPSG:4326 POLYGON ((-74.81860659325801 7.7801725486661, -74.81852791974482 7.961083837775365, -75 7.961123518125304, -75 7.780211316435186, -74.81860659325801 7.7801725486661))",
      		grid = "30 m",
@@ -120,7 +120,7 @@ observe earth:Region named colombia_4326_30m_2024_co13
     	 	year = 2024
     	 );
 
-observe earth:Region named colombia_4326_30m_2024_co14
+observe earth:Region named colombia_4326_30m_2024_co14_beltran__rap_especial_central__cundinamarca
      over space(
      		shape = "EPSG:4326 POLYGON ((-74.63941676354305 4.523472776781888, -74.63932546835191 4.704403684139504, -74.8196618289542 4.704473744253827, -74.81970747768295 4.523540131393249, -74.63941676354305 4.523472776781888))",
      		grid = "30 m",
@@ -129,7 +129,7 @@ observe earth:Region named colombia_4326_30m_2024_co14
     	 	year = 2024
     	 );
 
-observe earth:Region named colombia_4326_30m_2024_co15
+observe earth:Region named colombia_4326_30m_2024_co15_la_union__san_jorge__sucre
      over space(
      		shape = "EPSG:4326 POLYGON ((-75.18180548741232 8.68471290106149, -75.18189353853417 8.86561597006672, -75.36378518858024 8.86548320687615, -75.36360909079757 8.684582887631175, -75.18180548741232 8.68471290106149))",
      		grid = "30 m",
@@ -138,7 +138,7 @@ observe earth:Region named colombia_4326_30m_2024_co15
     	 	year = 2024
     	 );
 
-observe earth:Region named colombia_4326_30m_2024_co16
+observe earth:Region named colombia_4326_30m_2024_co16_la_ilusion__caucasia__antioquia
      over space(
      		shape = "EPSG:4326 POLYGON ((-75 7.961123518125304, -75 8.142034146040167, -75.18155262096677 8.141993552342004, -75.18147208025518 7.961083837775365, -75 7.961123518125304))",
      		grid = "30 m",
@@ -147,7 +147,7 @@ observe earth:Region named colombia_4326_30m_2024_co16
     	 	year = 2024
     	 );
 
-observe earth:Region named colombia_4326_30m_2024_co17
+observe earth:Region named colombia_4326_30m_2024_co17_san_jacinto_del_cauca__mojana
      over space(
      		shape = "EPSG:4326 POLYGON ((-74.45510240270589 8.322569607324864, -74.45484955756328 8.503468749230393, -74.63656323899798 8.503680852497212, -74.63673180952716 8.322777136134407, -74.45510240270589 8.322569607324864))",
      		grid = "30 m",
@@ -156,7 +156,7 @@ observe earth:Region named colombia_4326_30m_2024_co17
     	 	year = 2024
     	 );
 
-observe earth:Region named colombia_4326_30m_2024_co18
+observe earth:Region named colombia_4326_30m_2024_co18_sitionuevo__rap_caribe__magdalena
      over space(
      		shape = "EPSG:4326 POLYGON ((-74.63402635111784 10.855263629594345, -74.63380428297484 11.036140681421536, -74.81690116645126 11.036306659242815, -74.81701220337975 10.855426822928573, -74.63402635111784 10.855263629594345))",
      		grid = "30 m",
@@ -165,7 +165,7 @@ observe earth:Region named colombia_4326_30m_2024_co18
     	 	year = 2024
     	 );
 
-observe earth:Region named colombia_4326_30m_2024_co19
+observe earth:Region named colombia_4326_30m_2024_co19_santa_cruz_de_mompox__isla_de_mompos
      over space(
      		shape = "EPSG:4326 POLYGON ((-74.63603493672828 9.046381775641638, -74.63585127600436 9.227278559408175, -74.81792468914534 9.227416829915857, -74.81801652183911 9.046517291172576, -74.63603493672828 9.046381775641638))",
      		grid = "30 m",
@@ -174,7 +174,7 @@ observe earth:Region named colombia_4326_30m_2024_co19
     	 	year = 2024
     	 );
     	 
-observe earth:Region named colombia_4326_30m_2024_co20
+observe earth:Region named colombia_4326_30m_2024_co20_magangue__mojana
      over space(
      		shape = "EPSG:4326 POLYGON ((-74.45432693824881 8.865261942261723, -74.45405713761605 9.046155923950444, -74.63603493672828 9.046381775641638, -74.63621481141978 8.86548320687615, -74.45432693824881 8.865261942261723))",
      		grid = "30 m",
@@ -183,7 +183,7 @@ observe earth:Region named colombia_4326_30m_2024_co20
     	 	year = 2024
     	 );
 
-observe earth:Region named colombia_4326_30m_2024_co21
+observe earth:Region named colombia_4326_30m_2024_co21_caucasia__antioquia
      over space(
      		shape = "EPSG:4326 POLYGON ((-74.81852791974482 7.961083837775365, -74.81844737903323 8.141993552342004, -75 8.142034146040167, -75 7.961123518125304, -74.81852791974482 7.961083837775365))",
      		grid = "30 m",
@@ -201,7 +201,7 @@ observe earth:Region named colombia_4326_30m_2024_co22
     	 	year = 2024
     	 );
 
-observe earth:Region named colombia_4326_30m_2024_co23
+observe earth:Region named colombia_4326_30m_2024_co23_silvania__rap_especial_central__cundinamarca
      over space(
      		shape = "EPSG:4326 POLYGON ((-74.27902333235099 4.342282379877191, -74.27884799195681 4.52320337498744, -74.45912966566634 4.523360522796612, -74.45926117857468 4.342433218366825, -74.27902333235099 4.342282379877191))",
      		grid = "30 m",
@@ -210,7 +210,7 @@ observe earth:Region named colombia_4326_30m_2024_co23
     	 	year = 2024
     	 );
 
-observe earth:Region named colombia_4326_30m_2024_co24
+observe earth:Region named colombia_4326_30m_2024_co24_achi
      over space(
      		shape = "EPSG:4326 POLYGON ((-74.45459107377087 8.684366205793744, -74.45432693824881 8.865261942261723, -74.63621481141978 8.86548320687615, -74.63639090920245 8.684582887631175, -74.45459107377087 8.684366205793744))",
      		grid = "30 m",
@@ -344,121 +344,121 @@ observe earth:Region named colombia_4326_30m_2024_co24
 
 
 //Czech priority areas V4 (With validation points)
-observe earth:Region named czech_4326_10m_2024_cz1
+observe earth:Region named czech_4326_10m_2024_cz1_mistni_casti_ceskeho_brodu__central_bohemian_region
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_czech_validation_pa_20km_epsg4326#grid20id=33σVR42',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named czech_4326_10m_2024_cz2
+observe earth:Region named czech_4326_10m_2024_cz2_horni_stepanov__olomouc_region
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_czech_validation_pa_20km_epsg4326#grid20id=33σXQ14',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named czech_4326_10m_2024_cz3
+observe earth:Region named czech_4326_10m_2024_cz3_tesikov__olomouc_region
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_czech_validation_pa_20km_epsg4326#grid20id=33σXR30',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named czech_4326_10m_2024_cz4
+observe earth:Region named czech_4326_10m_2024_cz4_staatz__bezirk_mistelbach__lower_austria
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_czech_validation_pa_20km_epsg4326#grid20id=33σXP04',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named czech_4326_10m_2024_cz5
+observe earth:Region named czech_4326_10m_2024_cz5_bor_u_chroustovic__okres_chrudim__pardubice_region
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_czech_validation_pa_20km_epsg4326#grid20id=33σWR31',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named czech_4326_10m_2024_cz6
+observe earth:Region named czech_4326_10m_2024_cz6_beckov__okres_trutnov__hradec_kralove_region
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_czech_validation_pa_20km_epsg4326#grid20id=33σWS30',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named czech_4326_10m_2024_cz7
+observe earth:Region named czech_4326_10m_2024_cz7_strazovice__south_moravian_region
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_czech_validation_pa_20km_epsg4326#grid20id=33σXQ21',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named czech_4326_10m_2024_cz8
+observe earth:Region named czech_4326_10m_2024_cz8_stara__sokolov_district__karlovy_vary_region
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_czech_validation_pa_20km_epsg4326#grid20id=33σUR13',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named czech_4326_10m_2024_cz9
+observe earth:Region named czech_4326_10m_2024_cz9_rakovnik__okres_rakovnik
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_czech_validation_pa_20km_epsg4326#grid20id=33σVR02',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named czech_4326_10m_2024_cz10
+observe earth:Region named czech_4326_10m_2024_cz10_zelivec__central_bohemian_region
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_czech_validation_pa_20km_epsg4326#grid20id=33σVR31',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named czech_4326_10m_2024_cz11
+observe earth:Region named czech_4326_10m_2024_cz11_okres_karlovy_vary__karlovy_vary_region
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_czech_validation_pa_20km_epsg4326#grid20id=33σUR23',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named czech_4326_10m_2024_cz12
+observe earth:Region named czech_4326_10m_2024_cz12_szklarska_poreba__karkonosze_county__lower_silesian_voivodeship
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_czech_validation_pa_20km_epsg4326#grid20id=33σWS11',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named czech_4326_10m_2024_cz13
+observe earth:Region named czech_4326_10m_2024_cz13_zlin_region
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_czech_validation_pa_20km_epsg4326#grid20id=33σXQ41',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named czech_4326_10m_2024_cz14
+observe earth:Region named czech_4326_10m_2024_cz14_prague
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_czech_validation_pa_20km_epsg4326#grid20id=33σVR32',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named czech_4326_10m_2024_cz15
+observe earth:Region named czech_4326_10m_2024_cz15_jesenice__okres_rakovnik
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_czech_validation_pa_20km_epsg4326#grid20id=33σUR42',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named czech_4326_10m_2024_cz16
+observe earth:Region named czech_4326_10m_2024_cz16_kardasova_recice__south_bohemian_region
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_czech_validation_pa_20km_epsg4326#grid20id=33σVQ42',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named czech_4326_10m_2024_cz17
+observe earth:Region named czech_4326_10m_2024_cz17_masovice__south_moravian_region
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_czech_validation_pa_20km_epsg4326#grid20id=33σWQ30',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named czech_4326_10m_2024_cz18
+observe earth:Region named czech_4326_10m_2024_cz18_tman__okres_beroun
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_czech_validation_pa_20km_epsg4326#grid20id=33σVR11',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named czech_4326_10m_2024_cz19
+observe earth:Region named czech_4326_10m_2024_cz19_borotice__south_moravian_region
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_czech_validation_pa_20km_epsg4326#grid20id=33σWQ40',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named czech_4326_10m_2024_cz20
+observe earth:Region named czech_4326_10m_2024_cz20_prague__obvod_praha_6
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_czech_validation_pa_20km_epsg4326#grid20id=33σVR22',
     			grid="10 m",
                 projection= "EPSG:4326"),
@@ -466,121 +466,121 @@ observe earth:Region named czech_4326_10m_2024_cz20
 
 
 //Greece priority areas V4 (With validation points)
-observe earth:Region named greece_4326_10m_2024_gr1
+observe earth:Region named greece_4326_10m_2024_gr1_municipal_unit_of_tegea__arcadia_regional_unit__peloponnese_region
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_greece_validation_pa_20km_epsg4326#grid20id=34σFG12',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named greece_4326_10m_2024_gr2
+observe earth:Region named greece_4326_10m_2024_gr2_kefallonia_regional_unit__ionian_islands
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_greece_validation_pa_20km_epsg4326#grid20id=34σDH40',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named greece_4326_10m_2024_gr3
+observe earth:Region named greece_4326_10m_2024_gr3_rethymno_regional_unit__region_of_crete
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_greece_validation_pa_20km_epsg4326#grid20id=35πKV41',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named greece_4326_10m_2024_gr4
+observe earth:Region named greece_4326_10m_2024_gr4_florina_municipal_unit__florina_regional_unit__western_macedonia
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_greece_validation_pa_20km_epsg4326#grid20id=34σEL10',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named greece_4326_10m_2024_gr5
+observe earth:Region named greece_4326_10m_2024_gr5_nikos_kazantzakis_municipal_unit__heraklion_regional_unit__region_of_crete
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_greece_validation_pa_20km_epsg4326#grid20id=35πLU14',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named greece_4326_10m_2024_gr6
+observe earth:Region named greece_4326_10m_2024_gr6_gortyna_municipal_unit__heraklion_regional_unit__region_of_crete
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_greece_validation_pa_20km_epsg4326#grid20id=35πLU03',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named greece_4326_10m_2024_gr7
+observe earth:Region named greece_4326_10m_2024_gr7_souda__chania_regional_unit__region_of_crete
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_greece_validation_pa_20km_epsg4326#grid20id=35πKV11',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named greece_4326_10m_2024_gr8
+observe earth:Region named greece_4326_10m_2024_gr8_lagyna__thessaloniki_regional_unit__central_macedonia
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_greece_validation_pa_20km_epsg4326#grid20id=34σFL30',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named greece_4326_10m_2024_gr9
+observe earth:Region named greece_4326_10m_2024_gr9_chania_regional_unit__region_of_crete
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_greece_validation_pa_20km_epsg4326#grid20id=34πGE12',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named greece_4326_10m_2024_gr10
+observe earth:Region named greece_4326_10m_2024_gr10_elis_regional_unit__western_greece
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_greece_validation_pa_20km_epsg4326#grid20id=34σEG22',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named greece_4326_10m_2024_gr11
+observe earth:Region named greece_4326_10m_2024_gr11_kokkino_chorio__chania_regional_unit__region_of_crete
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_greece_validation_pa_20km_epsg4326#grid20id=35πKV21',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named greece_4326_10m_2024_gr12
+observe earth:Region named greece_4326_10m_2024_gr12_naxos_regional_unit__south_aegean
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_greece_validation_pa_20km_epsg4326#grid20id=35σLA24',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named greece_4326_10m_2024_gr13
+observe earth:Region named greece_4326_10m_2024_gr13_agios_nikolaos_municipal_unit__lasithi_regional_unit__region_of_crete
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_greece_validation_pa_20km_epsg4326#grid20id=35πLU34',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named greece_4326_10m_2024_gr14
+observe earth:Region named greece_4326_10m_2024_gr14_municipal_unit_of_stymfalia__corinthia_regional_unit__peloponnese_region
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_greece_validation_pa_20km_epsg4326#grid20id=34σFG14',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named greece_4326_10m_2024_gr15
+observe earth:Region named greece_4326_10m_2024_gr15_chania_regional_unit__region_of_crete
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_greece_validation_pa_20km_epsg4326#grid20id=35πKU24',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named greece_4326_10m_2024_gr16
+observe earth:Region named greece_4326_10m_2024_gr16_municipal_unit_of_paravola__aetolia_acarnania_regional_unit__western_greece
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_greece_validation_pa_20km_epsg4326#grid20id=34σEH23',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named greece_4326_10m_2024_gr17
+observe earth:Region named greece_4326_10m_2024_gr17_municipal_unit_of_etoliko__aetolia_acarnania_regional_unit__western_greece
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_greece_validation_pa_20km_epsg4326#grid20id=34σEH12',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named greece_4326_10m_2024_gr18
+observe earth:Region named greece_4326_10m_2024_gr18_sitia_municipal_unit__lasithi_regional_unit__region_of_crete
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_greece_validation_pa_20km_epsg4326#grid20id=35πMU04',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named greece_4326_10m_2024_gr19
+observe earth:Region named greece_4326_10m_2024_gr19_armeni__rethymno_regional_unit__region_of_crete
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_greece_validation_pa_20km_epsg4326#grid20id=35πKV30',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named greece_4326_10m_2024_gr20
+observe earth:Region named greece_4326_10m_2024_gr20_chersonisos_municipal_unit__heraklion_regional_unit__region_of_crete
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_greece_validation_pa_20km_epsg4326#grid20id=35πLV20',
     			grid="10 m",
                 projection= "EPSG:4326"),
@@ -588,242 +588,242 @@ observe earth:Region named greece_4326_10m_2024_gr20
 
 
 //Norway priority areas V4 (With validation points)
-observe earth:Region named norway_4326_10m_2024_no1
+observe earth:Region named norway_4326_10m_2024_no1_batsfjord__finnmark
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_norway_validation_pa_20km_epsg4326#grid20id=36τUD41',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named norway_4326_10m_2024_no2
+observe earth:Region named norway_4326_10m_2024_no2_vard__finnmark
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_norway_validation_pa_20km_epsg4326#grid20id=36τVC14',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named norway_4326_10m_2024_no3
+observe earth:Region named norway_4326_10m_2024_no3_s_r_aurdal__innlandet
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_norway_validation_pa_20km_epsg4326#grid20id=32τNN21',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named norway_4326_10m_2024_no4
+observe earth:Region named norway_4326_10m_2024_no4_vard__finnmark
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_norway_validation_pa_20km_epsg4326#grid20id=36τVC04',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named norway_4326_10m_2024_no5
+observe earth:Region named norway_4326_10m_2024_no5_vads__finnmark
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_norway_validation_pa_20km_epsg4326#grid20id=36τUC44',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named norway_4326_10m_2024_no6
+observe earth:Region named norway_4326_10m_2024_no6_uvdal__buskerud
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_norway_validation_pa_20km_epsg4326#grid20id=32τMM44',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named norway_4326_10m_2024_no7
+observe earth:Region named norway_4326_10m_2024_no7_nore_og_uvdal__buskerud
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_norway_validation_pa_20km_epsg4326#grid20id=32τMM24',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named norway_4326_10m_2024_no8
+observe earth:Region named norway_4326_10m_2024_no8_nore_og_uvdal__buskerud
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_norway_validation_pa_20km_epsg4326#grid20id=32τNM03',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named norway_4326_10m_2024_no9
+observe earth:Region named norway_4326_10m_2024_no9_modum__buskerud
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_norway_validation_pa_20km_epsg4326#grid20id=32τNM32',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named norway_4326_10m_2024_no10
+observe earth:Region named norway_4326_10m_2024_no10_vikersund
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_norway_validation_pa_20km_epsg4326#grid20id=32τNM22',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named norway_4326_10m_2024_no11
+observe earth:Region named norway_4326_10m_2024_no11_kr_dsherad__buskerud
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_norway_validation_pa_20km_epsg4326#grid20id=32τNM13',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named norway_4326_10m_2024_no12
+observe earth:Region named norway_4326_10m_2024_no12_flesberg__buskerud
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_norway_validation_pa_20km_epsg4326#grid20id=32τNM11',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named norway_4326_10m_2024_no13
+observe earth:Region named norway_4326_10m_2024_no13_aurskog_h_land__akershus
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_norway_validation_pa_20km_epsg4326#grid20id=32τPM21',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named norway_4326_10m_2024_no14
+observe earth:Region named norway_4326_10m_2024_no14_gol__buskerud
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_norway_validation_pa_20km_epsg4326#grid20id=32τNN01',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named norway_4326_10m_2024_no15
+observe earth:Region named norway_4326_10m_2024_no15_uvdal_hyttegrend__buskerud
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_norway_validation_pa_20km_epsg4326#grid20id=32τMM34',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named norway_4326_10m_2024_no16
+observe earth:Region named norway_4326_10m_2024_no16_lunner__akershus
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_norway_validation_pa_20km_epsg4326#grid20id=32τNM43',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named norway_4326_10m_2024_no17
+observe earth:Region named norway_4326_10m_2024_no17_hogsetgrenda__akershus
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_norway_validation_pa_20km_epsg4326#grid20id=32τPM12',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named norway_4326_10m_2024_no18
+observe earth:Region named norway_4326_10m_2024_no18_tanums_kommun__vastra_gotaland_county
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_norway_validation_pa_20km_epsg4326#grid20id=32τPL21',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named norway_4326_10m_2024_no19
+observe earth:Region named norway_4326_10m_2024_no19_fredrikstad__stfold
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_norway_validation_pa_20km_epsg4326#grid20id=32τPL03',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named norway_4326_10m_2024_no20
+observe earth:Region named norway_4326_10m_2024_no20_oslo
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_norway_validation_pa_20km_epsg4326#grid20id=32τNM42',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
 //Vietnam priority areas V4 (With validation points)
-observe earth:Region named vietnam_4326_30m_2024_vn1
+observe earth:Region named vietnam_4326_30m_2024_vn1_tien_ong_commune__nghe_an_province
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_vietnam_validation_pa_20km_epsg4326#grid20id=48πWG00',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named vietnam_4326_30m_2024_vn2
+observe earth:Region named vietnam_4326_30m_2024_vn2_a_nang
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_vietnam_validation_pa_20km_epsg4326#grid20id=49λBT02',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named vietnam_4326_30m_2024_vn3
+observe earth:Region named vietnam_4326_30m_2024_vn3_quang_ninh_city
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_vietnam_validation_pa_20km_epsg4326#grid20id=48πXJ40',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named vietnam_4326_30m_2024_vn4
+observe earth:Region named vietnam_4326_30m_2024_vn4_hoi_an
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_vietnam_validation_pa_20km_epsg4326#grid20id=49λBT03',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named vietnam_4326_30m_2024_vn5
+observe earth:Region named vietnam_4326_30m_2024_vn5_quang_ninh_city__van_on
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_vietnam_validation_pa_20km_epsg4326#grid20id=48πYJ21',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named vietnam_4326_30m_2024_vn6
+observe earth:Region named vietnam_4326_30m_2024_vn6_anh_son_commune__nghe_an_province
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_vietnam_validation_pa_20km_epsg4326#grid20id=48πWF04',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named vietnam_4326_30m_2024_vn7
+observe earth:Region named vietnam_4326_30m_2024_vn7_quang_ninh_city
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_vietnam_validation_pa_20km_epsg4326#grid20id=48πYJ11',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named vietnam_4326_30m_2024_vn8
+observe earth:Region named vietnam_4326_30m_2024_vn8_yen_hoa_commune__nghe_an_province
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_vietnam_validation_pa_20km_epsg4326#grid20id=48πVG31',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named vietnam_4326_30m_2024_vn9
+observe earth:Region named vietnam_4326_30m_2024_vn9_van_on
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_vietnam_validation_pa_20km_epsg4326#grid20id=48πYJ32',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named vietnam_4326_30m_2024_vn10
+observe earth:Region named vietnam_4326_30m_2024_vn10_mon_son_commune__nghe_an_province
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_vietnam_validation_pa_20km_epsg4326#grid20id=48πVF44',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named vietnam_4326_30m_2024_vn11
+observe earth:Region named vietnam_4326_30m_2024_vn11_quang_ninh_city
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_vietnam_validation_pa_20km_epsg4326#grid20id=48πYJ44',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named vietnam_4326_30m_2024_vn12
+observe earth:Region named vietnam_4326_30m_2024_vn12_van_on
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_vietnam_validation_pa_20km_epsg4326#grid20id=48πYJ43',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named vietnam_4326_30m_2024_vn13
+observe earth:Region named vietnam_4326_30m_2024_vn13_van_on
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_vietnam_validation_pa_20km_epsg4326#grid20id=48πYJ10',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named vietnam_4326_30m_2024_vn14
+observe earth:Region named vietnam_4326_30m_2024_vn14_tuong_duong_commune__nghe_an_province
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_vietnam_validation_pa_20km_epsg4326#grid20id=48πVG11',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named vietnam_4326_30m_2024_vn15
+observe earth:Region named vietnam_4326_30m_2024_vn15_hai_phong
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_vietnam_validation_pa_20km_epsg4326#grid20id=48πXH44',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named vietnam_4326_30m_2024_vn16
+observe earth:Region named vietnam_4326_30m_2024_vn16_a_nang
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_vietnam_validation_pa_20km_epsg4326#grid20id=49λBT12',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named vietnam_4326_30m_2024_vn17
+observe earth:Region named vietnam_4326_30m_2024_vn17_tam_thai_commune__nghe_an_province
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_vietnam_validation_pa_20km_epsg4326#grid20id=48πVG10',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named vietnam_4326_30m_2024_vn18
+observe earth:Region named vietnam_4326_30m_2024_vn18_dong_trieu
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_vietnam_validation_pa_20km_epsg4326#grid20id=48πXJ31',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named vietnam_4326_30m_2024_vn19
+observe earth:Region named vietnam_4326_30m_2024_vn19_tam_quang_commune__nghe_an_province
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_vietnam_validation_pa_20km_epsg4326#grid20id=48πVG20',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named vietnam_4326_30m_2024_vn20
+observe earth:Region named vietnam_4326_30m_2024_vn20_muong_long_commune__nghe_an_province
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_vietnam_validation_pa_20km_epsg4326#grid20id=48πVG12',
     			grid="30 m",
                 projection= "EPSG:4326"),
@@ -831,128 +831,128 @@ observe earth:Region named vietnam_4326_30m_2024_vn20
 
 
 //Uganda priority areas V4 (With validation points)
-observe earth:Region named uganda_4326_30m_2024_ug1
+observe earth:Region named uganda_4326_30m_2024_ug1_kyamuswa__kalangala
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_uganda_validation_pa_20km_epsg4326#grid20id=36εUE40',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named uganda_4326_30m_2024_ug2
+observe earth:Region named uganda_4326_30m_2024_ug2_entebbe_city__central_region
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_uganda_validation_pa_20km_epsg4326#grid20id=36εVE14',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named uganda_4326_30m_2024_ug3
+observe earth:Region named uganda_4326_30m_2024_ug3_buvuma
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_uganda_validation_pa_20km_epsg4326#grid20id=36εVE43',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named uganda_4326_30m_2024_ug4
+observe earth:Region named uganda_4326_30m_2024_ug4_eastern_region__namayingo
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_uganda_validation_pa_20km_epsg4326#grid20id=36εWE43',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named uganda_4326_30m_2024_ug5
+observe earth:Region named uganda_4326_30m_2024_ug5_kilibi__koboko
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_uganda_validation_pa_20km_epsg4326#grid20id=36λTJ34',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named uganda_4326_30m_2024_ug6
+observe earth:Region named uganda_4326_30m_2024_ug6_goru__mpigi
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_uganda_validation_pa_20km_epsg4326#grid20id=36εUE44',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named uganda_4326_30m_2024_ug7
+observe earth:Region named uganda_4326_30m_2024_ug7_bilimiti__zombo
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_uganda_validation_pa_20km_epsg4326#grid20id=36λTH33',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named uganda_4326_30m_2024_ug8
+observe earth:Region named uganda_4326_30m_2024_ug8_kamuri__rukungiri
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_uganda_validation_pa_20km_epsg4326#grid20id=35εRV10',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named uganda_4326_30m_2024_ug9
+observe earth:Region named uganda_4326_30m_2024_ug9_kangoma__bunyangabu
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_uganda_validation_pa_20km_epsg4326#grid20id=36λSF42',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named uganda_4326_30m_2024_ug10
+observe earth:Region named uganda_4326_30m_2024_ug10_mbiwe__hoima
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_uganda_validation_pa_20km_epsg4326#grid20id=36λUG03',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named uganda_4326_30m_2024_ug11
+observe earth:Region named uganda_4326_30m_2024_ug11_buturwa__rukungiri
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_uganda_validation_pa_20km_epsg4326#grid20id=35εRU14',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named uganda_4326_30m_2024_ug12
+observe earth:Region named uganda_4326_30m_2024_ug12_teso_east_forest_reserve__kyotera
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_uganda_validation_pa_20km_epsg4326#grid20id=36εUE20',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named uganda_4326_30m_2024_ug13
+observe earth:Region named uganda_4326_30m_2024_ug13_kyabakwerere__kamwenge
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_uganda_validation_pa_20km_epsg4326#grid20id=36λTF02',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named uganda_4326_30m_2024_ug14
+observe earth:Region named uganda_4326_30m_2024_ug14_kiyombe__nyagatare_district__eastern_province
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_uganda_validation_pa_20km_epsg4326#grid20id=36εSD32',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named uganda_4326_30m_2024_ug15
+observe earth:Region named uganda_4326_30m_2024_ug15_kikube__masindi
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_uganda_validation_pa_20km_epsg4326#grid20id=36λUG23',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named uganda_4326_30m_2024_ug16
+observe earth:Region named uganda_4326_30m_2024_ug16_namba__bugisa_sub_region__namisindwa
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_uganda_validation_pa_20km_epsg4326#grid20id=36λXF24',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named uganda_4326_30m_2024_ug17
+observe earth:Region named uganda_4326_30m_2024_ug17_nsozi__kikuube
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_uganda_validation_pa_20km_epsg4326#grid20id=36λTG31',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named uganda_4326_30m_2024_ug18
+observe earth:Region named uganda_4326_30m_2024_ug18_kamusenene__mubende
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_uganda_validation_pa_20km_epsg4326#grid20id=36λUF13',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named uganda_4326_30m_2024_ug19
+observe earth:Region named uganda_4326_30m_2024_ug19_kasyoha_kitomi_fr__buhweju
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_uganda_validation_pa_20km_epsg4326#grid20id=36εSE43',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named uganda_4326_30m_2024_ug20
+observe earth:Region named uganda_4326_30m_2024_ug20_kikuube
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_uganda_validation_pa_20km_epsg4326#grid20id=36λTG32',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
 
-observe earth:Region named cameroon_2024
+observe earth:Region named cameroon_2024_ngaoundere__vina__adamawa
     over space (shape = "EPSG:4326 POLYGON ((15.4869246 1.9836551, 15.3435947 1.9123631, 15.2490641 2.0287649, 15.2065764 2.0396558, 15.1741254 2.0166798, 15.1478398 2.0406115, 15.1050781 1.9828305, 15.0632644 2.0045475, 15.0417316 1.978133, 14.9830981 2.0368479, 14.9696875 2.0084987, 14.9153566 2.0005749, 14.8891675 2.0227271, 14.9112153 2.0639103, 14.8776567 2.0733276, 14.8729872 2.1108749, 14.8610794 2.0807114, 14.7698307 2.0638567, 14.7701894 2.0960677, 14.7377122 2.0908501, 14.7509587 2.1090381, 14.7240182 2.1272903, 14.7228778 2.1059546, 14.6440184 2.1332575, 14.5953014 2.2070289, 14.5771103 2.1745451, 14.4968164 2.162295, 14.4605211 2.1257305, 14.41305 2.1815426, 14.3626731 2.1875634, 14.3030622 2.1627509, 13.2948592 2.1705553, 13.2862159 2.2485082, 13.1575005 2.2867961, 13.0847817 2.2407819, 12.9167408 2.255493, 12.8579307 2.2287557, 12.8179282 2.2598241, 12.7418983 2.2229746, 12.5720501 2.271579, 12.4544782 2.2520743, 12.3044434 2.2905487, 12.2532588 2.2552678, 12.1229973 2.2946384, 11.7571735 2.2712038, 11.7467987 2.2975007, 11.6673845 2.3192896, 11.6116476 2.2959785, 11.3725877 2.2943812, 11.359111 2.1719355, 11.1986734 2.1944415, 11.152541 2.1666131, 10.1826659 2.1666768, 10.1232766 2.1437163, 10.0510204 2.1682897, 10.0349808 2.1431992, 9.8481289 2.2462295, 9.822532 2.3488584, 9.5892515 2.3968759, 9.6227927 2.4604382, 9.6262562 2.5994111, 9.7044127 2.9685641, 9.7539854 3.0954733, 9.6987646 3.2263882, 9.4575611 3.4591433, 9.4141845 3.657555, 9.1252946 3.7709067, 8.9832547 3.9059364, 8.8313462 3.9604468, 8.7473387 4.1782282, 8.6184012 4.2847148, 8.5140523 4.2904353, 8.3822176 4.3475256, 8.4075 4.5333333, 8.5393696 4.7029043, 8.5397014 4.7955255, 8.6291346 4.8245839, 8.6054896 4.8855791, 8.6516008 4.9150875, 8.726946 5.0740105, 8.8213465 5.1850787, 8.833348 5.430745, 8.921486 5.564172, 8.900434 5.625444, 8.8379402 5.6787653, 8.8841602 5.7753976, 8.8411337 5.8248211, 9.05452 6.000294, 9.1692359 6.1334298, 9.2644332 6.1813252, 9.3451858 6.3525769, 9.4327773 6.315655, 9.4661379 6.4554648, 9.5292382 6.4426776, 9.5871187 6.4736308, 9.5967853 6.5295722, 9.7059817 6.5120288, 9.7794894 6.7945796, 9.8619782 6.7752877, 10.151813 7.038657, 10.176459 7.013912, 10.172182 6.941781, 10.2155377 6.8893796, 10.4889433 6.8999413, 10.5414166 6.9397186, 10.5715768 7.1622433, 10.624648 7.049512, 10.674259 7.042615, 10.765806 6.955329, 10.838056 6.938316, 10.816285 6.843813, 10.910705 6.765916, 10.916363 6.709079, 10.993142 6.68698, 11.0580385 6.715366, 11.094994 6.681522, 11.097762 6.519909, 11.137562 6.530142, 11.166624 6.500027, 11.197759 6.537612, 11.279235 6.538093, 11.350948 6.500974, 11.356522 6.525443, 11.427773 6.530666, 11.417225 6.598138, 11.495781 6.599502, 11.553998 6.666728, 11.595218 6.801428, 11.553336 6.858308, 11.606916 6.913591, 11.617487 6.976628, 11.720643 7.047452, 11.774665 7.043025, 11.802519 7.082654, 11.867554 7.078549, 11.857119 7.172653, 11.9041049 7.2473603, 11.8713489 7.3472132, 11.928063 7.393844, 11.914578 7.466037, 12.025096 7.527851, 11.998772 7.678083, 12.214077 7.983271, 12.191072 8.097617, 12.2555098 8.176284, 12.2597954 8.4421462, 12.339498 8.430319, 12.342126 8.460055, 12.446462 8.516146, 12.460957 8.544533, 12.4314 8.620357, 12.499621 8.64228, 12.5752295 8.6137853, 12.675707 8.647671, 12.720653 8.763102, 12.783955 8.745363, 12.818942 8.830412, 12.799986 8.856443, 12.82279 8.97169, 12.90096 9.114237, 12.884367 9.148403, 12.9258925 9.3348654, 12.84729 9.371875, 12.939542 9.414867, 13.034673 9.506595, 13.206878 9.555099, 13.227062 9.582523, 13.259469 9.77333, 13.302024 9.826484, 13.243296 9.863463, 13.236293 9.910132, 13.281755 9.938369, 13.288065 9.978647, 13.246873 10.034623, 13.3437514 10.1165727, 13.4699172 10.1607531, 13.4786053 10.3287533, 13.5016073 10.3372527, 13.495717 10.3854534, 13.5348773 10.4001798, 13.53061 10.4684721, 13.5786365 10.5367927, 13.5472204 10.6124378, 13.5883185 10.6977663, 13.626691 10.711472, 13.650513 10.812922, 13.716762 10.863064, 13.731405 10.999965, 13.7926128 11.0048971, 13.976504 11.311357, 14.192558 11.242944, 14.430362 11.421061, 14.6167043 11.5092343, 14.6469913 11.5719967, 14.6438533 11.6499174, 14.5491279 11.7188423, 14.615356 11.782511, 14.604655 11.869472, 14.656409 11.962279, 14.622308 12.042301, 14.65338 12.063839, 14.635911 12.092649, 14.6765244 12.1714042, 14.549615 12.2363007, 14.547769 12.2803877, 14.4832765 12.3525361, 14.2226011 12.3619481, 14.173919 12.4098272, 14.203251 12.538171, 14.083333 13.083333, 14.466666 13.083333, 14.5716637 12.8882963, 14.5542669 12.7771497, 14.5917642 12.7456432, 14.6207374 12.774152, 14.6177804 12.7429755, 14.7196734 12.7211028, 14.7111225 12.6593175, 14.7454333 12.6889613, 14.7718883 12.6352168, 14.8320901 12.6342245, 14.8547172 12.5740413, 14.8446214 12.4638679, 14.8752415 12.4676078, 14.9085009 12.3802666, 14.89259 12.2059423, 14.9109363 12.1870506, 14.8855305 12.1652262, 14.9819854 12.0880948, 15.0009513 12.1212467, 15.0377795 12.1040723, 15.0606502 12.0570462, 15.038352 12.0327205, 15.0862235 11.9958654, 15.0469941 11.9681434, 15.0482333 11.8626261, 15.091964 11.8533127, 15.1225626 11.7916599, 15.0802535 11.7658542, 15.1053161 11.7305657, 15.0637418 11.7113991, 15.0996512 11.5871229, 15.1442671 11.5620813, 15.0583237 11.4155916, 15.0485605 11.3466101, 15.0738913 11.3255185, 15.048185 11.2812157, 15.1101655 11.0888652, 15.0928706 11.0336853, 15.0449234 11.027488, 15.0946462 10.8860106, 15.0674057 10.8222097, 15.1615083 10.6250738, 15.1438701 10.5445635, 15.2427149 10.4749411, 15.303086 10.3131196, 15.3940129 10.2492101, 15.4991877 10.1007193, 15.6890988 9.9990387, 15.4138584 9.9334816, 15.2480995 9.989541, 15.1483121 9.9942822, 15.0599645 9.9456921, 14.9578534 9.9828904, 14.8024208 9.9352191, 14.4633577 10.0022243, 14.2066089 10.0021135, 14.1309794 9.8200736, 14.0224454 9.7279686, 13.9766047 9.6379366, 14.0380497 9.6109798, 14.262566 9.361588, 14.308593 9.367033, 14.374223 9.291507, 14.353745 9.191825, 14.464023 9.114894, 14.4894441 9.0591537, 14.6258925 8.969354, 14.7490667 8.8390486, 14.8145914 8.809199, 14.8999768 8.8128355, 14.9075138 8.7615599, 14.989407 8.7258663, 14.9812478 8.6864574, 15.109015 8.659348, 15.393138 8.098412, 15.451778 7.8852898, 15.506378 7.7920221, 15.591449 7.766291, 15.5613506 7.584978, 15.4215887 7.4157826, 15.2195325 7.2443457, 15.2191324 7.1151951, 15.1426577 7.0264034, 15.1403189 6.9466518, 15.0568815 6.7707681, 14.9662089 6.756555, 14.9390145 6.7266239, 14.796944 6.39, 14.805 6.346667, 14.740278 6.2625, 14.5306732 6.1719609, 14.4704683 6.0992655, 14.4232659 6.0852245, 14.4148457 6.0423481, 14.5017555 5.9021051, 14.596163 5.9237948, 14.6194768 5.8894046, 14.6264716 5.7108562, 14.5897848 5.5954238, 14.6298663 5.5119071, 14.5256805 5.2827434, 14.6701812 5.1982278, 14.7287626 4.6128209, 14.8875283 4.4694175, 15.0083166 4.4240586, 15.0867555 4.3016834, 15.0993156 4.1401264, 15.1783748 4.0581594, 15.0770616 4.0181062, 15.248771 3.7111202, 15.79739 3.10564, 15.8848739 3.1046788, 15.96206 3.00003, 16.0026196 3.0103057, 16.07876 2.86502, 16.0474312 2.7914823, 16.0545469 2.7152788, 16.0854126 2.7030135, 16.0722685 2.4633433, 16.1910581 2.2176115, 16.1443877 2.177483, 16.0842848 2.1995897, 16.086849 2.0943816, 16.0594904 2.0666283, 16.083802 2.0473985, 16.0486972 1.9762727, 16.109696 1.8916436, 16.14788 1.6916112, 16.1126733 1.7021584, 16.0564598 1.6517945, 16.03051 1.6589837, 16.0299483 1.7616425, 15.8808285 1.7860726, 15.8673986 1.8298009, 15.7490516 1.9192658, 15.4869246 1.9836551))",
     			grid="1 km",
                 projection= "EPSG:4326"),
@@ -970,18 +970,20 @@ observe earth:Region named cameroon_4326_30m_2024_cm32
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
-        
-observe earth:Region named cameroon_4326_30m_2024_cm32
-    over space (urn = "local:alessio.bulckaen:esa.aries.sandbox:esa_weed_cameroon_validation_pa_20km_epsg32633#site_id=2",
-    			grid="30 m",
-                projection= "EPSG:4326"),
-        time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named cameroon_4326_30m_2024_cm32
-    over space (urn = "local:alessio.bulckaen:esa.aries.sandbox:esa_weed_cameroon_validation_pa_20km_epsg32633#site_id=2",
-    			grid="30 m",
-                projection= "EPSG:4326"),
-        time(start=2024, end=2025, step=1.year);
+// These are duplicated
+
+//observe earth:Region named cameroon_4326_30m_2024_cm32
+//    over space (urn = "local:alessio.bulckaen:esa.aries.sandbox:esa_weed_cameroon_validation_pa_20km_epsg32633#site_id=2",
+//    			grid="30 m",
+//                projection= "EPSG:4326"),
+//        time(start=2024, end=2025, step=1.year);
+//
+//observe earth:Region named cameroon_4326_30m_2024_cm32
+//    over space (urn = "local:alessio.bulckaen:esa.aries.sandbox:esa_weed_cameroon_validation_pa_20km_epsg32633#site_id=2",
+//    			grid="30 m",
+//                projection= "EPSG:4326"),
+//        time(start=2024, end=2025, step=1.year);
              
 //Cameroon priority areas V4 (With validation points)
 //observe earth:Region named cameroon_4326_30m_2024_cm1
@@ -1228,121 +1230,121 @@ observe earth:Region named cameroon_32633_30m_cm15_lagdo_lake
 
 
 //Slovakia priority areas V4 (With validation points)
-observe earth:Region named slovakia_4326_10m_2024_sl1
+observe earth:Region named slovakia_4326_10m_2024_sl1_berg__bezirk_bruck_an_der_leitha__lower_austria
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_slovakia_validation_pa_20km_epsg4326#grid20id=33σXP21',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named slovakia_4326_10m_2024_sl2
+observe earth:Region named slovakia_4326_10m_2024_sl2_semsa__region_of_kosice
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_slovakia_validation_pa_20km_epsg4326#grid20id=34σEU04',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named slovakia_4326_10m_2024_sl3
+observe earth:Region named slovakia_4326_10m_2024_sl3_dunajska_luzna__region_of_bratislava
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_slovakia_validation_pa_20km_epsg4326#grid20id=33σXP31',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named slovakia_4326_10m_2024_sl4
+observe earth:Region named slovakia_4326_10m_2024_sl4_vysoke_tatry__region_of_presov
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_slovakia_validation_pa_20km_epsg4326#grid20id=34σDV22',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named slovakia_4326_10m_2024_sl5
+observe earth:Region named slovakia_4326_10m_2024_sl5_dubrava__region_of_zilina
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_slovakia_validation_pa_20km_epsg4326#grid20id=34σCV41',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named slovakia_4326_10m_2024_sl6
+observe earth:Region named slovakia_4326_10m_2024_sl6_ganovce__region_of_presov
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_slovakia_validation_pa_20km_epsg4326#grid20id=34σDV21',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named slovakia_4326_10m_2024_sl7
+observe earth:Region named slovakia_4326_10m_2024_sl7_pezinok__region_of_bratislava
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_slovakia_validation_pa_20km_epsg4326#grid20id=33σXP32',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named slovakia_4326_10m_2024_sl8
+observe earth:Region named slovakia_4326_10m_2024_sl8_bohdanovce__region_of_kosice
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_slovakia_validation_pa_20km_epsg4326#grid20id=34σEU14',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named slovakia_4326_10m_2024_sl9
+observe earth:Region named slovakia_4326_10m_2024_sl9_brezany__region_of_zilina
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_slovakia_validation_pa_20km_epsg4326#grid20id=34σCV12',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named slovakia_4326_10m_2024_sl10
+observe earth:Region named slovakia_4326_10m_2024_sl10_krasnany__region_of_zilina
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_slovakia_validation_pa_20km_epsg4326#grid20id=34σCV22',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named slovakia_4326_10m_2024_sl11
+observe earth:Region named slovakia_4326_10m_2024_sl11_piestany__district_of_piestany
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_slovakia_validation_pa_20km_epsg4326#grid20id=33σYP04',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named slovakia_4326_10m_2024_sl12
+observe earth:Region named slovakia_4326_10m_2024_sl12_cechynce__district_of_nitra
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_slovakia_validation_pa_20km_epsg4326#grid20id=34σBU42',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named slovakia_4326_10m_2024_sl13
+observe earth:Region named slovakia_4326_10m_2024_sl13_strekov__region_of_nitra
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_slovakia_validation_pa_20km_epsg4326#grid20id=34σCU00',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named slovakia_4326_10m_2024_sl14
+observe earth:Region named slovakia_4326_10m_2024_sl14_pata__region_of_trnava
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_slovakia_validation_pa_20km_epsg4326#grid20id=33σYP02',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named slovakia_4326_10m_2024_sl15
+observe earth:Region named slovakia_4326_10m_2024_sl15_stupava__region_of_bratislava
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_slovakia_validation_pa_20km_epsg4326#grid20id=33σXP22',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named slovakia_4326_10m_2024_sl16
+observe earth:Region named slovakia_4326_10m_2024_sl16_sebedin_becov__region_of_banska_bystrica
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_slovakia_validation_pa_20km_epsg4326#grid20id=34σCU34',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named slovakia_4326_10m_2024_sl17
+observe earth:Region named slovakia_4326_10m_2024_sl17_cremosne__region_of_zilina
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_slovakia_validation_pa_20km_epsg4326#grid20id=34σCV20',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named slovakia_4326_10m_2024_sl18
+observe earth:Region named slovakia_4326_10m_2024_sl18_skalica__region_of_trnava
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_slovakia_validation_pa_20km_epsg4326#grid20id=33σXQ30',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named slovakia_4326_10m_2024_sl19
+observe earth:Region named slovakia_4326_10m_2024_sl19_filakovske_kovace__region_of_banska_bystrica
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_slovakia_validation_pa_20km_epsg4326#grid20id=34σDU02',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named slovakia_4326_10m_2024_sl20
+observe earth:Region named slovakia_4326_10m_2024_sl20_region_of_banska_bystrica
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_slovakia_validation_pa_20km_epsg4326#grid20id=34σCV40',
     			grid="10 m",
                 projection= "EPSG:4326"),
@@ -1350,37 +1352,37 @@ observe earth:Region named slovakia_4326_10m_2024_sl20
    
    
 //Georgia priority areas V4 (With validation points)
-observe earth:Region named georgia_4326_30m_2024_gg1
+observe earth:Region named georgia_4326_30m_2024_gg1_bashi__samtredia_municipality__imereti
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_georgia_validation_pa_20km_epsg4326#grid20id=38σKM43',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named georgia_4326_30m_2024_gg2
+observe earth:Region named georgia_4326_30m_2024_gg2_tsilori__abasha_municipality__samegrelo_upper_svaneti
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_georgia_validation_pa_20km_epsg4326#grid20id=38σKM33',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named georgia_4326_30m_2024_gg3
+observe earth:Region named georgia_4326_30m_2024_gg3_gudaleti__kaspi_municipality__shida_kartli
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_georgia_validation_pa_20km_epsg4326#grid20id=38σMM21',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named georgia_4326_30m_2024_gg4
+observe earth:Region named georgia_4326_30m_2024_gg4_mtskheta_municipality__mtskheta_mtianeti
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_georgia_validation_pa_20km_epsg4326#grid20id=38σMM41',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named georgia_4326_30m_2024_gg5
+observe earth:Region named georgia_4326_30m_2024_gg5_kvemo_natanebi__ozurgeti_municipality__guria
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_georgia_validation_pa_20km_epsg4326#grid20id=37σGG12',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named georgia_4326_30m_2024_gg6
+observe earth:Region named georgia_4326_30m_2024_gg6_zemo_rene__kaspi_municipality__shida_kartli
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_georgia_validation_pa_20km_epsg4326#grid20id=38σMM22',
     			grid="30 m",
                 projection= "EPSG:4326"),
@@ -1392,79 +1394,79 @@ observe earth:Region named georgia_4326_30m_2024_gg7
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named georgia_4326_30m_2024_gg8
+observe earth:Region named georgia_4326_30m_2024_gg8_korolistavi__khelvachauri_municipality__autonomous_republic_of_adjara
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_georgia_validation_pa_20km_epsg4326#grid20id=37σGG10',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named georgia_4326_30m_2024_gg9
+observe earth:Region named georgia_4326_30m_2024_gg9_gardabani_municipality__lower_kartli
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_georgia_validation_pa_20km_epsg4326#grid20id=38σNM00',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named georgia_4326_30m_2024_gg10
+observe earth:Region named georgia_4326_30m_2024_gg10_akhalkalaki_municipality__samtskhe_javakheti
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_georgia_validation_pa_20km_epsg4326#grid20id=38σLM30',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named georgia_4326_30m_2024_gg11
+observe earth:Region named georgia_4326_30m_2024_gg11_ambrolauri_municipality__racha_lechkhumi_and_kvemo_svaneti
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_georgia_validation_pa_20km_epsg4326#grid20id=38σLN21',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named georgia_4326_30m_2024_gg12
+observe earth:Region named georgia_4326_30m_2024_gg12_martvili_municipality__samegrelo_upper_svaneti
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_georgia_validation_pa_20km_epsg4326#grid20id=38σKN40',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named georgia_4326_30m_2024_gg13
+observe earth:Region named georgia_4326_30m_2024_gg13_agwayuara__ochamchira_district__autonomous_republic_of_abkhazia
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_georgia_validation_pa_20km_epsg4326#grid20id=37σGH02',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named georgia_4326_30m_2024_gg14
+observe earth:Region named georgia_4326_30m_2024_gg14_lentekhi_municipality__racha_lechkhumi_and_kvemo_svaneti
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_georgia_validation_pa_20km_epsg4326#grid20id=38σLN02',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named georgia_4326_30m_2024_gg15
+observe earth:Region named georgia_4326_30m_2024_gg15_skuri__tsalenjikha_municipality__samegrelo_upper_svaneti
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_georgia_validation_pa_20km_epsg4326#grid20id=38σKN31',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named georgia_4326_30m_2024_gg16
+observe earth:Region named georgia_4326_30m_2024_gg16_kvareli__kvareli_municipality__kakheti
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_georgia_validation_pa_20km_epsg4326#grid20id=38σNM32',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named georgia_4326_30m_2024_gg17
+observe earth:Region named georgia_4326_30m_2024_gg17_tianeti_municipality__mtskheta_mtianeti
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_georgia_validation_pa_20km_epsg4326#grid20id=38σNM04',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named georgia_4326_30m_2024_gg18
+observe earth:Region named georgia_4326_30m_2024_gg18_gulrypsh_district__autonomous_republic_of_abkhazia
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_georgia_validation_pa_20km_epsg4326#grid20id=37σFH44',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named georgia_4326_30m_2024_gg19
+observe earth:Region named georgia_4326_30m_2024_gg19_toloshi__aspindza_municipality__samtskhe_javakheti
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_georgia_validation_pa_20km_epsg4326#grid20id=38σLL24',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named georgia_4326_30m_2024_gg20
+observe earth:Region named georgia_4326_30m_2024_gg20_dusheti_municipality__mtskheta_mtianeti
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_georgia_validation_pa_20km_epsg4326#grid20id=38σMN41',
     			grid="30 m",
                 projection= "EPSG:4326"),
@@ -1472,121 +1474,121 @@ observe earth:Region named georgia_4326_30m_2024_gg20
 
 
 //Philippines priority areas V4 (With validation points)
-observe earth:Region named philippines_4326_30m_2024_pl1
+observe earth:Region named philippines_4326_30m_2024_pl1_lemery__calabarzon__batangas
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_phillipines_validation_pa_20km_epsg4326#grid20id=51λTR32',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named philippines_4326_30m_2024_pl2
+observe earth:Region named philippines_4326_30m_2024_pl2_candaba__central_luzon__pampanga
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_phillipines_validation_pa_20km_epsg4326#grid20id=51λTS33',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named philippines_4326_30m_2024_pl3
+observe earth:Region named philippines_4326_30m_2024_pl3_president_roxas__western_visayas__capiz
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_phillipines_validation_pa_20km_epsg4326#grid20id=51λVN43',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named philippines_4326_30m_2024_pl4
+observe earth:Region named philippines_4326_30m_2024_pl4_magdalena__calabarzon__laguna
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_phillipines_validation_pa_20km_epsg4326#grid20id=51λUR13',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named philippines_4326_30m_2024_pl5
+observe earth:Region named philippines_4326_30m_2024_pl5_santa_margarita__eastern_visayas__samar
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_phillipines_validation_pa_20km_epsg4326#grid20id=51λXP41',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named philippines_4326_30m_2024_pl6
+observe earth:Region named philippines_4326_30m_2024_pl6_polillo__calabarzon__quezon
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_phillipines_validation_pa_20km_epsg4326#grid20id=51λUS41',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named philippines_4326_30m_2024_pl7
+observe earth:Region named philippines_4326_30m_2024_pl7_lubang__mimaropa__occidental_mindoro
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_phillipines_validation_pa_20km_epsg4326#grid20id=51λSR41',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named philippines_4326_30m_2024_pl8
+observe earth:Region named philippines_4326_30m_2024_pl8_pangil__calabarzon__laguna
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_phillipines_validation_pa_20km_epsg4326#grid20id=51λUR14',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named philippines_4326_30m_2024_pl9
+observe earth:Region named philippines_4326_30m_2024_pl9_loreto__caraga__agusan_del_sur
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_phillipines_validation_pa_20km_epsg4326#grid20id=51λZK00',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named philippines_4326_30m_2024_pl10
+observe earth:Region named philippines_4326_30m_2024_pl10_santa_ana__cagayan_valley__cagayan
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_phillipines_validation_pa_20km_epsg4326#grid20id=51πVA02',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named philippines_4326_30m_2024_pl11
+observe earth:Region named philippines_4326_30m_2024_pl11_puerto_princesa__mimaropa
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_phillipines_validation_pa_20km_epsg4326#grid20id=50λPS40',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named philippines_4326_30m_2024_pl12
+observe earth:Region named philippines_4326_30m_2024_pl12_matalom__5th_district__leyte
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_phillipines_validation_pa_20km_epsg4326#grid20id=51λXM41',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named philippines_4326_30m_2024_pl13
+observe earth:Region named philippines_4326_30m_2024_pl13_sumilao__northern_mindanao__bukidnon
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_phillipines_validation_pa_20km_epsg4326#grid20id=51λYK00',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named philippines_4326_30m_2024_pl14
+observe earth:Region named philippines_4326_30m_2024_pl14_virac__cordillera_administrative_region__benguet
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_phillipines_validation_pa_20km_epsg4326#grid20id=51λTU20',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named philippines_4326_30m_2024_pl15
+observe earth:Region named philippines_4326_30m_2024_pl15_bangan__central_luzon__zambales
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_phillipines_validation_pa_20km_epsg4326#grid20id=50λRB14',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named philippines_4326_30m_2024_pl16
+observe earth:Region named philippines_4326_30m_2024_pl16_bagac__central_luzon__bataan
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_phillipines_validation_pa_20km_epsg4326#grid20id=51λTS00',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named philippines_4326_30m_2024_pl17
+observe earth:Region named philippines_4326_30m_2024_pl17_claveria__bicol_region__masbate
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_phillipines_validation_pa_20km_epsg4326#grid20id=51λWQ01',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named philippines_4326_30m_2024_pl18
+observe earth:Region named philippines_4326_30m_2024_pl18_buruanga__western_visayas__aklan
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_phillipines_validation_pa_20km_epsg4326#grid20id=51λUP30',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named philippines_4326_30m_2024_pl19
+observe earth:Region named philippines_4326_30m_2024_pl19_pitogo__zamboanga_peninsula__zamboanga_del_sur
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_phillipines_validation_pa_20km_epsg4326#grid20id=51λWJ11',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named philippines_4326_30m_2024_pl20
+observe earth:Region named philippines_4326_30m_2024_pl20_tibiao__western_visayas__antique
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_phillipines_validation_pa_20km_epsg4326#grid20id=51λUN42',
     			grid="30 m",
                 projection= "EPSG:4326"),
@@ -1594,115 +1596,115 @@ observe earth:Region named philippines_4326_30m_2024_pl20
 
 
 //South Africa priority areas V4 (With validation points)
-observe earth:Region named southafrica_4326_30m_2024_sa1
+observe earth:Region named southafrica_4326_30m_2024_sa1_cape_agulhas_local_municipality__overberg_district_municipality__western_cape
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_sa_validation_pa_20km_epsg4326#grid20id=34δDG24',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named southafrica_4326_30m_2024_sa2
+observe earth:Region named southafrica_4326_30m_2024_sa2_cederberg_local_municipality__west_coast_district_municipality__western_cape
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_sa_validation_pa_20km_epsg4326#grid20id=34δCK10',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named southafrica_4326_30m_2024_sa3
+observe earth:Region named southafrica_4326_30m_2024_sa3_cape_town_ward_84__city_of_cape_town__western_cape
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_sa_validation_pa_20km_epsg4326#grid20id=34δCH01',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named southafrica_4326_30m_2024_sa4
+observe earth:Region named southafrica_4326_30m_2024_sa4_george__western_cape
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_sa_validation_pa_20km_epsg4326#grid20id=34δFH32',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named southafrica_4326_30m_2024_sa5
+observe earth:Region named southafrica_4326_30m_2024_sa5_george__western_cape
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_sa_validation_pa_20km_epsg4326#grid20id=34δFH22',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named southafrica_4326_30m_2024_sa6
+observe earth:Region named southafrica_4326_30m_2024_sa6_saldanha_bay_local_municipality__west_coast_district_municipality__western_cape
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_sa_validation_pa_20km_epsg4326#grid20id=34δBJ11',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named southafrica_4326_30m_2024_sa7
+observe earth:Region named southafrica_4326_30m_2024_sa7_theewaterskloof_local_municipality__overberg_district_municipality__western_cape
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_sa_validation_pa_20km_epsg4326#grid20id=34δCH10',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named southafrica_4326_30m_2024_sa8
+observe earth:Region named southafrica_4326_30m_2024_sa8_george__western_cape
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_sa_validation_pa_20km_epsg4326#grid20id=34δFJ00',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named southafrica_4326_30m_2024_sa9
+observe earth:Region named southafrica_4326_30m_2024_sa9_george__western_cape
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_sa_validation_pa_20km_epsg4326#grid20id=34δFH41',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named southafrica_4326_30m_2024_sa10
+observe earth:Region named southafrica_4326_30m_2024_sa10_george__western_cape
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_sa_validation_pa_20km_epsg4326#grid20id=34δFH42',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named southafrica_4326_30m_2024_sa11
+observe earth:Region named southafrica_4326_30m_2024_sa11_western_cape
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_sa_validation_pa_20km_epsg4326#grid20id=34δBG34',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named southafrica_4326_30m_2024_sa12
+observe earth:Region named southafrica_4326_30m_2024_sa12_overstrand_local_municipality__overberg_district_municipality__western_cape
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_sa_validation_pa_20km_epsg4326#grid20id=34δCG04',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named southafrica_4326_30m_2024_sa13
+observe earth:Region named southafrica_4326_30m_2024_sa13_western_cape
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_sa_validation_pa_20km_epsg4326#grid20id=34δFH21',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named southafrica_4326_30m_2024_sa14
+observe earth:Region named southafrica_4326_30m_2024_sa14_overstrand_local_municipality__overberg_district_municipality__western_cape
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_sa_validation_pa_20km_epsg4326#grid20id=34δCG24',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named southafrica_4326_30m_2024_sa15
+observe earth:Region named southafrica_4326_30m_2024_sa15_overstrand_local_municipality__overberg_district_municipality__western_cape
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_sa_validation_pa_20km_epsg4326#grid20id=34δCH00',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named southafrica_4326_30m_2024_sa16
+observe earth:Region named southafrica_4326_30m_2024_sa16_swartland_local_municipality__west_coast_district_municipality__western_cape
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_sa_validation_pa_20km_epsg4326#grid20id=34δBJ20',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named southafrica_4326_30m_2024_sa17
+observe earth:Region named southafrica_4326_30m_2024_sa17_george__western_cape
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_sa_validation_pa_20km_epsg4326#grid20id=34δEH33',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named southafrica_4326_30m_2024_sa18
+observe earth:Region named southafrica_4326_30m_2024_sa18_prince_albert_local_municipality__central_karoo_district_municipality__western_cape
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_sa_validation_pa_20km_epsg4326#grid20id=34δEJ40',
     			grid="30 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
 
-observe earth:Region named southafrica_4326_30m_2024_sa19
+observe earth:Region named southafrica_4326_30m_2024_sa19_george__western_cape
     over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_sa_validation_pa_20km_epsg4326#grid20id=34δGH01',
     			grid="30 m",
                 projection= "EPSG:4326"),
