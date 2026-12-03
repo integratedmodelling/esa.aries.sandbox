@@ -277,7 +277,7 @@ action main:
 				activate_noneu
 			)			
 			checkbutton("CO_v2_22" #co_v2_22): (
-				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co22","Colombia: CO_v2_22")
+				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co22","Colombia: Cienaga el Torno, Magdalena - CO_v2_22")
 				activate_noneu
 			)
 			checkbutton("Colombia: Silvania, RAP (Especial) Central, Cundinamarca - CO_v2_23" #co_v2_23): (
@@ -457,7 +457,7 @@ action main:
 				activate_eu
 			)
 			checkbutton("GG_v2_07" #gg_v2_07): (
-				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg7","Georgia: GG_v2_07")
+				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg7","Georgia: Gulripshi - GG_v2_07")
 				activate_eu
 			)
 			checkbutton("Georgia: Korolistavi, Khelvachauri Municipality, Autonomous Republic of Adjara - GG_v2_08" #gg_v2_08): (
