@@ -11,7 +11,8 @@ public app esa.aries
 action main:
 	set context_label ""
 	separator("Context: where, when (2024) " :iconname "earth" )
-
+	set qgis_download_url ""
+	set qgis_download_rb_url ""
 	
 
 	(
@@ -115,6 +116,8 @@ action main:
 		(
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("Cameroon overview" #cm_nat): (
+				set qgis_download_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/cameroon_IUCN_ML_results.zip"
+				set qgis_download_rb_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/cameroon_IUCN_RB_results.zip"
 				disable_ctxs("esa.aries.contexts_national.cameroon_2024","Cameroon overview")
 				activate_national
 			)
@@ -188,6 +191,8 @@ action main:
 		(	
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("Colombia overview" #co_nat): (
+				set qgis_download_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/colombia_IUCN_ML_results.zip"
+				set qgis_download_rb_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/colombia_IUCN_RB_results.zip"
 				disable_ctxs("esa.aries.contexts_national.colombia_2024","Colombia overview")
 				activate_national
 			)			
@@ -331,8 +336,9 @@ action main:
 		(		
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("Czech Republic overview" #cz_nat): (
+				set qgis_download_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/czechia_EUNIS_ML_results.zip"
 				disable_ctxs("esa.aries.contexts_national.czechrepublic_2024","Czech Republic overview")
-				activate_national
+				activate_national_eu
 			)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
 			
@@ -428,8 +434,9 @@ action main:
 		(		
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("Georgia overview" #gg_nat): (
+				set qgis_download_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/georgia_EUNIS_ML_results.zip"
 				disable_ctxs("esa.aries.contexts_national.georgia_2024","Georgia overview")
-				activate_national
+				activate_national_eu
 			)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("GG_v2_01" #gg_v2_01): (
@@ -522,8 +529,9 @@ action main:
 		(		
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("Greece overview" #gr_nat): (
+				set qgis_download_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/greece_EUNIS_ML_results.zip"
 				disable_ctxs("esa.aries.contexts_national.greece_2024","Greece overview")
-				activate_national
+				activate_national_eu
 			)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("GR_v2_01 " #gr_v2_01): (
@@ -617,8 +625,9 @@ action main:
 		(	
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("Norway overview" #no_nat): (
+				set qgis_download_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/norway_EUNIS_ML_results.zip"
 				disable_ctxs("esa.aries.contexts_national.norway_2024","Norway overview")
-				activate_national
+				activate_national_eu
 			)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("NO_v2_01 " #no_v2_01): (
@@ -727,6 +736,8 @@ action main:
 		(
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("Philippines overview" #pl_nat): (
+				set qgis_download_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/philippines_IUCN_ML_results.zip"
+				set qgis_download_rb_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/philippines_IUCN_RB_results.zip"
 				disable_ctxs("esa.aries.contexts_national.philippines_2024","Philippines overview")
 				activate_national
 			)
@@ -829,8 +840,9 @@ action main:
 		(
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("Slovakia overview" #sl_nat): (
+				set qgis_download_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/slovakia_EUNIS_ML_results.zip"
 				disable_ctxs("esa.aries.contexts_national.slovakia_2024","Slovakia overview")
-				activate_national
+				activate_national_eu
 			)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("SL_v2_01" #sl_v2_01): (
@@ -917,6 +929,8 @@ action main:
 		(
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("South Africa overview" #sa_nat): (
+				set qgis_download_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/south_africa_IUCN_ML_results.zip"
+				set qgis_download_rb_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/south_africa_IUCN_RB_results.zip"
 				disable_ctxs("esa.aries.contexts_national.southafrica_2024","South Africa overview")
 				activate_national
 			)
@@ -1019,6 +1033,8 @@ action main:
 		(
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("Uganda overview" #ug_nat): (
+				set qgis_download_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/uganda_IUCN_ML_results.zip"
+				set qgis_download_rb_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/uganda_IUCN_RB_results.zip"
 				disable_ctxs("esa.aries.contexts_national.uganda_2024","Uganda overview")
 				activate_national
 			)
@@ -1113,6 +1129,8 @@ action main:
 		(	
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("Vietnam overview" #vn_nat): (
+				set qgis_download_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/vietnam_IUCN_ML_results.zip"
+				set qgis_download_rb_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/vietnam_IUCN_RB_results.zip"
 				disable_ctxs("esa.aries.contexts_national.vietnam_2024","Vietnam overview")
 				activate_national
 			)
@@ -1328,12 +1346,21 @@ action main:
 	):hidden #eu_computation_links
 	(
 		label("Which result are you interested in?" width="100%" fsize="0.95em" :left)
-		checkbutton("Rule-Based"): submit(esa.aries.contexts_national.type_of_rule_based_classification)	
+		
+		(checkbutton("Rule-Based"): submit(esa.aries.contexts_national.type_of_rule_based_classification)	
+		):hidden #national_rb_option	
+		
 		checkbutton("Machine Learning"): submit(esa.aries.contexts_national.type_of_machine_learning_classification)	
-//		
+		
 		separator(:empty)
 		label("Use the links below to download the results you are interested in, at national scale, as a project to open in QGIS: " width="100%" fsize="0.95em" :left)
-		button("Download"): qgis_download_all
+		(
+			button("Download Machine Learning"): qgis_download_country_project
+		) :hidden #national_download_single
+		(
+			button("Download Rule-Based"): qgis_download_country_rb
+			button("Download Machine Learning"): qgis_download_country_project
+		) :hidden #noneu_download_options
 //		 html("https://drive.google.com/file/d/1KLjCrXF-MUmFJVEuLJjvAeJQeTJHsoVC/view")
 //		
 	):hidden #national_queries
@@ -1354,10 +1381,19 @@ action main:
 	)
 	
 	action activate_national: (
+		national_rb_option.show
 		national_obs.show
 		national_queries.show
+		national_download_single.hide
+		noneu_download_options.show
 	)
-
+	action activate_national_eu:(
+		national_rb_option.hide
+		national_obs.show
+		national_queries.show
+		noneu_download_options.hide
+		national_download_single.show
+	)
 	action disable_ctxs(context_name, context_label): (
 		contexts.hide
 		reset_context.enable
@@ -1371,6 +1407,9 @@ action main:
 	action reset_buttons: (
 		headers.hide
 		queries.hide
+		national_rb_option.hide
+		noneu_download_options.hide
+		national_download_single.hide
 //    	noneu_obs.hide
 //    	eu_obs.hide
 //
@@ -1389,7 +1428,12 @@ action website_iucnget_ml:
 @modal(width=1100, height=650, title="IUCN GET (Rule-based)")
 action website_iucnget_rb:
 	html("https://esa-weed-project.github.io/openeo_jobdb_viewer/#url=https%3A%2F%2Fcatalogue.weed.apex.esa.int%2Fcollections%2FRuleBased-EXTENT-V502-jobdb&refreshIntervalSeconds=30")
-@modal(width=1100, height=650, title="IUCN GET (Rule-based)")
-action qgis_download_all:
-	html("https://drive.google.com/drive/folders/1tMSXQmo4Hu3ZaA6Mf_anN1fGmIN9MOmX?usp=drive_link")
+@modal(width=1100, height=250, title="Machine Learning Data viewer downloaded, check your local download folder")
+action qgis_download_country_project:
+	html(qgis_download_url)
+
+@modal(width=1100, height=250, title="Rule-Based Data viewer downloaded, check your local download folder")
+action qgis_download_country_rb:
+	html(qgis_download_rb_url)
+//	html("https://drive.google.com/drive/folders/1tMSXQmo4Hu3ZaA6Mf_anN1fGmIN9MOmX?usp=drive_link")
 	
