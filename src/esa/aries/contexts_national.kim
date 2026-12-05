@@ -240,9 +240,9 @@ model each 'local:alessio.bulckaen:esa.aries.sandbox:MachineLearning-EUNIS2021pl
 ***************/
 
 @colormap(values = {
-    esa.aries.contexts_national:ComputedRuleBasedArea            : (218, 241, 150),
-    esa.aries.contexts_national:ComputedRuleBasedPriorityArea    : (0, 100, 55),
-    esa.aries.contexts_national:NonComputedRuleBasedPriorityArea : (155, 25, 55)
+    esa.aries.contexts_national:ComputedRuleBasedArea            : (168,228,160), 
+    esa.aries.contexts_national:ComputedRuleBasedPriorityArea    : (60,179,113),
+    esa.aries.contexts_national:NonComputedRuleBasedPriorityArea : (205,92,92)
 }, opacity = 0.75)	
 model type of esa.aries.contexts_national:RuleBasedClassification
 	named type_of_rule_based_classification
