@@ -135,7 +135,7 @@ action main:
 				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm3_betare_oya","Cameroon: Betare-Oya - CM-v2-03")
 				activate_noneu
 			)
-			checkbutton("Cameroon: Abong-Mbang - CM-v2-40" #cm_v2_04): (
+			checkbutton("Cameroon: Abong-Mbang - CM-v2-04" #cm_v2_04): (
 				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm4_abong_mbang","Cameroon: Abong-Mbang - CM-v2-40")
 				activate_noneu
 			)
