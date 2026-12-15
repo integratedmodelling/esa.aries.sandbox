@@ -16,103 +16,6 @@ action main:
 	
 
 	(
-//		(
-//			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
-//			checkbutton("CM-v2-01" #cm_v2_01): (
-//				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm1","Cameroon: CM-v2-01")
-//				activate_noneu
-//			)
-//			checkbutton("CM-v2-02" #cm_v2_02): (
-//				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm2","Cameroon: CM-v2-02")
-//				activate_noneu
-//			)
-//			checkbutton("CM-v2-03" #cm_v2_03): (
-//				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm3","Cameroon: CM-v2-03")
-//				activate_noneu
-//			)
-//			checkbutton("CM-v2-04" #cm_v2_04): (
-//				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm4","Cameroon: CM-v2-40")
-//				activate_noneu
-//			)
-//			checkbutton("CM-v2-05" #cm_v2_05): (
-//				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm5","Cameroon: CM-v2-05")
-//				activate_noneu
-//			)
-//			checkbutton("CM-v2-06" #cm_v2_06): (
-//				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm6","Cameroon: CM-v2-6")
-//				activate_noneu
-//			)
-//			checkbutton("CM-v2-07" #cm_v2_07): (
-//				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm7","Cameroon: CM-v2-07")
-//				activate_noneu
-//			)
-//			checkbutton("CM-v2-08" #cm_v2_08): (
-//				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm8","Cameroon: CM-v2-08")
-//				activate_noneu
-//			)
-//			checkbutton("CM-v2-09" #cm_v2_09): (
-//				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm9","Cameroon: CM-v2-09")
-//				activate_noneu
-//			)
-//			checkbutton("CM-v2-10" #cm_v2_10): (
-//				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm10","Cameroon: CM-v2-10")
-//				activate_noneu
-//			)
-//			checkbutton("CM-v2-11" #cm_v2_11): (
-//				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm11","Cameroon: CM-v2-11")
-//				activate_noneu
-//			)
-//			checkbutton("CM-v2-12" #cm_v2_12): (
-//				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm12","Cameroon: CM-v2-12")
-//				activate_noneu
-//			)
-//			checkbutton("CM-v2-13" #cm_v2_13): (
-//				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm13","Cameroon: CM-v2-13")
-//				activate_noneu
-//			)
-//			checkbutton("CM-v2-14" #cm_v2_14): (
-//				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm14","Cameroon: CM-v2-14")
-//				activate_noneu
-//			)
-//			checkbutton("CM-v2-15" #cm_v2_15): (
-//				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm15","Cameroon: CM-v2-15")
-//				activate_noneu
-//			)
-//			checkbutton("CM-v2-16" #cm_v2_16): (
-//				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm16","Cameroon: CM-v2-16")
-//				activate_noneu
-//			)
-//			checkbutton("CM-v2-17" #cm_v2_17): (
-//				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm17","Cameroon: CM-v2-17")
-//				activate_noneu
-//			)
-//			checkbutton("CM-v2-18" #cm_v2_18): (
-//				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm18","Cameroon: CM-v2-18")
-//				activate_noneu
-//			)
-//			checkbutton("CM-v2-19" #cm_v2_19): (
-//				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm19","Cameroon: CM-v2-19")
-//				activate_noneu
-//			)
-//			checkbutton("CM-v2-20" #cm_v2_20): (
-//				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm20","Cameroon: CM-v2-20")
-//				activate_noneu
-//			)
-//			checkbutton("CM-v2-21" #cm_v2_01): (
-//				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm21_congo_river_basin","Cameroon: Congo River Basin CM-v2-21")
-//				activate_noneu
-//			)
-//			checkbutton("CM-v2-22" #cm_v2_01): (
-//				disable_ctxs("cameroon_4326_30m_2024_cm22_congo_river_basin","Cameroon: Congo River Basin CM-v2-22")
-//				activate_noneu
-//			)
-//			checkbutton("CM-v2-22" #cm_v2_01): (
-//				disable_ctxs("cameroon_4326_30m_2024_cm22_congo_river_basin","Cameroon: Congo River Basin CM-v2-22")
-//				activate_noneu
-//			)			
-//		) :name "Cameroon" #cameroon	
-
-/////////////////////////
 		(
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("Cameroon overview" #cm_nat): (
@@ -184,10 +87,7 @@ action main:
 				activate_noneu
 			)		
 		) :name "Cameroon" #cameroon	
-
-/////////////////////////
-
-			
+		
 		(	
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("Colombia overview" #co_nat): (
@@ -342,92 +242,92 @@ action main:
 			)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
 			
-//			checkbutton("Czech Republic: místní části Českého Brodu, Central Bohemian Region - CZ_v2_01" #cz_v2_01): (
-//				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz1_mistni_casti_ceskeho_brodu__central_bohemian_region","Czech Republic: místní části Českého Brodu, Central Bohemian Region - CZ_v2_01")
-//				activate_eu
-//			)
-//			checkbutton("Czech Republic: Horní Štěpánov, Olomouc Region - CZ_v2_02" #cz_v2_02): (
-//				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz2_horni_stepanov__olomouc_region","Czech Republic: Horní Štěpánov, Olomouc Region - CZ_v2_02")
-//				activate_eu
-//			)
-//			checkbutton("Czech Republic: Těšíkov, Olomouc Region - CZ_v2_03" #cz_v2_03): (
-//				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz3_tesikov__olomouc_region","Czech Republic: Těšíkov, Olomouc Region - CZ_v2_03")
-//				activate_eu
-//			)
-//			checkbutton("Czech Republic: Staatz, Bezirk Mistelbach, Lower Austria - CZ_v2_04" #cz_v2_04): (
-//				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz4_staatz__bezirk_mistelbach__lower_austria","Czech Republic: Staatz, Bezirk Mistelbach, Lower Austria - CZ_v2_04")
-//				activate_eu
-//			)	
-//			checkbutton("Czech Republic: Bor u Chroustovic, okres Chrudim, Pardubice Region - CZ_v2_05" #cz_v2_05): (
-//				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz5_bor_u_chroustovic__okres_chrudim__pardubice_region","Czech Republic: Bor u Chroustovic, okres Chrudim, Pardubice Region - CZ_v2_05")
-//				activate_eu
-//			)
-//			checkbutton("Czech Republic: Bečkov, okres Trutnov, Hradec Králové Region - CZ_v2_06" #cz_v2_06): (
-//				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz6_beckov__okres_trutnov__hradec_kralove_region","Czech Republic: Bečkov, okres Trutnov, Hradec Králové Region - CZ_v2_06")
-//				activate_eu
-//			)
-//			checkbutton("Czech Republic: Strážovice, South Moravian Region - CZ_v2_07" #cz_v2_07): (
-//				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz7_strazovice__south_moravian_region","Czech Republic: Strážovice, South Moravian Region - CZ_v2_07")
-//				activate_eu
-//			)
-//			checkbutton("Czech Republic: Stará, Sokolov District, Karlovy Vary Region - CZ_v2_08" #cz_v2_08): (
-//				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz8_stara__sokolov_district__karlovy_vary_region","Czech Republic: Stará, Sokolov District, Karlovy Vary Region - CZ_v2_08")
-//				activate_eu
-//			)
-//			checkbutton("Czech Republic: Rakovník, okres Rakovník - CZ_v2_09" #cz_v2_09): (
-//				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz9_rakovnik__okres_rakovnik","Czech Republic: Rakovník, okres Rakovník - CZ_v2_09")
-//				activate_eu
-//			)
-//			checkbutton("Czech Republic: Želivec, Central Bohemian Region - CZ_v2_10" #cz_v2_10): (
-//				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz10_zelivec__central_bohemian_region","Czech Republic: Želivec, Central Bohemian Region - CZ_v2_10")
-//				activate_eu
-//			)
-//			checkbutton("Czech Republic: okres Karlovy Vary, Karlovy Vary Region - CZ_v2_11" #cz_v2_11): (
-//				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz11_okres_karlovy_vary__karlovy_vary_region","Czech Republic: okres Karlovy Vary, Karlovy Vary Region - CZ_v2_11")
-//				activate_eu
-//			)
-//			checkbutton("Czech Republic: Szklarska Poręba, Karkonosze County, Lower Silesian Voivodeship - CZ_v2_12" #cz_v2_12): (
-//				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz12_szklarska_poreba__karkonosze_county__lower_silesian_voivodeship","Czech Republic: Szklarska Poręba, Karkonosze County, Lower Silesian Voivodeship - CZ_v2_12")
-//				activate_eu
-//			)
-//			checkbutton("Czech Republic: Zlín Region - CZ_v2_13" #cz_v2_13): (
-//				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz13_zlin_region","Czech Republic: Zlín Region - CZ_v2_13")
-//				activate_eu
-//			)
-//			checkbutton("Czech Republic: Prague - CZ_v2_14" #cz_v2_14): (
-//				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz14_prague","Czech Republic: Prague - CZ_v2_14")
-//				activate_eu
-//			)	
-//			checkbutton("Czech Republic: Jesenice, okres Rakovník - CZ_v2_15" #cz_v2_15): (
-//				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz15_jesenice__okres_rakovnik","Czech Republic: Jesenice, okres Rakovník - CZ_v2_15")
-//				activate_eu
-//			)
-//			checkbutton("Czech Republic: Kardašova Řečice, South Bohemian Region - CZ_v2_16" #cz_v2_16): (
-//				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz16_kardasova_recice__south_bohemian_region","Czech Republic: Kardašova Řečice, South Bohemian Region - CZ_v2_16")
-//				activate_eu
-//			)
-//			checkbutton("Czech Republic: Mašovice, South Moravian Region - CZ_v2_17" #cz_v2_17): (
-//				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz17_masovice__south_moravian_region","Czech Republic: Mašovice, South Moravian Region - CZ_v2_17")
-//				activate_eu
-//			)
-//			checkbutton("Czech Republic: Tmaň, okres Beroun - CZ_v2_18" #cz_v2_18): (
-//				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz18_tman__okres_beroun","Czech Republic: Tmaň, okres Beroun - CZ_v2_18")
-//				activate_eu
-//			)
-//			checkbutton("Czech Republic: Borotice, South Moravian Region - CZ_v2_19" #cz_v2_19): (
-//				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz19_borotice__south_moravian_region","Czech Republic: Borotice, South Moravian Region - CZ_v2_19")
-//				activate_eu
-//			)
-//			checkbutton("Czech Republic: Prague, obvod Praha 6 - CZ_v2_20" #cz_v2_20): (
-//				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz20_prague__obvod_praha_6","Czech Republic: Prague, obvod Praha 6 - CZ_v2_20")
-//				activate_eu
-//			)
-//			separator(:empty)
-//			label(#LL2_CONTEXTS width="100%" fsize="0.95em" :left)
-//			checkbutton("Krkonossky CZ_02" #cz_02): (
-//				disable_ctxs("esa.aries.contexts.czech_republic_krkonossky_cz2","Czech Republic: Krkonossky CZ_02")
-//				activate_eu
-//			)
+			checkbutton("Czech Republic: místní části Českého Brodu, Central Bohemian Region - CZ_v2_01" #cz_v2_01): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz1_mistni_casti_ceskeho_brodu__central_bohemian_region","Czech Republic: místní části Českého Brodu, Central Bohemian Region - CZ_v2_01")
+				activate_eu
+			)
+			checkbutton("Czech Republic: Horní Štěpánov, Olomouc Region - CZ_v2_02" #cz_v2_02): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz2_horni_stepanov__olomouc_region","Czech Republic: Horní Štěpánov, Olomouc Region - CZ_v2_02")
+				activate_eu
+			)
+			checkbutton("Czech Republic: Těšíkov, Olomouc Region - CZ_v2_03" #cz_v2_03): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz3_tesikov__olomouc_region","Czech Republic: Těšíkov, Olomouc Region - CZ_v2_03")
+				activate_eu
+			)
+			checkbutton("Czech Republic: Staatz, Bezirk Mistelbach, Lower Austria - CZ_v2_04" #cz_v2_04): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz4_staatz__bezirk_mistelbach__lower_austria","Czech Republic: Staatz, Bezirk Mistelbach, Lower Austria - CZ_v2_04")
+				activate_eu
+			)	
+			checkbutton("Czech Republic: Bor u Chroustovic, okres Chrudim, Pardubice Region - CZ_v2_05" #cz_v2_05): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz5_bor_u_chroustovic__okres_chrudim__pardubice_region","Czech Republic: Bor u Chroustovic, okres Chrudim, Pardubice Region - CZ_v2_05")
+				activate_eu
+			)
+			checkbutton("Czech Republic: Bečkov, okres Trutnov, Hradec Králové Region - CZ_v2_06" #cz_v2_06): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz6_beckov__okres_trutnov__hradec_kralove_region","Czech Republic: Bečkov, okres Trutnov, Hradec Králové Region - CZ_v2_06")
+				activate_eu
+			)
+			checkbutton("Czech Republic: Strážovice, South Moravian Region - CZ_v2_07" #cz_v2_07): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz7_strazovice__south_moravian_region","Czech Republic: Strážovice, South Moravian Region - CZ_v2_07")
+				activate_eu
+			)
+			checkbutton("Czech Republic: Stará, Sokolov District, Karlovy Vary Region - CZ_v2_08" #cz_v2_08): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz8_stara__sokolov_district__karlovy_vary_region","Czech Republic: Stará, Sokolov District, Karlovy Vary Region - CZ_v2_08")
+				activate_eu
+			)
+			checkbutton("Czech Republic: Rakovník, okres Rakovník - CZ_v2_09" #cz_v2_09): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz9_rakovnik__okres_rakovnik","Czech Republic: Rakovník, okres Rakovník - CZ_v2_09")
+				activate_eu
+			)
+			checkbutton("Czech Republic: Želivec, Central Bohemian Region - CZ_v2_10" #cz_v2_10): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz10_zelivec__central_bohemian_region","Czech Republic: Želivec, Central Bohemian Region - CZ_v2_10")
+				activate_eu
+			)
+			checkbutton("Czech Republic: okres Karlovy Vary, Karlovy Vary Region - CZ_v2_11" #cz_v2_11): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz11_okres_karlovy_vary__karlovy_vary_region","Czech Republic: okres Karlovy Vary, Karlovy Vary Region - CZ_v2_11")
+				activate_eu
+			)
+			checkbutton("Czech Republic: Szklarska Poręba, Karkonosze County, Lower Silesian Voivodeship - CZ_v2_12" #cz_v2_12): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz12_szklarska_poreba__karkonosze_county__lower_silesian_voivodeship","Czech Republic: Szklarska Poręba, Karkonosze County, Lower Silesian Voivodeship - CZ_v2_12")
+				activate_eu
+			)
+			checkbutton("Czech Republic: Zlín Region - CZ_v2_13" #cz_v2_13): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz13_zlin_region","Czech Republic: Zlín Region - CZ_v2_13")
+				activate_eu
+			)
+			checkbutton("Czech Republic: Prague - CZ_v2_14" #cz_v2_14): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz14_prague","Czech Republic: Prague - CZ_v2_14")
+				activate_eu
+			)	
+			checkbutton("Czech Republic: Jesenice, okres Rakovník - CZ_v2_15" #cz_v2_15): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz15_jesenice__okres_rakovnik","Czech Republic: Jesenice, okres Rakovník - CZ_v2_15")
+				activate_eu
+			)
+			checkbutton("Czech Republic: Kardašova Řečice, South Bohemian Region - CZ_v2_16" #cz_v2_16): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz16_kardasova_recice__south_bohemian_region","Czech Republic: Kardašova Řečice, South Bohemian Region - CZ_v2_16")
+				activate_eu
+			)
+			checkbutton("Czech Republic: Mašovice, South Moravian Region - CZ_v2_17" #cz_v2_17): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz17_masovice__south_moravian_region","Czech Republic: Mašovice, South Moravian Region - CZ_v2_17")
+				activate_eu
+			)
+			checkbutton("Czech Republic: Tmaň, okres Beroun - CZ_v2_18" #cz_v2_18): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz18_tman__okres_beroun","Czech Republic: Tmaň, okres Beroun - CZ_v2_18")
+				activate_eu
+			)
+			checkbutton("Czech Republic: Borotice, South Moravian Region - CZ_v2_19" #cz_v2_19): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz19_borotice__south_moravian_region","Czech Republic: Borotice, South Moravian Region - CZ_v2_19")
+				activate_eu
+			)
+			checkbutton("Czech Republic: Prague, obvod Praha 6 - CZ_v2_20" #cz_v2_20): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz20_prague__obvod_praha_6","Czech Republic: Prague, obvod Praha 6 - CZ_v2_20")
+				activate_eu
+			)
+			separator(:empty)
+			label(#LL2_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Krkonossky CZ_02" #cz_02): (
+				disable_ctxs("esa.aries.contexts.czech_republic_krkonossky_cz2","Czech Republic: Krkonossky CZ_02")
+				activate_eu
+			)
 			
 		) :name "Czech Republic" #czec
 
@@ -728,10 +628,22 @@ action main:
 				disable_ctxs("cu_priority_areas_contexts.norway_osloviken_no1_4","Norway: Osloviken NO_1_4")
 				activate_eu
 			)			
-			checkbutton("Norway: Båtsfjord, Finnmark - Finnmark NO_2" #no2): (
-				disable_ctxs("cu_priority_areas_contexts.norway_finnmark_no2_batsfjord__finnmark","Norway: Båtsfjord, Finnmark - Finnmark NO_2")
+			checkbutton("Norway: Båtsfjord - Finnmark NO_2_1" #no2_1): (
+				disable_ctxs("cu_priority_areas_contexts.norway_4326_10m_2024_no2_1_batsfjord__finnmark","Norway: Finnmark NO_2_1")
 				activate_eu
-			)					
+			)
+			checkbutton("Norway: Vard - Finnmark NO_2_2" #no2_2): (
+				disable_ctxs("cu_priority_areas_contexts.norway_4326_10m_2024_no2_2_vard__finnmark","Norway: Finnmark NO_2_2")
+				activate_eu
+			)
+			checkbutton("Norway: Vard - Finnmark NO_2_3" #no2_3): (
+				disable_ctxs("cu_priority_areas_contexts.norway_4326_10m_2024_no2_3_vard__finnmark","Norway: Finnmark NO_2_3")
+				activate_eu
+			)
+			checkbutton("Norway: Vads - Finnmark NO_2_4" #no2_4): (
+				disable_ctxs("cu_priority_areas_contexts.norway_4326_10m_2024_no2_4_vads__finnmark","Norway: Finnmark NO_2_4")
+				activate_eu
+			)										
 		) :name "Norway" #norway
 		(
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
