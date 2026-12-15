@@ -472,12 +472,35 @@ observe earth:Region named norway_osloviken_no1_4
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year); 
 //
-observe earth:Region named norway_finnmark_no2_batsfjord__finnmark
-    over space (urn = 'local:rubencc:esa.aries.sandbox:esa_weed_norway_priority_areas_epsg4326_v2#weed_site=NO2',
+//observe earth:Region named norway_finnmark_no2_batsfjord__finnmark
+//    over space (urn = 'local:rubencc:esa.aries.sandbox:esa_weed_norway_priority_areas_epsg4326_v2#weed_site=NO2',
+//    			grid="10 m",
+//                projection= "EPSG:4326"),
+//        time(start=2024, end=2025, step=1.year);
+
+observe earth:Region named norway_4326_10m_2024_no2_1_batsfjord__finnmark
+    over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_norway_validation_pa_20km_epsg4326#grid20id=36τUD41',
     			grid="10 m",
                 projection= "EPSG:4326"),
         time(start=2024, end=2025, step=1.year);
-        
+
+observe earth:Region named norway_4326_10m_2024_no2_2_vard__finnmark
+    over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_norway_validation_pa_20km_epsg4326#grid20id=36τVC14',
+    			grid="10 m",
+                projection= "EPSG:4326"),
+        time(start=2024, end=2025, step=1.year);
+
+observe earth:Region named norway_4326_10m_2024_no2_3_vard__finnmark
+    over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_norway_validation_pa_20km_epsg4326#grid20id=36τVC04',
+    			grid="10 m",
+                projection= "EPSG:4326"),
+        time(start=2024, end=2025, step=1.year);
+
+observe earth:Region named norway_4326_10m_2024_no2_4_vads__finnmark
+    over space (urn = 'local:justus.muhando:esa.aries.sandbox:esa_weed_norway_validation_pa_20km_epsg4326#grid20id=36τUC44',
+    			grid="10 m",
+                projection= "EPSG:4326"),
+        time(start=2024, end=2025, step=1.year);        
 //Vietnam priority areas V2
 observe earth:Region named vietnam_quang_ninh__hai_phong_vn1_quang_ninh_city
     over space (
