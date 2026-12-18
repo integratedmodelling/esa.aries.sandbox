@@ -764,6 +764,10 @@ action main:
 //				disable_ctxs("cu_priority_areas_contexts.philippines_ph4_siquijor__negros_island_region","Philippines: Siquijor, Negros Island Region - Siquijor PH4")
 //				activate_noneu
 //			)
+
+			checkbutton("Generate Confusion Matrix"  #conf_matrtix): (
+				conf_matrix_request()
+			)	
 		) :name "Philippines" #philippines		
 		(
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
@@ -853,6 +857,11 @@ action main:
 				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl20_region_of_banska_bystrica","Slovakia: Region of Banská Bystrica - SL_v2_20")
 				activate_eu
 			)
+			
+			checkbutton("Generate Confusion Matrix"  #conf_matrtix): (
+				conf_matrix_request()
+			)	
+			
 		) :name "Slovakia" #slovakia					
 		(
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
@@ -957,6 +966,10 @@ action main:
 //				disable_ctxs("","South Africa: Cederberg SA?")
 //				activate_noneu	
 //			)
+
+			checkbutton("Generate Confusion Matrix"  #conf_matrtix): (
+				conf_matrix_request()
+			)	
 		) :name "South Africa" #sa
 		(
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
