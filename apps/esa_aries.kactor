@@ -540,7 +540,10 @@ action main:
 			checkbutton("NO20 " #no20): (
 				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no20","Norway: NO20")
 				activate_eu
-			)					
+			)	
+			checkbutton("Generate Confusion Matrix"  #conf_matrtix): (
+				conf_matrix_request()
+			)				
 		) :name "Norway" #norway
 		(
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
@@ -633,6 +636,9 @@ action main:
 			checkbutton("Siquijor PH4" #ph4): (
 				disable_ctxs("cu_priority_areas_contexts.philippines_ph4","Philippines: Siquijor PH4")
 				activate_noneu
+			)
+			checkbutton("Generate Confusion Matrix"  #conf_matrtix): (
+				conf_matrix_request()
 			)
 //			checkbutton("Mount Mantaligngahan" #ph4): (
 //				disable_ctxs("cu_priority_areas_contexts.philippines_ph4","Philippines: Siquijor PH4")
@@ -906,6 +912,9 @@ action main:
 				disable_ctxs("cu_priority_areas_contexts.uganda_bugungu_ug3","Uganda: Bugungu UG3")
 				activate_noneu
 			)	
+			checkbutton("Generate Confusion Matrix"  #conf_matrtix): (
+				conf_matrix_request()
+			)
 		) :name "Uganda" #uganda
 		(	
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)		
@@ -990,6 +999,9 @@ action main:
 				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn20","Vietnam: VN20")
 				activate_noneu
 			)
+			checkbutton("Generate Confusion Matrix"  #conf_matrtix): (
+				conf_matrix_request()
+			)
 			separator(:empty)
 			label(#LL2_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("Quang Ninh - Hai Phong VN1" #vn1): (
@@ -1000,7 +1012,11 @@ action main:
 				disable_ctxs("cu_priority_areas_contexts.vietnam_cu_lao_cham__hoi_an_vn3","Vietnam: Cu Lao Cham - Hoi An VN3")
 				activate_noneu
 			)
+			checkbutton("Generate Confusion Matrix"  #conf_matrtix): (
+				conf_matrix_request()
+			)
 		) :name "Vietnam" #vietnam	
+		
 
 
 	) :shelf #contexts
@@ -1030,7 +1046,10 @@ action main:
 					checkbutton("Headline Indicator A.2 KMGBF - Extent of Natural Ecosystem from Rule-based (IUCN GET) results" #noneu_a2rbr :tooltip "Headline Indicator A.2 of the Kunming-Montreal Global Biodiversity Framework (GBF)"): (
 						 submit(esa.aries.ecosystem_extent.ecosystem_type_iucn_get_level3_rule_based) 
 						 submit(esa.aries.ecosystem_extent_table.natural_ecosystem_extent_iucn_get_rule_based_net_change)
-					)						
+					)	
+					checkbutton("Generate Confusion Matrix"  #conf_matrtix): (
+						conf_matrix_request()
+					)					
 				) :hidden #noneu_obs								
 				(
 					checkbutton("Machine Learning (EUNIS classification) results" #eu_mlr :tooltip "Machine Learning (EUNIS classification) results"): (
@@ -1058,7 +1077,10 @@ action main:
 					checkbutton("Headline Indicator A.2 KMGBF - Extent of Natural Ecosystem from Machine Learning (IUCN GET) results" #eu_a2rbr :tooltip "Headline Indicator A.2 of the Kunming-Montreal Global Biodiversity Framework (GBF)"): (
 						submit(esa.aries.ecosystem.naturalness.natural_ecosystem_extent_iucn_get_machine_learning)
 						submit(esa.aries.ecosystem.naturalness.gbf_indicator_a2_natural_ecosystem_percentage_iucn_get__machine_learning_static) 
-					)					
+					)		
+					checkbutton("Generate Confusion Matrix"  #conf_matrtix): (
+						conf_matrix_request()
+					)			
 					hybrid.disable					
 				) :hidden #eu_obs
 			)
@@ -1072,8 +1094,15 @@ action main:
 	) :hbox :hidden #headers
 	
 		
+	action conf_matrix_request(): (
+		request(
+				"endpoint:https://nifi-api.integratedmodelling.org",
+				"space:true") : "REQUEST_SENT" -> alert(["Confusion Matrix Generation Started"])
+	)
+	
 	action activate_noneu: (
 		noneu_obs.show
+		
 	)
 	action activate_eu: (
 		eu_obs.show
