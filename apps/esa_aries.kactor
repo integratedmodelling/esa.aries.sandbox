@@ -1218,7 +1218,7 @@ action main:
 							"space:true") : "REQUEST_SENT" -> alert(["Confusion Matrix Generation Started"])conf_matrix_request()
 						)
 						
-					checkbutton("Offsite Generate Confusion Matrix"  #conf_matrtix_offiste_eunis_ml): (
+					checkbutton("Offsite Generate Confusion Matrix"  #conf_matrix_offiste_eunis_ml): (
 						request(
 							"endpoint:https://nifi-api.integratedmodelling.org",
 							"validation_type:Offsite",
