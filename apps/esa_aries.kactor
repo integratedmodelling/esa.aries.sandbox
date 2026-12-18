@@ -3,7 +3,7 @@ public app esa.aries
 	version 1.0alpha
 	description #ARIES_FOR_ESA_EXPLORER_DESCRIPTION
 	logo static/images/esa_logo_deepspace.png
-	versionstring "Demonstration version (Alpha 2/3)"
+	versionstring "Demonstration version (Beta)"
 	style light
 
 
@@ -11,802 +11,920 @@ public app esa.aries
 action main:
 	set context_label ""
 	separator("Context: where, when (2024) " :iconname "earth" )
-
+	set qgis_download_url ""
+	set qgis_download_rb_url ""
 	
 
 	(
 		(
+			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Cameroon overview" #cm_nat): (
+				set qgis_download_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/cameroon_IUCN_ML_results.zip"
+				set qgis_download_rb_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/cameroon_IUCN_RB_results.zip"
+				disable_ctxs("esa.aries.contexts_national.cameroon_2024","Cameroon overview")
+				activate_national
+			)
+			separator(:empty)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
-			checkbutton("CM1" #cm1): (
-				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm1","Cameroon: CM1")
+			checkbutton("Cameroon: Guider - CM-v2-01" #cm_v2_01): (
+				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm1_guider_mayo_oulo","Cameroon: Guider - CM-v2-01")
 				activate_noneu
 			)
-			checkbutton("CM2" #cm2): (
-				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm2","Cameroon: CM2")
+			checkbutton("Cameroon: Kilum-Ijim / Lake Oku - CM-v2-02" #cm_v2_02): (
+				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm2_kilum_ijim_lake_oku","Cameroon: Kilum-Ijim / Lake Oku - CM-v2-02")
 				activate_noneu
 			)
-			checkbutton("CM3" #cm3): (
-				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm3","Cameroon: CM3")
+			checkbutton("Cameroon: Betare-Oya - CM-v2-03" #cm_v2_03): (
+				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm3_betare_oya","Cameroon: Betare-Oya - CM-v2-03")
 				activate_noneu
 			)
-			checkbutton("CM4" #cm4): (
-				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm4","Cameroon: CM4")
+			checkbutton("Cameroon: Abong-Mbang - CM-v2-04" #cm_v2_04): (
+				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm4_abong_mbang","Cameroon: Abong-Mbang - CM-v2-40")
 				activate_noneu
 			)
-			checkbutton("CM5" #cm5): (
-				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm5","Cameroon: CM5")
+			checkbutton("Cameroon: Campo-Ma'an / Kribi coast - CM-v2-05" #cm_v2_05): (
+				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm5_campo_man_kribi_coast","Cameroon: Campo-Ma'an / Kribi coast - CM-v2-05")
 				activate_noneu
 			)
-			checkbutton("CM6" #cm6): (
-				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm6","Cameroon: CM6")
+			checkbutton("Cameroon: Touboro - CM-v2-6" #cm_v2_06): (
+				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm6_touboro","Cameroon: Touboro - CM-v2-6")
 				activate_noneu
 			)
-			checkbutton("CM7" #cm7): (
-				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm7","Cameroon: CM7")
+			checkbutton("Cameroon: Foumban - Noun plain - CM-v2-07" #cm_v2_07): (
+				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm7_foumban_noun_plain","Cameroon: Foumban - Noun plain - CM-v2-07")
 				activate_noneu
 			)
-			checkbutton("CM8" #cm8): (
-				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm8","Cameroon: CM8")
+			checkbutton("Cameroon: Deng-Deng area - CM-v2-08" #cm_v2_08): (
+				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm8_deng_deng_area","Cameroon: Deng-Deng area - CM-v2-08")
 				activate_noneu
 			)
-			checkbutton("CM9" #cm9): (
-				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm9","Cameroon: CM9")
+			checkbutton("Cameroon: Mbankomo - Mefou - CM-v2-09" #cm_v2_09): (
+				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm9","Cameroon: CM-v2-09")
 				activate_noneu
 			)
-			checkbutton("CM10" #cm10): (
-				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm10","Cameroon: CM10")
+			checkbutton("Cameroon: Banyo - Tignere plateau - CM-v2-10" #cm_v2_10): (
+				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm10_banyo_tignere_plateau","Cameroon: Banyo - Tignere plateau - CM-v2-10")
 				activate_noneu
 			)
-			checkbutton("CM11" #cm11): (
-				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm11","Cameroon: CM11")
+			checkbutton("Cameroon: Lake Chad shore - CM-v2-11" #cm_v2_11): (
+				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm11_lake_chad_shore","Cameroon: Lake Chad shore - CM-v2-11")
 				activate_noneu
 			)
-			checkbutton("CM12" #cm12): (
-				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm12","Cameroon: CM12")
+			checkbutton("Cameroon: Tibati - Ngaoundal - CM-v2-12" #cm_v2_12): (
+				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm12_tibati_ngaoundal","Cameroon: Tibati - Ngaoundal - CM-v2-12")
 				activate_noneu
 			)
-			checkbutton("CM13" #cm13): (
-				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm13","Cameroon: CM13")
+			checkbutton("Cameroon: Penja - Manjo - CM-v2-13" #cm_v2_13): (
+				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm13_penja_manjo","Cameroon: Penja - Manjo - CM-v2-13")
 				activate_noneu
 			)
-			checkbutton("CM14" #cm14): (
-				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm14","Cameroon: CM14")
+			checkbutton("Cameroon: Mount Cameroon - CM-v2-14" #cm_v2_14): (
+				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm14_mount_cameroon","Cameroon: Mount Cameroon - CM-v2-14")
 				activate_noneu
 			)
-			checkbutton("CM15" #cm15): (
-				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm15","Cameroon: CM15")
+			checkbutton("Cameroon: Lagdo Lake (Benoue) - CM-v2-15" #cm_v2_15): (
+				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm15_lagdo_lake","Cameroon: Lagdo Lake (Benoue) - CM-v2-15")
 				activate_noneu
-			)
-			checkbutton("CM16" #cm16): (
-				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm16","Cameroon: CM16")
-				activate_noneu
-			)
-			checkbutton("CM17" #cm17): (
-				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm17","Cameroon: CM17")
-				activate_noneu
-			)
-			checkbutton("CM18" #cm18): (
-				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm18","Cameroon: CM18")
-				activate_noneu
-			)
-			checkbutton("CM19" #cm19): (
-				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm19","Cameroon: CM19")
-				activate_noneu
-			)
-			checkbutton("CM20" #cm20): (
-				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm20","Cameroon: CM20")
-				activate_noneu
-			)
+			)		
 		) :name "Cameroon" #cameroon	
-			
+		
 		(	
+			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Colombia overview" #co_nat): (
+				set qgis_download_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/colombia_IUCN_ML_results.zip"
+				set qgis_download_rb_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/colombia_IUCN_RB_results.zip"
+				disable_ctxs("esa.aries.contexts_national.colombia_2024","Colombia overview")
+				activate_national
+			)			
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
-			checkbutton("CO1" #co1): (
-				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co1","Colombia: CO1")
+			checkbutton("Colombia: Nechí, Bajo Cauca, Antioquia - CO_v2_01" #co_v2_01): (
+				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co1_nechi__bajo_cauca__antioquia","Colombia: Nechí, Bajo Cauca, Antioquia - CO_v2_01")
 				activate_noneu
 			)			
-			checkbutton("CO2" #co2): (
-				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co2","Colombia: CO2")
+			checkbutton("Colombia: Nechí, Bajo Cauca, Antioquia - CO_v2_02" #co_v2_02): (
+				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co2_nechi__bajo_cauca__antioquia","Colombia: Nechí, Bajo Cauca, Antioquia - CO_v2_02")
 				activate_noneu
 			)
-			checkbutton("CO3" #co3): (
-				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co3","Colombia: CO3")
+			checkbutton("Colombia: San Jacinto del Cauca, Mojana - CO_v2_03" #co_v2_03): (
+				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co3_san_jacinto_del_cauca__mojana","Colombia: San Jacinto del Cauca, Mojana - CO_v2_03")
 				activate_noneu
 			)			
-			checkbutton("CO4" #co4): (
-				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co4","Colombia: CO4")
+			checkbutton("Colombia: Cuatro Bocas, Pinillos - CO_v2_04" #co_v2_04): (
+				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co4_cuatro_bocas__pinillos","Colombia: Cuatro Bocas, Pinillos - CO_v2_04")
 				activate_noneu
 			)
-			checkbutton("CO5" #co5): (
-				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co5","Colombia: CO5")
+			checkbutton("Colombia: Zipacón, Cundinamarca - CO_v2_05" #co_v2_05): (
+				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co5_zipacon__cundinamarca","Colombia: Zipacón, Cundinamarca - CO_v2_05")
 				activate_noneu
 			)			
-			checkbutton("CO6" #co6): (
-				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co6","Colombia: CO6")
+			checkbutton("Colombia: Las Mercedes, La Apartada, Córdoba - CO_v2_06" #co_v2_06): (
+				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co6_las_mercedes__la_apartada__cordoba","Colombia: Las Mercedes, La Apartada, Córdoba - CO_v2_06")
 				activate_noneu
 			)
-			checkbutton("CO7" #co7): (
-				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co7","Colombia: CO7")
+			checkbutton("Colombia: Sitionuevo, RAP Caribe, Magdalena - CO_v2_07" #co_v2_07): (
+				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co7_sitionuevo__rap_caribe__magdalena","Colombia: Sitionuevo, RAP Caribe, Magdalena - CO_v2_07")
 				activate_noneu
 			)			
-			checkbutton("CO8" #co8): (
-				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co8","Colombia: CO8")
+			checkbutton("Colombia: Magangué, Mojana - CO_v2_08" #co_v2_08): (
+				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co8_magangue__mojana","Colombia: Magangué, Mojana - CO_v2_08")
 				activate_noneu
 			)
-			checkbutton("CO9" #co9): (
-				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co9","Colombia: CO9")
+			checkbutton("Colombia: Viotá, RAP (Especial) Central, Cundinamarca - CO_v2_09" #co_v2_09): (
+				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co9_viota__rap_especial_central__cundinamarca","Colombia: Viotá, RAP (Especial) Central, Cundinamarca - CO_v2_09")
 				activate_noneu
 			)
-			checkbutton("CO10" #co10): (
-				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co10","Colombia: CO10")
+			checkbutton("Colombia: San Antonio del Tequendama, RAP (Especial) Central, Cundinamarca - CO_v2_10" #co_v2_10): (
+				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co10_san_antonio_del_tequendama__rap_especial_central__cundinamarca","Colombia: San Antonio del Tequendama, RAP (Especial) Central, Cundinamarca - CO_v2_10")
 				activate_noneu
 			)
-			checkbutton("CO11" #co11): (
-				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co11","Colombia: CO11")
+			checkbutton("Colombia: La Garrapata, Caucasia, Antioquia - CO_v2_11" #co_v2_11): (
+				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co11_la_garrapata__caucasia__antioquia","Colombia: La Garrapata, Caucasia, Antioquia - CO_v2_11")
 				activate_noneu
 			)			
-			checkbutton("CO12" #co12): (
-				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co12","Colombia: CO12")
+			checkbutton("Colombia: Achí - CO_v2_12" #co_v2_12): (
+				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co12_achi","Colombia: Achí - CO_v2_12")
 				activate_noneu
 			)
-			checkbutton("CO13" #co13): (
-				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co13","Colombia: CO13")
+			checkbutton("Colombia: Nechí, Bajo Cauca, Antioquia - CO_v2_13" #co_v2_13): (
+				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co13_nechi__bajo_cauca__antioquia","Colombia: Nechí, Bajo Cauca, Antioquia - CO_v2_13")
 				activate_noneu
 			)			
-			checkbutton("CO14" #co14): (
-				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co14","Colombia: CO14")
+			checkbutton("Colombia: Beltrán, RAP (Especial) Central, Cundinamarca - CO_v2_14" #co_v2_14): (
+				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co14_beltran__rap_especial_central__cundinamarca","Colombia: Beltrán, RAP (Especial) Central, Cundinamarca - CO_v2_14")
 				activate_noneu
 			)
-			checkbutton("CO15" #co15): (
-				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co15","Colombia: CO15")
+			checkbutton("Colombia: La Unión, San Jorge, Sucre - CO_v2_15" #co_v2_15): (
+				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co15_la_union__san_jorge__sucre","Colombia: La Unión, San Jorge, Sucre - CO_v2_15")
 				activate_noneu
 			)			
-			checkbutton("CO16" #co16): (
-				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co16","Colombia: CO16")
+			checkbutton("Colombia: La Ilusión, Caucasia, Antioquia - CO_v2_16" #co_v2_16): (
+				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co16_la_ilusion__caucasia__antioquia","Colombia: La Ilusión, Caucasia, Antioquia - CO_v2_16")
 				activate_noneu
 			)
-			checkbutton("CO17" #co17): (
-				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co17","Colombia: CO17")
+			checkbutton("Colombia: San Jacinto del Cauca, Mojana - CO_v2_17" #co_v2_17): (
+				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co17_san_jacinto_del_cauca__mojana","Colombia: San Jacinto del Cauca, Mojana - CO_v2_17")
 				activate_noneu
 			)			
-			checkbutton("CO18" #co18): (
-				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co18","Colombia: CO18")
+			checkbutton("Colombia: Sitionuevo, RAP Caribe, Magdalena - CO_v2_18" #co_v2_18): (
+				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co18_sitionuevo__rap_caribe__magdalena","Colombia: Sitionuevo, RAP Caribe, Magdalena - CO_v2_18")
 				activate_noneu
 			)
-			checkbutton("CO19" #co19): (
-				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co19","Colombia: CO19")
+			checkbutton("Colombia: Santa Cruz de Mompox, Isla de Mompós - CO_v2_19" #co_v2_19): (
+				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co19_santa_cruz_de_mompox__isla_de_mompos","Colombia: Santa Cruz de Mompox, Isla de Mompós - CO_v2_19")
 				activate_noneu
 			)
-			checkbutton("CO20" #co20): (
-				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co20","Colombia: CO20")
+			checkbutton("Colombia: Magangué, Mojana - CO_v2_20" #co_v2_20): (
+				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co20_magangue__mojana","Colombia: Magangué, Mojana - CO_v2_20")
 				activate_noneu
 			)
-			checkbutton("CO21" #co21): (
-				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co21","Colombia: CO21")
+			checkbutton("Colombia: Caucasia, Antioquia - CO_v2_21" #co_v2_21): (
+				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co21_caucasia__antioquia","Colombia: Caucasia, Antioquia - CO_v2_21")
 				activate_noneu
 			)			
-			checkbutton("CO22" #co22): (
-				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co22","Colombia: CO22")
+			checkbutton("CO_v2_22" #co_v2_22): (
+				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co22","Colombia: Cienaga el Torno, Magdalena - CO_v2_22")
 				activate_noneu
 			)
-			checkbutton("CO23" #co23): (
-				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co23","Colombia: CO23")
+			checkbutton("Colombia: Silvania, RAP (Especial) Central, Cundinamarca - CO_v2_23" #co_v2_23): (
+				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co23_silvania__rap_especial_central__cundinamarca","Colombia: Silvania, RAP (Especial) Central, Cundinamarca - CO_v2_23")
 				activate_noneu
 			)			
-			checkbutton("CO24" #co24): (
-				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co24","Colombia: CO24")
+			checkbutton("Colombia: Achí - CO_v2_24" #co_v2_24): (
+				disable_ctxs("esa.aries.contexts.colombia_4326_30m_2024_co24_achi","Colombia: Achí - CO_v2_24")
 				activate_noneu
 			)
 			separator(:empty)
 			label(#LL2_CONTEXTS width="100%" fsize="0.95em" :left)
-			checkbutton("Cienaga Grande de Santa Marta CO4" #co4): (
-				disable_ctxs("cu_priority_areas_contexts.colombia_cienaga_grande_de_santa_marta_co4","Colombia: Cienaga Grande de Santa Marta CO4")
+			checkbutton("Colombia: Sucre, La Mojana - Mojana CO1" #co1): (
+				disable_ctxs("cu_priority_areas_contexts.colombia_mojana_co1_sucre__la_mojana","Colombia: Sucre, La Mojana - Mojana CO1")
 				activate_noneu
 			)
-			checkbutton("Santurbán CO7" #co7): (
-				disable_ctxs("cu_priority_areas_contexts.colombia_santurban_co7","Colombia: Santurbán CO7")
+			checkbutton("Colombia: Freetown, Archipelago of San Andrés, Providencia and Santa Catalina - Providencia CO3" #co3): (
+				disable_ctxs("cu_priority_areas_contexts.colombia_providencia_co3_freetown__archipelago_of_san_andres_providencia_and_santa_catalina","Colombia: Freetown, Archipelago of San Andrés, Providencia and Santa Catalina - Providencia CO3")
 				activate_noneu
 			)
-			checkbutton("AP_Drummont/Becerril-Cesar CO10" #co10): (
-				disable_ctxs("cu_priority_areas_contexts.colombia_ap_drummont_becerril_cesar_co10","Colombia: AP_Drummont/Becerril-Cesar CO10")
+			checkbutton("Colombia: Sitionuevo, RAP Caribe, Magdalena - Cienaga Grande de Santa Marta CO4" #co4): (
+				disable_ctxs("cu_priority_areas_contexts.colombia_cienaga_grande_de_santa_marta_co4_sitionuevo__rap_caribe__magdalena","Colombia: Sitionuevo, RAP Caribe, Magdalena - Cienaga Grande de Santa Marta CO4")
+				activate_noneu
+			)
+			checkbutton("Colombia: Llano Grande, Centro, Norte de Santander - Santurbán CO7" #co7): (
+				disable_ctxs("cu_priority_areas_contexts.colombia_santurban_co7_llano_grande__centro__norte_de_santander","Colombia: Llano Grande, Centro, Norte de Santander - Santurbán CO7")
+				activate_noneu
+			)
+			checkbutton("Colombia: Fómeque, Oriente, Cundinamarca - Chingaza CO8" #co8): (
+				disable_ctxs("cu_priority_areas_contexts.colombia_chingaza_co8_fomeque__oriente__cundinamarca","Colombia: Fómeque, Oriente, Cundinamarca - Chingaza CO8")
+				activate_noneu
+			)
+			checkbutton("Colombia: La Loma, RAP Caribe, Cesar - AP_Drummont/Becerril-Cesar CO10" #co10): (
+				disable_ctxs("cu_priority_areas_contexts.colombia_ap_drummont_becerril_cesar_co10_la_loma__rap_caribe__cesar","Colombia: La Loma, RAP Caribe, Cesar - AP_Drummont/Becerril-Cesar CO10")
+				activate_noneu
+			)
+			checkbutton("Colombia: Puerto Wilches, Yariguíes, Santander - Ap Guane Barrancabermeja CO12" #co12): (
+				disable_ctxs("cu_priority_areas_contexts.colombia_ap_guane_barrancabermeja_co12_puerto_wilches__yariguies__santander","Colombia: Puerto Wilches, Yariguíes, Santander - Ap Guane Barrancabermeja CO12")
+				activate_noneu
+			)
+			checkbutton("Colombia: El Retorno, RAP Amazonía, Guaviare - Arco de deferestación Amazonia CO15" #co15): (
+				disable_ctxs("cu_priority_areas_contexts.colombia_arco_de_deforestacion_amazonia_co15_el_retorno__rap_amazonia__guaviare","Colombia: El Retorno, RAP Amazonía, Guaviare - Arco de deferestación Amazonia CO15")
+				activate_noneu
+			)
+			checkbutton("Colombia: Buenaventura, RAP Pacífico, Valle del Cauca - Buenaventura CO17" #co17): (
+				disable_ctxs("cu_priority_areas_contexts.colombia_buenaventura_co17_buenaventura__rap_pacifico__valle_del_cauca","Colombia: Buenaventura, RAP Pacífico, Valle del Cauca - Buenaventura CO17")
 				activate_noneu
 			)
 		) :name "Colombia" #colombia
 		
-		(
-			checkbutton("CZ1 " #cz1): (
-				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz1","Czech Republic: CZ1")
+		(		
+			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Czech Republic overview" #cz_nat): (
+				set qgis_download_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/czechia_EUNIS_ML_results.zip"
+				disable_ctxs("esa.aries.contexts_national.czechrepublic_2024","Czech Republic overview")
+				activate_national_eu
+			)
+			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
+			
+			checkbutton("Czech Republic: místní části Českého Brodu, Central Bohemian Region - CZ_v2_01" #cz_v2_01): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz1_mistni_casti_ceskeho_brodu__central_bohemian_region","Czech Republic: místní části Českého Brodu, Central Bohemian Region - CZ_v2_01")
 				activate_eu
 			)
-8			checkbutton("CZ2 " #cz2): (
-				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz2","Czech Republic: CZ2")
+			checkbutton("Czech Republic: Horní Štěpánov, Olomouc Region - CZ_v2_02" #cz_v2_02): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz2_horni_stepanov__olomouc_region","Czech Republic: Horní Štěpánov, Olomouc Region - CZ_v2_02")
 				activate_eu
 			)
-			checkbutton("CZ3 " #cz3): (
-				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz3","Czech Republic: CZ3")
+			checkbutton("Czech Republic: Těšíkov, Olomouc Region - CZ_v2_03" #cz_v2_03): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz3_tesikov__olomouc_region","Czech Republic: Těšíkov, Olomouc Region - CZ_v2_03")
 				activate_eu
 			)
-			checkbutton("CZ4 " #cz4): (
-				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz4","Czech Republic: CZ4")
+			checkbutton("Czech Republic: Staatz, Bezirk Mistelbach, Lower Austria - CZ_v2_04" #cz_v2_04): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz4_staatz__bezirk_mistelbach__lower_austria","Czech Republic: Staatz, Bezirk Mistelbach, Lower Austria - CZ_v2_04")
 				activate_eu
 			)	
-			checkbutton("CZ5 " #cz5): (
-				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz5","Czech Republic: CZ5")
+			checkbutton("Czech Republic: Bor u Chroustovic, okres Chrudim, Pardubice Region - CZ_v2_05" #cz_v2_05): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz5_bor_u_chroustovic__okres_chrudim__pardubice_region","Czech Republic: Bor u Chroustovic, okres Chrudim, Pardubice Region - CZ_v2_05")
 				activate_eu
 			)
-			checkbutton("CZ6 " #cz6): (
-				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz6","Czech Republic: CZ6")
+			checkbutton("Czech Republic: Bečkov, okres Trutnov, Hradec Králové Region - CZ_v2_06" #cz_v2_06): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz6_beckov__okres_trutnov__hradec_kralove_region","Czech Republic: Bečkov, okres Trutnov, Hradec Králové Region - CZ_v2_06")
 				activate_eu
 			)
-			checkbutton("CZ7 " #cz7): (
-				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz7","Czech Republic: CZ7")
+			checkbutton("Czech Republic: Strážovice, South Moravian Region - CZ_v2_07" #cz_v2_07): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz7_strazovice__south_moravian_region","Czech Republic: Strážovice, South Moravian Region - CZ_v2_07")
 				activate_eu
 			)
-			checkbutton("CZ8 " #cz8): (
-				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz8","Czech Republic: CZ8")
+			checkbutton("Czech Republic: Stará, Sokolov District, Karlovy Vary Region - CZ_v2_08" #cz_v2_08): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz8_stara__sokolov_district__karlovy_vary_region","Czech Republic: Stará, Sokolov District, Karlovy Vary Region - CZ_v2_08")
 				activate_eu
 			)
-			checkbutton("CZ9 " #cz9): (
-				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz9","Czech Republic: CZ9")
+			checkbutton("Czech Republic: Rakovník, okres Rakovník - CZ_v2_09" #cz_v2_09): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz9_rakovnik__okres_rakovnik","Czech Republic: Rakovník, okres Rakovník - CZ_v2_09")
 				activate_eu
 			)
-			checkbutton("CZ10 " #cz10): (
-				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz10","Czech Republic: CZ10")
+			checkbutton("Czech Republic: Želivec, Central Bohemian Region - CZ_v2_10" #cz_v2_10): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz10_zelivec__central_bohemian_region","Czech Republic: Želivec, Central Bohemian Region - CZ_v2_10")
 				activate_eu
 			)
-			checkbutton("CZ11 " #cz11): (
-				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz11","Czech Republic: CZ11")
+			checkbutton("Czech Republic: okres Karlovy Vary, Karlovy Vary Region - CZ_v2_11" #cz_v2_11): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz11_okres_karlovy_vary__karlovy_vary_region","Czech Republic: okres Karlovy Vary, Karlovy Vary Region - CZ_v2_11")
 				activate_eu
 			)
-8			checkbutton("CZ12 " #cz12): (
-				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz12","Czech Republic: CZ12")
+			checkbutton("Czech Republic: Szklarska Poręba, Karkonosze County, Lower Silesian Voivodeship - CZ_v2_12" #cz_v2_12): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz12_szklarska_poreba__karkonosze_county__lower_silesian_voivodeship","Czech Republic: Szklarska Poręba, Karkonosze County, Lower Silesian Voivodeship - CZ_v2_12")
 				activate_eu
 			)
-			checkbutton("CZ13 " #cz13): (
-				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz13","Czech Republic: CZ13")
+			checkbutton("Czech Republic: Zlín Region - CZ_v2_13" #cz_v2_13): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz13_zlin_region","Czech Republic: Zlín Region - CZ_v2_13")
 				activate_eu
 			)
-			checkbutton("CZ14 " #cz14): (
-				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz14","Czech Republic: CZ14")
+			checkbutton("Czech Republic: Prague - CZ_v2_14" #cz_v2_14): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz14_prague","Czech Republic: Prague - CZ_v2_14")
 				activate_eu
 			)	
-			checkbutton("CZ15 " #cz15): (
-				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz15","Czech Republic: CZ15")
+			checkbutton("Czech Republic: Jesenice, okres Rakovník - CZ_v2_15" #cz_v2_15): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz15_jesenice__okres_rakovnik","Czech Republic: Jesenice, okres Rakovník - CZ_v2_15")
 				activate_eu
 			)
-			checkbutton("CZ16 " #cz16): (
-				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz16","Czech Republic: CZ16")
+			checkbutton("Czech Republic: Kardašova Řečice, South Bohemian Region - CZ_v2_16" #cz_v2_16): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz16_kardasova_recice__south_bohemian_region","Czech Republic: Kardašova Řečice, South Bohemian Region - CZ_v2_16")
 				activate_eu
 			)
-			checkbutton("CZ17 " #cz17): (
-				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz17","Czech Republic: CZ17")
+			checkbutton("Czech Republic: Mašovice, South Moravian Region - CZ_v2_17" #cz_v2_17): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz17_masovice__south_moravian_region","Czech Republic: Mašovice, South Moravian Region - CZ_v2_17")
 				activate_eu
 			)
-			checkbutton("CZ18 " #cz18): (
-				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz18","Czech Republic: CZ18")
+			checkbutton("Czech Republic: Tmaň, okres Beroun - CZ_v2_18" #cz_v2_18): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz18_tman__okres_beroun","Czech Republic: Tmaň, okres Beroun - CZ_v2_18")
 				activate_eu
 			)
-			checkbutton("CZ19 " #cz19): (
-				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz19","Czech Republic: CZ19")
+			checkbutton("Czech Republic: Borotice, South Moravian Region - CZ_v2_19" #cz_v2_19): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz19_borotice__south_moravian_region","Czech Republic: Borotice, South Moravian Region - CZ_v2_19")
 				activate_eu
 			)
-			checkbutton("CZ20 " #cz20): (
-				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz20","Czech Republic: CZ20")
+			checkbutton("Czech Republic: Prague, obvod Praha 6 - CZ_v2_20" #cz_v2_20): (
+				disable_ctxs("esa.aries.contexts.czech_4326_10m_2024_cz20_prague__obvod_praha_6","Czech Republic: Prague, obvod Praha 6 - CZ_v2_20")
 				activate_eu
 			)
+			separator(:empty)
+			label(#LL2_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Krkonossky CZ_02" #cz_02): (
+				disable_ctxs("esa.aries.contexts.czech_republic_krkonossky_cz2","Czech Republic: Krkonossky CZ_02")
+				activate_eu
+			)
+			
 		) :name "Czech Republic" #czec
-		(
-			checkbutton("GG1" #gg1): (
-				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg1","Georgia: GG1")
+
+		(		
+			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Georgia overview" #gg_nat): (
+				set qgis_download_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/georgia_EUNIS_ML_results.zip"
+				disable_ctxs("esa.aries.contexts_national.georgia_2024","Georgia overview")
+				activate_national_eu
+			)
+			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Georgia: Bashi, Samtredia Municipality, Imereti - GG_v2_01" #gg_v2_01): (
+				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg1_bashi__samtredia_municipality__imereti","Georgia: Bashi, Samtredia Municipality, Imereti - GG_v2_01")
 				activate_eu
 			)
-			checkbutton("GG2" #gg2): (
-				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg2","Georgia: GG2")
+			checkbutton("Georgia: Tsilori, Abasha Municipality, Samegrelo-Upper Svaneti - GG_v2_02" #gg_v2_02): (
+				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg2_tsilori__abasha_municipality__samegrelo_upper_svaneti","Georgia: Tsilori, Abasha Municipality, Samegrelo-Upper Svaneti - GG_v2_02")
 				activate_eu
 			)
-			checkbutton("GG3" #gg3): (
-				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg3","Georgia: GG3")
+			checkbutton("Georgia: Gudaleti, Kaspi Municipality, Shida Kartli - GG_v2_03" #gg_v2_03): (
+				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg3_gudaleti__kaspi_municipality__shida_kartli","Georgia: Gudaleti, Kaspi Municipality, Shida Kartli - GG_v2_03")
 				activate_eu
 			)
-			checkbutton("GG4" #gg4): (
-				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg4","Georgia: GG4")
+			checkbutton("Georgia: Mtskheta Municipality, Mtskheta-Mtianeti - GG_v2_04" #gg_v2_04): (
+				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg4_mtskheta_municipality__mtskheta_mtianeti","Georgia: Mtskheta Municipality, Mtskheta-Mtianeti - GG_v2_04")
 				activate_eu
 			)
-			checkbutton("GG5" #gg5): (
-				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg5","Georgia: GG5")
+			checkbutton("Georgia: Kvemo Natanebi, Ozurgeti Municipality, Guria - GG_v2_05" #gg_v2_05): (
+				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg5_kvemo_natanebi__ozurgeti_municipality__guria","Georgia: Kvemo Natanebi, Ozurgeti Municipality, Guria - GG_v2_05")
 				activate_eu
 			)
-			checkbutton("GG6" #gg6): (
-				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg6","Georgia: GG6")
+			checkbutton("Georgia: Zemo Rene, Kaspi Municipality, Shida Kartli - GG_v2_06" #gg_v2_06): (
+				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg6_zemo_rene__kaspi_municipality__shida_kartli","Georgia: Zemo Rene, Kaspi Municipality, Shida Kartli - GG_v2_06")
 				activate_eu
 			)
-			checkbutton("GG7" #gg7): (
-				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg7","Georgia: GG7")
+			checkbutton("GG_v2_07" #gg_v2_07): (
+				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg7","Georgia: Gulripshi - GG_v2_07")
 				activate_eu
 			)
-			checkbutton("GG8" #gg8): (
-				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg8","Georgia: GG8")
+			checkbutton("Georgia: Korolistavi, Khelvachauri Municipality, Autonomous Republic of Adjara - GG_v2_08" #gg_v2_08): (
+				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg8_korolistavi__khelvachauri_municipality__autonomous_republic_of_adjara","Georgia: Korolistavi, Khelvachauri Municipality, Autonomous Republic of Adjara - GG_v2_08")
 				activate_eu
 			)
-			checkbutton("GG9" #gg9): (
-				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg9","Georgia: GG9")
+			checkbutton("Georgia: Gardabani Municipality, Lower Kartli - GG_v2_09" #gg_v2_09): (
+				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg9_gardabani_municipality__lower_kartli","Georgia: Gardabani Municipality, Lower Kartli - GG_v2_09")
 				activate_eu
 			)
-			checkbutton("GG10" #gg10): (
-				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg10","Georgia: GG10")
+			checkbutton("Georgia: Akhalkalaki Municipality, Samtskhe-Javakheti - GG_v2_10" #gg_v2_10): (
+				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg10_akhalkalaki_municipality__samtskhe_javakheti","Georgia: Akhalkalaki Municipality, Samtskhe-Javakheti - GG_v2_10")
 				activate_eu
 			)
-			checkbutton("GG11" #gg11): (
-				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg11","Georgia: GG11")
+			checkbutton("Georgia: Ambrolauri Municipality, Racha-Lechkhumi and Kvemo Svaneti - GG_v2_11" #gg_v2_11): (
+				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg11_ambrolauri_municipality__racha_lechkhumi_and_kvemo_svaneti","Georgia: Ambrolauri Municipality, Racha-Lechkhumi and Kvemo Svaneti - GG_v2_11")
 				activate_eu
 			)
-			checkbutton("GG12" #gg12): (
-				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg12","Georgia: GG12")
+			checkbutton("Georgia: Martvili Municipality, Samegrelo-Upper Svaneti - GG_v2_12" #gg_v2_12): (
+				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg12_martvili_municipality__samegrelo_upper_svaneti","Georgia: Martvili Municipality, Samegrelo-Upper Svaneti - GG_v2_12")
 				activate_eu
 			)
-			checkbutton("GG13" #gg13): (
-				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg13","Georgia: GG13")
+			checkbutton("Georgia: Agwayuara, Ochamchira District, Autonomous Republic of Abkhazia - GG_v2_13" #gg_v2_13): (
+				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg13_agwayuara__ochamchira_district__autonomous_republic_of_abkhazia","Georgia: Agwayuara, Ochamchira District, Autonomous Republic of Abkhazia - GG_v2_13")
 				activate_eu
 			)
-			checkbutton("GG14" #gg14): (
-				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg14","Georgia: GG14")
+			checkbutton("Georgia: Lentekhi Municipality, Racha-Lechkhumi and Kvemo Svaneti - GG_v2_14" #gg_v2_14): (
+				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg14_lentekhi_municipality__racha_lechkhumi_and_kvemo_svaneti","Georgia: Lentekhi Municipality, Racha-Lechkhumi and Kvemo Svaneti - GG_v2_14")
 				activate_eu
 			)
-			checkbutton("GG15" #gg15): (
-				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg15","Georgia: GG15")
+			checkbutton("Georgia: Skuri, Tsalenjikha Municipality, Samegrelo-Upper Svaneti - GG_v2_15" #gg_v2_15): (
+				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg15_skuri__tsalenjikha_municipality__samegrelo_upper_svaneti","Georgia: Skuri, Tsalenjikha Municipality, Samegrelo-Upper Svaneti - GG_v2_15")
 				activate_eu
 			)
-			checkbutton("GG16" #gg16): (
-				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg16","Georgia: GG16")
+			checkbutton("Georgia: Kvareli, Kvareli Municipality, Kakheti - GG_v2_16" #gg_v2_16): (
+				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg16_kvareli__kvareli_municipality__kakheti","Georgia: Kvareli, Kvareli Municipality, Kakheti - GG_v2_16")
 				activate_eu
 			)
-			checkbutton("GG17" #gg17): (
-				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg17","Georgia: GG17")
+			checkbutton("Georgia: Tianeti Municipality, Mtskheta-Mtianeti - GG_v2_17" #gg_v2_17): (
+				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg17_tianeti_municipality__mtskheta_mtianeti","Georgia: Tianeti Municipality, Mtskheta-Mtianeti - GG_v2_17")
 				activate_eu
 			)
-			checkbutton("GG18" #gg18): (
-				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg18","Georgia: GG18")
+			checkbutton("Georgia: Gulrypsh District, Autonomous Republic of Abkhazia - GG_v2_18" #gg_v2_18): (
+				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg18_gulrypsh_district__autonomous_republic_of_abkhazia","Georgia: Gulrypsh District, Autonomous Republic of Abkhazia - GG_v2_18")
 				activate_eu
 			)
-			checkbutton("GG19" #gg19): (
-				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg19","Georgia: GG19")
+			checkbutton("Georgia: Toloshi, Aspindza Municipality, Samtskhe-Javakheti - GG_v2_19" #gg_v2_19): (
+				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg19_toloshi__aspindza_municipality__samtskhe_javakheti","Georgia: Toloshi, Aspindza Municipality, Samtskhe-Javakheti - GG_v2_19")
 				activate_eu
 			)
-			checkbutton("GG20" #gg20): (
-				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg20","Georgia: GG20")
+			checkbutton("Georgia: Dusheti Municipality, Mtskheta-Mtianeti - GG_v2_20" #gg_v2_20): (
+				disable_ctxs("esa.aries.contexts.georgia_4326_30m_2024_gg20_dusheti_municipality__mtskheta_mtianeti","Georgia: Dusheti Municipality, Mtskheta-Mtianeti - GG_v2_20")
+				activate_eu
+			)
+			separator(:empty)
+			label(#LL2_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Guria GG_01" #gg_01): (
+				disable_ctxs("esa.aries.contexts.georgia_guria_ge1","Georgia: Guria GG_01")
 				activate_eu
 			)
 		) :name "Georgia" #georgia		
-		(
-			checkbutton("GR1 " #gr1): (
-				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr1","Greece: GR1")
+		(		
+			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Greece overview" #gr_nat): (
+				set qgis_download_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/greece_EUNIS_ML_results.zip"
+				disable_ctxs("esa.aries.contexts_national.greece_2024","Greece overview")
+				activate_national_eu
+			)
+			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Greece: Municipal Unit of Tegea, Arcadia Regional Unit, Peloponnese Region - GR_v2_01" #gr_v2_01): (
+				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr1_municipal_unit_of_tegea__arcadia_regional_unit__peloponnese_region","Greece: Municipal Unit of Tegea, Arcadia Regional Unit, Peloponnese Region - GR_v2_01")
 				activate_eu
 			)
-			checkbutton("GR2 " #gr2): (
-				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr2","Greece: GR2")
+			checkbutton("Greece: Kefallonia Regional Unit, Ionian Islands - GR_v2_02" #gr_v2_02): (
+				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr2_kefallonia_regional_unit__ionian_islands","Greece: Kefallonia Regional Unit, Ionian Islands - GR_v2_02")
 				activate_eu
 			)
-			checkbutton("GR3 " #gr3): (
-				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr3","Greece: GR3")
+			checkbutton("Greece: Rethymno Regional Unit, Region of Crete - GR_v2_03" #gr_v2_03): (
+				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr3_rethymno_regional_unit__region_of_crete","Greece: Rethymno Regional Unit, Region of Crete - GR_v2_03")
 				activate_eu
 			)
-			checkbutton("GR4 " #gr4): (
-				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr4","Greece: GR4")
+			checkbutton("Greece: Florina Municipal Unit, Florina Regional Unit, Western Macedonia - GR_v2_04" #gr_v2_04): (
+				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr4_florina_municipal_unit__florina_regional_unit__western_macedonia","Greece: Florina Municipal Unit, Florina Regional Unit, Western Macedonia - GR_v2_04")
 				activate_eu
 			)
-			checkbutton("GR5 " #gr5): (
-				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr5","Greece: GR5")
+			checkbutton("Greece: Nikos Kazantzakis Municipal Unit, Heraklion Regional Unit, Region of Crete - GR_v2_05" #gr_v2_05): (
+				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr5_nikos_kazantzakis_municipal_unit__heraklion_regional_unit__region_of_crete","Greece: Nikos Kazantzakis Municipal Unit, Heraklion Regional Unit, Region of Crete - GR_v2_05")
 				activate_eu
 			)
-			checkbutton("GR6 " #gr6): (
-				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr6","Greece: GR6")
+			checkbutton("Greece: Gortyna Municipal Unit, Heraklion Regional Unit, Region of Crete - GR_v2_06" #gr_v2_06): (
+				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr6_gortyna_municipal_unit__heraklion_regional_unit__region_of_crete","Greece: Gortyna Municipal Unit, Heraklion Regional Unit, Region of Crete - GR_v2_06")
 				activate_eu
 			)
-			checkbutton("GR7 " #gr7): (
-				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr7","Greece: GR7")
+			checkbutton("Greece: Souda, Chania Regional Unit, Region of Crete - GR_v2_07" #gr_v2_07): (
+				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr7_souda__chania_regional_unit__region_of_crete","Greece: Souda, Chania Regional Unit, Region of Crete - GR_v2_07")
 				activate_eu
 			)
-			checkbutton("GR8 " #gr8): (
-				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr8","Greece: GR8")
+			checkbutton("Greece: Lagyna, Thessaloniki Regional Unit, Central Macedonia - GR_v2_08" #gr_v2_08): (
+				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr8_lagyna__thessaloniki_regional_unit__central_macedonia","Greece: Lagyna, Thessaloniki Regional Unit, Central Macedonia - GR_v2_08")
 				activate_eu
 			)
-			checkbutton("GR9 " #gr9): (
-				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr9","Greece: GR9")
+			checkbutton("Greece: Chania Regional Unit, Region of Crete - GR_v2_09" #gr_v2_09): (
+				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr9_chania_regional_unit__region_of_crete","Greece: Chania Regional Unit, Region of Crete - GR_v2_09")
 				activate_eu
 			)
-			checkbutton("GR10 " #gr10): (
-				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr10","Greece: GR10")
+			checkbutton("Greece: Elis Regional Unit, Western Greece - GR_v2_10" #gr_v2_10): (
+				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr10_elis_regional_unit__western_greece","Greece: Elis Regional Unit, Western Greece - GR_v2_10")
 				activate_eu
 			)
-			checkbutton("GR11 " #gr11): (
-				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr11","Greece: GR11")
+			checkbutton("Greece: Kokkino Chorio, Chania Regional Unit, Region of Crete - GR_v2_11" #gr_v2_11): (
+				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr11_kokkino_chorio__chania_regional_unit__region_of_crete","Greece: Kokkino Chorio, Chania Regional Unit, Region of Crete - GR_v2_11")
 				activate_eu
 			)
-			checkbutton("GR12 " #gr12): (
-				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr12","Greece: GR12")
+			checkbutton("Greece: Naxos Regional Unit, South Aegean - GR_v2_12" #gr_v2_12): (
+				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr12_naxos_regional_unit__south_aegean","Greece: Naxos Regional Unit, South Aegean - GR_v2_12")
 				activate_eu
 			)
-			checkbutton("GR13 " #gr13): (
-				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr13","Greece: GR13")
+			checkbutton("Greece: Agios Nikolaos Municipal Unit, Lasithi Regional Unit, Region of Crete - GR_v2_13" #gr_v2_13): (
+				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr13_agios_nikolaos_municipal_unit__lasithi_regional_unit__region_of_crete","Greece: Agios Nikolaos Municipal Unit, Lasithi Regional Unit, Region of Crete - GR_v2_13")
 				activate_eu
 			)
-			checkbutton("GR14 " #gr14): (
-				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr14","Greece: GR14")
+			checkbutton("Greece: Municipal Unit of Stymfalia, Corinthia Regional Unit, Peloponnese Region - GR_v2_14" #gr_v2_14): (
+				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr14_municipal_unit_of_stymfalia__corinthia_regional_unit__peloponnese_region","Greece: Municipal Unit of Stymfalia, Corinthia Regional Unit, Peloponnese Region - GR_v2_14")
 				activate_eu
 			)
-			checkbutton("GR15 " #gr15): (
-				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr15","Greece: GR15")
+			checkbutton("Greece: Chania Regional Unit, Region of Crete - GR_v2_15" #gr_v2_15): (
+				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr15_chania_regional_unit__region_of_crete","Greece: Chania Regional Unit, Region of Crete - GR_v2_15")
 				activate_eu
 			)
-			checkbutton("GR16 " #gr16): (
-				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr16","Greece: GR16")
+			checkbutton("Greece: Municipal Unit of Paravola, Aetolia-Acarnania Regional Unit, Western Greece - GR_v2_16" #gr_v2_16): (
+				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr16_municipal_unit_of_paravola__aetolia_acarnania_regional_unit__western_greece","Greece: Municipal Unit of Paravola, Aetolia-Acarnania Regional Unit, Western Greece - GR_v2_16")
 				activate_eu
 			)
-			checkbutton("GR17 " #gr17): (
-				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr17","Greece: GR17")
+			checkbutton("Greece: Municipal Unit of Etoliko, Aetolia-Acarnania Regional Unit, Western Greece - GR_v2_17" #gr_v2_17): (
+				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr17_municipal_unit_of_etoliko__aetolia_acarnania_regional_unit__western_greece","Greece: Municipal Unit of Etoliko, Aetolia-Acarnania Regional Unit, Western Greece - GR_v2_17")
 				activate_eu
 			)
-			checkbutton("GR18 " #gr18): (
-				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr18","Greece: GR18")
+			checkbutton("Greece: Sitia Municipal Unit, Lasithi Regional Unit, Region of Crete - GR_v2_18" #gr_v2_18): (
+				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr18_sitia_municipal_unit__lasithi_regional_unit__region_of_crete","Greece: Sitia Municipal Unit, Lasithi Regional Unit, Region of Crete - GR_v2_18")
 				activate_eu
 			)
-			checkbutton("GR19 " #gr19): (
-				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr19","Greece: GR19")
+			checkbutton("Greece: Armeni, Rethymno Regional Unit, Region of Crete - GR_v2_19" #gr_v2_19): (
+				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr19_armeni__rethymno_regional_unit__region_of_crete","Greece: Armeni, Rethymno Regional Unit, Region of Crete - GR_v2_19")
 				activate_eu
 			)
-			checkbutton("GR20 " #gr20): (
-				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr20","Greece: GR20")
+			checkbutton("Greece: Chersonisos Municipal Unit, Heraklion Regional Unit, Region of Crete - GR_v2_20" #gr_v2_20): (
+				disable_ctxs("esa.aries.contexts.greece_4326_10m_2024_gr20_chersonisos_municipal_unit__heraklion_regional_unit__region_of_crete","Greece: Chersonisos Municipal Unit, Heraklion Regional Unit, Region of Crete - GR_v2_20")
+				activate_eu
+			)
+			separator(:empty)
+			label(#LL2_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Kefalonia GR_03" #gr_03): (
+				disable_ctxs("esa.aries.contexts.greece_kefalonia_z_el3","Greece: Kefalonia GR_03")
 				activate_eu
 			)
 		) :name "Greece" #greece			
-		(
-			checkbutton("NO1 " #no1): (
-				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no1","Norway: NO1")
-				activate_eu
-			)
-			checkbutton("NO2 " #no2): (
-				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no2","Norway: NO2")
-				activate_eu
-			)
-			checkbutton("NO3 " #no3): (
-				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no3","Norway: NO3")
-				activate_eu
-			)
-			checkbutton("NO4 " #no4): (
-				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no4","Norway: NO4")
-				activate_eu
-			)
 
-			checkbutton("NO5 " #no5): (
-				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no5","Norway: NO5")
+		(	
+			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Norway overview" #no_nat): (
+				set qgis_download_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/norway_EUNIS_ML_results.zip"
+				disable_ctxs("esa.aries.contexts_national.norway_2024","Norway overview")
+				activate_national_eu
+			)
+			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Norway: Båtsfjord, Finnmark - NO_v2_01" #no_v2_01): (
+				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no1_batsfjord__finnmark","Norway: Båtsfjord, Finnmark - NO_v2_01")
 				activate_eu
 			)
-			checkbutton("NO6 " #no6): (
-				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no6","Norway: NO6")
+			checkbutton("Norway: Vardø, Finnmark - NO_v2_02" #no_v2_02): (
+				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no2_vard__finnmark","Norway: Vardø, Finnmark - NO_v2_02")
 				activate_eu
 			)
-			checkbutton("NO7 " #no7): (
-				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no7","Norway: NO7")
+			checkbutton("Norway: Sør-Aurdal, Innlandet - NO_v2_03" #no_v2_03): (
+				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no3_s_r_aurdal__innlandet","Norway: Sør-Aurdal, Innlandet - NO_v2_03")
 				activate_eu
 			)
-			checkbutton("NO8 " #no8): (
-				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no8","Norway: NO8")
+			checkbutton("Norway: Vardø, Finnmark - NO_v2_04" #no_v2_04): (
+				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no4_vard__finnmark","Norway: Vardø, Finnmark - NO_v2_04")
 				activate_eu
 			)
-			checkbutton("NO9 " #no9): (
-				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no9","Norway: NO9")
+			checkbutton("Norway: Vadsø, Finnmark - NO_v2_05" #no_v2_05): (
+				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no5_vads__finnmark","Norway: Vadsø, Finnmark - NO_v2_05")
 				activate_eu
 			)
-			checkbutton("NO10 " #no10): (
-				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no10","Norway: NO10")
+			checkbutton("Norway: Uvdal, Buskerud - NO_v2_06" #no_v2_06): (
+				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no6_uvdal__buskerud","Norway: Uvdal, Buskerud - NO_v2_06")
 				activate_eu
 			)
-			checkbutton("NO11 " #no11): (
-				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no11","Norway: NO11")
+			checkbutton("Norway: Nore og Uvdal, Buskerud - NO_v2_07" #no_v2_07): (
+				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no7_nore_og_uvdal__buskerud","Norway: Nore og Uvdal, Buskerud - NO_v2_07")
 				activate_eu
 			)
-			checkbutton("NO12 " #no12): (
-				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no12","Norway: NO12")
+			checkbutton("Norway: Nore og Uvdal, Buskerud - NO_v2_08" #no_v2_08): (
+				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no8_nore_og_uvdal__buskerud","Norway: Nore og Uvdal, Buskerud - NO_v2_08")
 				activate_eu
 			)
-			checkbutton("NO13 " #no13): (
-				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no13","Norway: NO13")
+			checkbutton("Norway: Modum, Buskerud - NO_v2_09" #no_v2_09): (
+				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no9_modum__buskerud","Norway: Modum, Buskerud - NO_v2_09")
 				activate_eu
 			)
-			checkbutton("NO14 " #no14): (
-				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no14","Norway: NO14")
+			checkbutton("Norway: Vikersund - NO_v2_10" #no_v2_10): (
+				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no10_vikersund","Norway: Vikersund - NO_v2_10")
 				activate_eu
 			)
-			checkbutton("NO15 " #no15): (
-				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no15","Norway: NO15")
+			checkbutton("Norway: Krødsherad, Buskerud - NO_v2_11" #no_v2_11): (
+				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no11_kr_dsherad__buskerud","Norway: Krødsherad, Buskerud - NO_v2_11")
 				activate_eu
 			)
-			checkbutton("NO16 " #no16): (
-				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no16","Norway: NO16")
+			checkbutton("Norway: Flesberg, Buskerud - NO_v2_12" #no_v2_12): (
+				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no12_flesberg__buskerud","Norway: Flesberg, Buskerud - NO_v2_12")
 				activate_eu
 			)
-			checkbutton("NO17 " #no17): (
-				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no17","Norway: NO17")
+			checkbutton("Norway: Aurskog-Høland, Akershus - NO_v2_13" #no_v2_13): (
+				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no13_aurskog_h_land__akershus","Norway: Aurskog-Høland, Akershus - NO_v2_13")
 				activate_eu
 			)
-			checkbutton("NO18 " #no18): (
-				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no18","Norway: NO18")
+			checkbutton("Norway: Gol, Buskerud - NO_v2_14" #no_v2_14): (
+				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no14_gol__buskerud","Norway: Gol, Buskerud - NO_v2_14")
 				activate_eu
 			)
-			checkbutton("NO19 " #no19): (
-				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no19","Norway: NO19")
+			checkbutton("Norway: Uvdal hyttegrend, Buskerud - NO_v2_15" #no_v2_15): (
+				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no15_uvdal_hyttegrend__buskerud","Norway: Uvdal hyttegrend, Buskerud - NO_v2_15")
 				activate_eu
 			)
-			checkbutton("NO20 " #no20): (
-				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no20","Norway: NO20")
+			checkbutton("Norway: Lunner, Akershus - NO_v2_16" #no_v2_16): (
+				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no16_lunner__akershus","Norway: Lunner, Akershus - NO_v2_16")
 				activate_eu
-			)	
-			checkbutton("Generate Confusion Matrix"  #conf_matrtix): (
-				conf_matrix_request()
 			)				
+			checkbutton("Norway: Hogsetgrenda, Akershus - NO_v2_17" #no_v2_17): (
+				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no17_hogsetgrenda__akershus","Norway: Hogsetgrenda, Akershus - NO_v2_17")
+				activate_eu
+			)
+			checkbutton("Norway: Tanums kommun, Västra Götaland County - NO_v2_18" #no_v2_18): (
+				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no18_tanums_kommun__vastra_gotaland_county","Norway: Tanums kommun, Västra Götaland County - NO_v2_18")
+				activate_eu
+			)
+			checkbutton("Norway: Fredrikstad, Østfold - NO_v2_19" #no_v2_19): (
+				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no19_fredrikstad__stfold","Norway: Fredrikstad, Østfold - NO_v2_19")
+				activate_eu
+			)
+			checkbutton("Norway: Oslo - NO_v2_20" #no_v2_20): (
+				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no20_oslo","Norway: Oslo - NO_v2_20")
+				activate_eu
+			)
+			separator(:empty)
+			label(#LL2_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Norway: Osloviken_1 NO_1_1" #no1_1): (
+				disable_ctxs("cu_priority_areas_contexts.norway_osloviken_no1_1","Norway: Osloviken NO_1_1")
+				activate_eu
+			)
+			checkbutton("Norway: Osloviken_2 NO_1_2" #no1_2): (
+				disable_ctxs("cu_priority_areas_contexts.norway_osloviken_no1_2","Norway: Osloviken NO_1_2")
+				activate_eu
+			)
+			checkbutton("Norway: Osloviken_3 NO_1_3" #no1_3): (
+				disable_ctxs("cu_priority_areas_contexts.norway_osloviken_no1_3","Norway: Osloviken NO_1_3")
+				activate_eu
+			)
+			checkbutton("Norway: Osloviken_4 NO_1_4" #no1_4): (
+				disable_ctxs("cu_priority_areas_contexts.norway_osloviken_no1_4","Norway: Osloviken NO_1_4")
+				activate_eu
+			)			
+			checkbutton("Norway: Båtsfjord - Finnmark NO_2_1" #no2_1): (
+				disable_ctxs("cu_priority_areas_contexts.norway_4326_10m_2024_no2_1_batsfjord__finnmark","Norway: Finnmark NO_2_1")
+				activate_eu
+			)
+			checkbutton("Norway: Vard - Finnmark NO_2_2" #no2_2): (
+				disable_ctxs("cu_priority_areas_contexts.norway_4326_10m_2024_no2_2_vard__finnmark","Norway: Finnmark NO_2_2")
+				activate_eu
+			)
+			checkbutton("Norway: Vard - Finnmark NO_2_3" #no2_3): (
+				disable_ctxs("cu_priority_areas_contexts.norway_4326_10m_2024_no2_3_vard__finnmark","Norway: Finnmark NO_2_3")
+				activate_eu
+			)
+			checkbutton("Norway: Vads - Finnmark NO_2_4" #no2_4): (
+				disable_ctxs("cu_priority_areas_contexts.norway_4326_10m_2024_no2_4_vads__finnmark","Norway: Finnmark NO_2_4")
+				activate_eu
+			)										
 		) :name "Norway" #norway
 		(
+			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Philippines overview" #pl_nat): (
+				set qgis_download_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/philippines_IUCN_ML_results.zip"
+				set qgis_download_rb_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/philippines_IUCN_RB_results.zip"
+				disable_ctxs("esa.aries.contexts_national.philippines_2024","Philippines overview")
+				activate_national
+			)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
-			checkbutton("PL1" #pl1): (
-				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl1","Philippines: PL1")
+			checkbutton("Philippines: Lemery, Calabarzon, Batangas - PL_v2_01" #pl_v2_01): (
+				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl1_lemery__calabarzon__batangas","Philippines: Lemery, Calabarzon, Batangas - PL_v2_01")
 				activate_noneu
 			)
-			checkbutton("PL2" #pl2): (
-				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl2","Philippines: PL2")
+			checkbutton("Philippines: Candaba, Central Luzon, Pampanga - PL_v2_02" #pl_v2_02): (
+				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl2_candaba__central_luzon__pampanga","Philippines: Candaba, Central Luzon, Pampanga - PL_v2_02")
 				activate_noneu
 			)
-			checkbutton("PL3" #pl3): (
-				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl3","Philippines: PL3")
+			checkbutton("Philippines: President Roxas, Western Visayas, Capiz - PL_v2_03" #pl_v2_03): (
+				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl3_president_roxas__western_visayas__capiz","Philippines: President Roxas, Western Visayas, Capiz - PL_v2_03")
 				activate_noneu
 			)
-			checkbutton("PL4" #pl4): (
-				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl4","Philippines: PL4")
+			checkbutton("Philippines: Magdalena, Calabarzon, Laguna - PL_v2_04" #pl_v2_04): (
+				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl4_magdalena__calabarzon__laguna","Philippines: Magdalena, Calabarzon, Laguna - PL_v2_04")
 				activate_noneu
 			)
-			checkbutton("PL5" #pl5): (
-				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl5","Philippines: PL5")
+			checkbutton("Philippines: Santa Margarita, Eastern Visayas, Samar - PL_v2_05" #pl_v2_05): (
+				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl5_santa_margarita__eastern_visayas__samar","Philippines: Santa Margarita, Eastern Visayas, Samar - PL_v2_05")
 				activate_noneu
 			)
-			checkbutton("PL6" #pl6): (
-				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl6","Philippines: PL6")
+			checkbutton("Philippines: Polillo, Calabarzon, Quezon - PL_v2_06" #pl_v2_06): (
+				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl6_polillo__calabarzon__quezon","Philippines: Polillo, Calabarzon, Quezon - PL_v2_06")
 				activate_noneu
 			)
-			checkbutton("PL7" #pl7): (
-				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl7","Philippines: PL7")
+			checkbutton("Philippines: Lubang, Mimaropa, Occidental Mindoro - PL_v2_07" #pl_v2_07): (
+				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl7_lubang__mimaropa__occidental_mindoro","Philippines: Lubang, Mimaropa, Occidental Mindoro - PL_v2_07")
 				activate_noneu
 			)
-			checkbutton("PL8" #pl8): (
-				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl8","Philippines: PL8")
+			checkbutton("Philippines: Pangil, Calabarzon, Laguna - PL_v2_08" #pl_v2_08): (
+				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl8_pangil__calabarzon__laguna","Philippines: Pangil, Calabarzon, Laguna - PL_v2_08")
 				activate_noneu
 			)
-			checkbutton("PL9" #pl9): (
-				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl9","Philippines: PL9")
+			checkbutton("Philippines: Loreto, Caraga, Agusan del Sur - PL_v2_09" #pl_v2_09): (
+				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl9_loreto__caraga__agusan_del_sur","Philippines: Loreto, Caraga, Agusan del Sur - PL_v2_09")
 				activate_noneu
 			)
-			checkbutton("PL10" #pl10): (
-				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl10","Philippines: PL10")
+			checkbutton("Philippines: Santa Ana, Cagayan Valley, Cagayan - PL_v2_10" #pl_v2_10): (
+				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl10_santa_ana__cagayan_valley__cagayan","Philippines: Santa Ana, Cagayan Valley, Cagayan - PL_v2_10")
 				activate_noneu
 			)
-			checkbutton("PL11" #pl11): (
-				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl11","Philippines: PL11")
+			checkbutton("Philippines: Puerto Princesa, Mimaropa - PL_v2_11" #pl_v2_11): (
+				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl11_puerto_princesa__mimaropa","Philippines: Puerto Princesa, Mimaropa - PL_v2_11")
 				activate_noneu
 			)
-			checkbutton("PL12" #pl12): (
-				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl12","Philippines: PL12")
+			checkbutton("Philippines: Matalom, 5th District, Leyte - PL_v2_12" #pl_v2_12): (
+				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl12_matalom__5th_district__leyte","Philippines: Matalom, 5th District, Leyte - PL_v2_12")
 				activate_noneu
 			)
-			checkbutton("PL13" #pl13): (
-				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl13","Philippines: PL13")
+			checkbutton("Philippines: Sumilao, Northern Mindanao, Bukidnon - PL_v2_13" #pl_v2_13): (
+				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl13_sumilao__northern_mindanao__bukidnon","Philippines: Sumilao, Northern Mindanao, Bukidnon - PL_v2_13")
 				activate_noneu
 			)
-			checkbutton("PL14" #pl14): (
-				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl14","Philippines: PL14")
+			checkbutton("Philippines: Virac, Cordillera Administrative Region, Benguet - PL_v2_14" #pl_v2_14): (
+				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl14_virac__cordillera_administrative_region__benguet","Philippines: Virac, Cordillera Administrative Region, Benguet - PL_v2_14")
 				activate_noneu
 			)
-			checkbutton("PL15" #pl15): (
-				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl15","Philippines: PL15")
+			checkbutton("Philippines: Bangan, Central Luzon, Zambales - PL_v2_15" #pl_v2_15): (
+				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl15_bangan__central_luzon__zambales","Philippines: Bangan, Central Luzon, Zambales - PL_v2_15")
 				activate_noneu
 			)
-			checkbutton("PL16" #pl16): (
-				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl16","Philippines: PL16")
+			checkbutton("Philippines: Bagac, Central Luzon, Bataan - PL_v2_16" #pl_v2_16): (
+				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl16_bagac__central_luzon__bataan","Philippines: Bagac, Central Luzon, Bataan - PL_v2_16")
 				activate_noneu
 			)
-			checkbutton("PL17" #pl17): (
-				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl17","Philippines: PL17")
+			checkbutton("Philippines: Claveria, Bicol Region, Masbate - PL_v2_17" #pl_v2_17): (
+				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl17_claveria__bicol_region__masbate","Philippines: Claveria, Bicol Region, Masbate - PL_v2_17")
 				activate_noneu
 			)
-			checkbutton("PL18" #pl18): (
-				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl18","Philippines: PL18")
+			checkbutton("Philippines: Buruanga, Western Visayas, Aklan - PL_v2_18" #pl_v2_18): (
+				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl18_buruanga__western_visayas__aklan","Philippines: Buruanga, Western Visayas, Aklan - PL_v2_18")
 				activate_noneu
 			)
-			checkbutton("PL19" #pl19): (
-				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl19","Philippines: PL19")
+			checkbutton("Philippines: Pitogo, Zamboanga Peninsula, Zamboanga del Sur - PL_v2_19" #pl_v2_19): (
+				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl19_pitogo__zamboanga_peninsula__zamboanga_del_sur","Philippines: Pitogo, Zamboanga Peninsula, Zamboanga del Sur - PL_v2_19")
 				activate_noneu
 			)
-			checkbutton("PL20" #pl20): (
-				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl20","Philippines: PL20")
+			checkbutton("Philippines: Tibiao, Western Visayas, Antique - PL_v2_20" #pl_v2_20): (
+				disable_ctxs("esa.aries.contexts.philippines_4326_30m_2024_pl20_tibiao__western_visayas__antique","Philippines: Tibiao, Western Visayas, Antique - PL_v2_20")
 				activate_noneu
 			)
 			separator(:empty)
 			label(#LL2_CONTEXTS width="100%" fsize="0.95em" :left)
-			checkbutton("Agusan del Sur PH2" #ph2): (
-				disable_ctxs("cu_priority_areas_contexts.philippines_ph2","Philippines: Agusan del Sur PH2")
+			checkbutton("Philippines: La Paz, Caraga, Agusan del Sur - Agusan del Sur PH2" #ph2): (
+				disable_ctxs("cu_priority_areas_contexts.philippines_ph2_la_paz__caraga__agusan_del_sur","Philippines: La Paz, Caraga, Agusan del Sur - Agusan del Sur PH2")
 				activate_noneu
 			)
-			checkbutton("Siquijor PH4" #ph4): (
-				disable_ctxs("cu_priority_areas_contexts.philippines_ph4","Philippines: Siquijor PH4")
+			checkbutton("Philippines: Siquijor, Negros Island Region - Siquijor PH4" #ph4): (
+				disable_ctxs("cu_priority_areas_contexts.philippines_ph4_siquijor__negros_island_region","Philippines: Siquijor, Negros Island Region - Siquijor PH4")
 				activate_noneu
 			)
-			checkbutton("Generate Confusion Matrix"  #conf_matrtix): (
-				conf_matrix_request()
-			)
-//			checkbutton("Mount Mantaligngahan" #ph4): (
-//				disable_ctxs("cu_priority_areas_contexts.philippines_ph4","Philippines: Siquijor PH4")
+//			checkbutton("Philippines: Siquijor, Negros Island Region - Siquijor PH4" #ph4): (
+//				disable_ctxs("cu_priority_areas_contexts.philippines_ph4_siquijor__negros_island_region","Philippines: Siquijor, Negros Island Region - Siquijor PH4")
 //				activate_noneu
 //			)
 		) :name "Philippines" #philippines		
 		(
-			checkbutton("SL1" #sl1): (
-				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl1","Slovakia: SL1")
+			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Slovakia overview" #sl_nat): (
+				set qgis_download_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/slovakia_EUNIS_ML_results.zip"
+				disable_ctxs("esa.aries.contexts_national.slovakia_2024","Slovakia overview")
+				activate_national_eu
+			)
+			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Slovakia: Berg, Bezirk Bruck an der Leitha, Lower Austria - SL_v2_01" #sl_v2_01): (
+				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl1_berg__bezirk_bruck_an_der_leitha__lower_austria","Slovakia: Berg, Bezirk Bruck an der Leitha, Lower Austria - SL_v2_01")
 				activate_eu
 			)
-			checkbutton("SL2" #sl2): (
-				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl2","Slovakia: SL2")
+			checkbutton("Slovakia: Šemša, Region of Košice - SL_v2_02" #sl_v2_02): (
+				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl2_semsa__region_of_kosice","Slovakia: Šemša, Region of Košice - SL_v2_02")
 				activate_eu
 			)
-			checkbutton("SL3" #sl3): (
-				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl3","Slovakia: SL3")
+			checkbutton("Slovakia: Dunajská Lužná, Region of Bratislava - SL_v2_03" #sl_v2_03): (
+				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl3_dunajska_luzna__region_of_bratislava","Slovakia: Dunajská Lužná, Region of Bratislava - SL_v2_03")
 				activate_eu
 			)
-			checkbutton("SL4" #sl4): (
-				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl4","Slovakia: SL4")
+			checkbutton("Slovakia: Vysoké Tatry, Region of Prešov - SL_v2_04" #sl_v2_04): (
+				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl4_vysoke_tatry__region_of_presov","Slovakia: Vysoké Tatry, Region of Prešov - SL_v2_04")
 				activate_eu
 			)
-			checkbutton("SL5" #sl5): (
-				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl5","Slovakia: SL5")
+			checkbutton("Slovakia: Dúbrava, Region of Žilina - SL_v2_05" #sl_v2_05): (
+				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl5_dubrava__region_of_zilina","Slovakia: Dúbrava, Region of Žilina - SL_v2_05")
 				activate_eu
 			)
-			checkbutton("SL6" #sl6): (
-				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl6","Slovakia: SL6")
+			checkbutton("Slovakia: Gánovce, Region of Prešov - SL_v2_06" #sl_v2_06): (
+				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl6_ganovce__region_of_presov","Slovakia: Gánovce, Region of Prešov - SL_v2_06")
 				activate_eu
 			)
-			checkbutton("SL7" #sl7): (
-				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl7","Slovakia: SL7")
+			checkbutton("Slovakia: Pezinok, Region of Bratislava - SL_v2_07" #sl_v2_07): (
+				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl7_pezinok__region_of_bratislava","Slovakia: Pezinok, Region of Bratislava - SL_v2_07")
 				activate_eu
 			)
-			checkbutton("SL8" #sl8): (
-				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl8","Slovakia: SL8")
+			checkbutton("Slovakia: Bohdanovce, Region of Košice - SL_v2_08" #sl_v2_08): (
+				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl8_bohdanovce__region_of_kosice","Slovakia: Bohdanovce, Region of Košice - SL_v2_08")
 				activate_eu
 			)
-			checkbutton("SL9" #sl9): (
-				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl9","Slovakia: SL9")
+			checkbutton("Slovakia: Brezany, Region of Žilina - SL_v2_09" #sl_v2_09): (
+				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl9_brezany__region_of_zilina","Slovakia: Brezany, Region of Žilina - SL_v2_09")
 				activate_eu
 			)
-			checkbutton("SL10" #sl10): (
-				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl10","Slovakia: SL10")
+			checkbutton("Slovakia: Krasňany, Region of Žilina - SL_v2_10" #sl_v2_10): (
+				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl10_krasnany__region_of_zilina","Slovakia: Krasňany, Region of Žilina - SL_v2_10")
 				activate_eu
 			)
-			checkbutton("SL11" #sl11): (
-				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl11","Slovakia: SL11")
+			checkbutton("Slovakia: Piešťany, District of Piešťany - SL_v2_11" #sl_v2_11): (
+				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl11_piestany__district_of_piestany","Slovakia: Piešťany, District of Piešťany - SL_v2_11")
 				activate_eu
 			)
-			checkbutton("SL12" #sl12): (
-				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl12","Slovakia: SL12")
+			checkbutton("Slovakia: Čechynce, District of Nitra - SL_v2_12" #sl_v2_12): (
+				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl12_cechynce__district_of_nitra","Slovakia: Čechynce, District of Nitra - SL_v2_12")
 				activate_eu
 			)
-			checkbutton("SL13" #sl13): (
-				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl13","Slovakia: SL13")
+			checkbutton("Slovakia: Strekov, Region of Nitra - SL_v2_13" #sl_v2_13): (
+				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl13_strekov__region_of_nitra","Slovakia: Strekov, Region of Nitra - SL_v2_13")
 				activate_eu
 			)
-			checkbutton("SL14" #sl14): (
-				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl14","Slovakia: SL14")
+			checkbutton("Slovakia: Pata, Region of Trnava - SL_v2_14" #sl_v2_14): (
+				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl14_pata__region_of_trnava","Slovakia: Pata, Region of Trnava - SL_v2_14")
 				activate_eu
 			)
-			checkbutton("SL15" #sl15): (
-				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl15","Slovakia: SL15")
+			checkbutton("Slovakia: Stupava, Region of Bratislava - SL_v2_15" #sl_v2_15): (
+				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl15_stupava__region_of_bratislava","Slovakia: Stupava, Region of Bratislava - SL_v2_15")
 				activate_eu
 			)
-			checkbutton("SL16" #sl16): (
-				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl16","Slovakia: SL16")
+			checkbutton("Slovakia: Sebedín-Bečov, Region of Banská Bystrica - SL_v2_16" #sl_v2_16): (
+				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl16_sebedin_becov__region_of_banska_bystrica","Slovakia: Sebedín-Bečov, Region of Banská Bystrica - SL_v2_16")
 				activate_eu
 			)
-			checkbutton("SL17" #sl17): (
-				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl17","Slovakia: SL17")
+			checkbutton("Slovakia: Čremošné, Region of Žilina - SL_v2_17" #sl_v2_17): (
+				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl17_cremosne__region_of_zilina","Slovakia: Čremošné, Region of Žilina - SL_v2_17")
 				activate_eu
 			)
-			checkbutton("SL18" #sl18): (
-				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl18","Slovakia: SL18")
+			checkbutton("Slovakia: Skalica, Region of Trnava - SL_v2_18" #sl_v2_18): (
+				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl18_skalica__region_of_trnava","Slovakia: Skalica, Region of Trnava - SL_v2_18")
 				activate_eu
 			)
-			checkbutton("SL19" #sl19): (
-				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl19","Slovakia: SL19")
+			checkbutton("Slovakia: Fiľakovské Kováče, Region of Banská Bystrica - SL_v2_19" #sl_v2_19): (
+				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl19_filakovske_kovace__region_of_banska_bystrica","Slovakia: Fiľakovské Kováče, Region of Banská Bystrica - SL_v2_19")
 				activate_eu
 			)
-			checkbutton("SL20" #sl20): (
-				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl20","Slovakia: SL20")
+			checkbutton("Slovakia: Region of Banská Bystrica - SL_v2_20" #sl_v2_20): (
+				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl20_region_of_banska_bystrica","Slovakia: Region of Banská Bystrica - SL_v2_20")
 				activate_eu
 			)
 		) :name "Slovakia" #slovakia					
 		(
+			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("South Africa overview" #sa_nat): (
+				set qgis_download_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/south_africa_IUCN_ML_results.zip"
+				set qgis_download_rb_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/south_africa_IUCN_RB_results.zip"
+				disable_ctxs("esa.aries.contexts_national.southafrica_2024","South Africa overview")
+				activate_national
+			)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
-			checkbutton("SA1" #sa1): (
-				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa1","South Africa: SA1")
+			checkbutton("South Africa: Cape Agulhas Local Municipality, Overberg District Municipality, Western Cape - SA_v2_01" #sa_v2_01): (
+				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa1_cape_agulhas_local_municipality__overberg_district_municipality__western_cape","South Africa: Cape Agulhas Local Municipality, Overberg District Municipality, Western Cape - SA_v2_01")
 				activate_noneu
 			)
-			checkbutton("SA2" #sa2): (
-				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa2","South Africa: SA2")
+			checkbutton("South Africa: Cederberg Local Municipality, West Coast District Municipality, Western Cape - SA_v2_02" #sa_v2_02): (
+				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa2_cederberg_local_municipality__west_coast_district_municipality__western_cape","South Africa: Cederberg Local Municipality, West Coast District Municipality, Western Cape - SA_v2_02")
 				activate_noneu
 			)
-			checkbutton("SA3" #sa3): (
-				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa3","South Africa: SA3")
+			checkbutton("South Africa: Cape Town Ward 84, City of Cape Town, Western Cape - SA_v2_03" #sa_v2_03): (
+				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa3_cape_town_ward_84__city_of_cape_town__western_cape","South Africa: Cape Town Ward 84, City of Cape Town, Western Cape - SA_v2_03")
 				activate_noneu
 			)
-			checkbutton("SA4" #sa4): (
-				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa4","South Africa: SA4")
+			checkbutton("South Africa: George, Western Cape - SA_v2_04" #sa_v2_04): (
+				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa4_george__western_cape","South Africa: George, Western Cape - SA_v2_04")
 				activate_noneu
 			)
-			checkbutton("SA5" #sa5): (
-				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa5","South Africa: SA5")
+			checkbutton("South Africa: George, Western Cape - SA_v2_05" #sa_v2_05): (
+				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa5_george__western_cape","South Africa: George, Western Cape - SA_v2_05")
 				activate_noneu
 			)
-			checkbutton("SA6" #sa6): (
-				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa6","South Africa: SA6")
+			checkbutton("South Africa: Saldanha Bay Local Municipality, West Coast District Municipality, Western Cape - SA_v2_06" #sa_v2_06): (
+				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa6_saldanha_bay_local_municipality__west_coast_district_municipality__western_cape","South Africa: Saldanha Bay Local Municipality, West Coast District Municipality, Western Cape - SA_v2_06")
 				activate_noneu
 			)
-			checkbutton("SA7" #sa7): (
-				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa7","South Africa: SA7")
+			checkbutton("South Africa: Theewaterskloof Local Municipality, Overberg District Municipality, Western Cape - SA_v2_07" #sa_v2_07): (
+				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa7_theewaterskloof_local_municipality__overberg_district_municipality__western_cape","South Africa: Theewaterskloof Local Municipality, Overberg District Municipality, Western Cape - SA_v2_07")
 				activate_noneu
 			)
-			checkbutton("SA8" #sa8): (
-				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa8","South Africa: SA8")
+			checkbutton("South Africa: George, Western Cape - SA_v2_08" #sa_v2_08): (
+				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa8_george__western_cape","South Africa: George, Western Cape - SA_v2_08")
 				activate_noneu
 			)
-			checkbutton("SA9" #sa9): (
-				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa9","South Africa: SA9")
+			checkbutton("South Africa: George, Western Cape - SA_v2_09" #sa_v2_09): (
+				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa9_george__western_cape","South Africa: George, Western Cape - SA_v2_09")
 				activate_noneu
 			)
-			checkbutton("SA10" #sa10): (
-				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa10","South Africa: SA10")
+			checkbutton("South Africa: George, Western Cape - SA_v2_10" #sa_v2_10): (
+				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa10_george__western_cape","South Africa: George, Western Cape - SA_v2_10")
 				activate_noneu
 			)
-			checkbutton("SA11" #sa11): (
-				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa11","South Africa: SA11")
+			checkbutton("South Africa: Western Cape - SA_v2_11" #sa_v2_11): (
+				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa11_western_cape","South Africa: Western Cape - SA_v2_11")
 				activate_noneu
 			)
-			checkbutton("SA12" #sa12): (
-				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa12","South Africa: SA12")
+			checkbutton("South Africa: Overstrand Local Municipality, Overberg District Municipality, Western Cape - SA_v2_12" #sa_v2_12): (
+				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa12_overstrand_local_municipality__overberg_district_municipality__western_cape","South Africa: Overstrand Local Municipality, Overberg District Municipality, Western Cape - SA_v2_12")
 				activate_noneu
 			)
-			checkbutton("SA13" #sa13): (
-				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa13","South Africa: SA13")
+			checkbutton("South Africa: Western Cape - SA_v2_13" #sa_v2_13): (
+				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa13_western_cape","South Africa: Western Cape - SA_v2_13")
 				activate_noneu
 			)
-			checkbutton("SA14" #sa14): (
-				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa14","South Africa: SA14")
+			checkbutton("South Africa: Overstrand Local Municipality, Overberg District Municipality, Western Cape - SA_v2_14" #sa_v2_14): (
+				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa14_overstrand_local_municipality__overberg_district_municipality__western_cape","South Africa: Overstrand Local Municipality, Overberg District Municipality, Western Cape - SA_v2_14")
 				activate_noneu
 			)
-			checkbutton("SA15" #sa15): (
-				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa15","South Africa: SA15")
+			checkbutton("South Africa: Overstrand Local Municipality, Overberg District Municipality, Western Cape - SA_v2_15" #sa_v2_15): (
+				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa15_overstrand_local_municipality__overberg_district_municipality__western_cape","South Africa: Overstrand Local Municipality, Overberg District Municipality, Western Cape - SA_v2_15")
 				activate_noneu
 			)
-			checkbutton("SA16" #sa16): (
-				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa16","South Africa: SA16")
+			checkbutton("South Africa: Swartland Local Municipality, West Coast District Municipality, Western Cape - SA_v2_16" #sa_v2_16): (
+				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa16_swartland_local_municipality__west_coast_district_municipality__western_cape","South Africa: Swartland Local Municipality, West Coast District Municipality, Western Cape - SA_v2_16")
 				activate_noneu
 			)
-			checkbutton("SA17" #sa17): (
-				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa17","South Africa: SA17")
+			checkbutton("South Africa: George, Western Cape - SA_v2_17" #sa_v2_17): (
+				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa17_george__western_cape","South Africa: George, Western Cape - SA_v2_17")
 				activate_noneu
 			)
-			checkbutton("SA18" #sa18): (
-				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa18","South Africa: SA18")
+			checkbutton("South Africa: Prince Albert Local Municipality, Central Karoo District Municipality, Western Cape - SA_v2_18" #sa_v2_18): (
+				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa18_prince_albert_local_municipality__central_karoo_district_municipality__western_cape","South Africa: Prince Albert Local Municipality, Central Karoo District Municipality, Western Cape - SA_v2_18")
 				activate_noneu
 			)
-			checkbutton("SA19" #sa19): (
-				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa19","South Africa: SA19")
+			checkbutton("South Africa: George, Western Cape - SA_v2_19" #sa_v2_19): (
+				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa19_george__western_cape","South Africa: George, Western Cape - SA_v2_19")
 				activate_noneu
 			)
-			checkbutton("SA20" #sa20): (
-				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa20","South Africa: SA20")
+			checkbutton("SA_v2_20" #sa_v2_20): (
+				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa20","South Africa: SA_v2_20")
 				activate_noneu
 			)
 			separator(:empty)
@@ -815,8 +933,8 @@ action main:
 //				disable_ctxs("","South Africa: Cederberg SA?")
 //				activate_noneu	
 //			)
-			checkbutton("Grootbos SA2" #sa2): (
-				disable_ctxs("cu_priority_areas_contexts.south_africa_grootbos_sa2","South Africa: Grootbos SA2")
+			checkbutton("South Africa: Overstrand Local Municipality, Overberg District Municipality, Western Cape - Grootbos SA2" #sa2): (
+				disable_ctxs("cu_priority_areas_contexts.south_africa_grootbos_sa2_overstrand_local_municipality__overberg_district_municipality__western_cape","South Africa: Overstrand Local Municipality, Overberg District Municipality, Western Cape - Grootbos SA2")
 				activate_noneu	
 			)
 //			checkbutton("Hottentots mountains SA?" #sa): (
@@ -825,91 +943,98 @@ action main:
 //			)
 		) :name "South Africa" #sa
 		(
+			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Uganda overview" #ug_nat): (
+				set qgis_download_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/uganda_IUCN_ML_results.zip"
+				set qgis_download_rb_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/uganda_IUCN_RB_results.zip"
+				disable_ctxs("esa.aries.contexts_national.uganda_2024","Uganda overview")
+				activate_national
+			)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
-			checkbutton("UG1" #ug1): (
-				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug1","Uganda: UG1")
+			checkbutton("Uganda: Kyamuswa, Kalangala - UG_v2_01" #ug_v2_01): (
+				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug1_kyamuswa__kalangala","Uganda: Kyamuswa, Kalangala - UG_v2_01")
 				activate_noneu
 			)
-			checkbutton("UG2" #ug2): (
-				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug2","Uganda: UG2")
+			checkbutton("Uganda: Entebbe City, Central Region - UG_v2_02" #ug_v2_02): (
+				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug2_entebbe_city__central_region","Uganda: Entebbe City, Central Region - UG_v2_02")
 				activate_noneu
 			)
-			checkbutton("UG3" #ug3): (
-				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug3","Uganda: UG3")
+			checkbutton("Uganda: Buvuma - UG_v2_03" #ug_v2_03): (
+				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug3_buvuma","Uganda: Buvuma - UG_v2_03")
 				activate_noneu
 			)
-			checkbutton("UG4" #ug4): (
-				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug4","Uganda: UG4")
+			checkbutton("Uganda: Eastern Region, Namayingo - UG_v2_04" #ug_v2_04): (
+				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug4_eastern_region__namayingo","Uganda: Eastern Region, Namayingo - UG_v2_04")
 				activate_noneu
 			)
-			checkbutton("UG5" #ug5): (
-				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug5","Uganda: UG5")
+			checkbutton("Uganda: Kilibi, Koboko - UG_v2_05" #ug_v2_05): (
+				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug5_kilibi__koboko","Uganda: Kilibi, Koboko - UG_v2_05")
 				activate_noneu
 			)
-			checkbutton("UG6" #ug6): (
-				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug6","Uganda: UG6")
+			checkbutton("Uganda: Goru, Mpigi - UG_v2_06" #ug_v2_06): (
+				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug6_goru__mpigi","Uganda: Goru, Mpigi - UG_v2_06")
 				activate_noneu
 			)
-			checkbutton("UG7" #ug7): (
-				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug7","Uganda: UG7")
+			checkbutton("Uganda: Bilimiti, Zombo - UG_v2_07" #ug_v2_07): (
+				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug7_bilimiti__zombo","Uganda: Bilimiti, Zombo - UG_v2_07")
 				activate_noneu
 			)
-			checkbutton("UG8" #ug8): (
-				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug8","Uganda: UG8")
+			checkbutton("Uganda: Kamuri, Rukungiri - UG_v2_08" #ug_v2_08): (
+				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug8_kamuri__rukungiri","Uganda: Kamuri, Rukungiri - UG_v2_08")
 				activate_noneu
 			)
-			checkbutton("UG9" #ug9): (
-				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug9","Uganda: UG9")
+			checkbutton("Uganda: Kangoma, Bunyangabu - UG_v2_09" #ug_v2_09): (
+				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug9_kangoma__bunyangabu","Uganda: Kangoma, Bunyangabu - UG_v2_09")
 				activate_noneu
 			)
-			checkbutton("UG10" #ug10): (
-				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug10","Uganda: UG10")
+			checkbutton("Uganda: Mbiwe, Hoima - UG_v2_10" #ug_v2_10): (
+				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug10_mbiwe__hoima","Uganda: Mbiwe, Hoima - UG_v2_10")
 				activate_noneu
 			)
-			checkbutton("UG11" #ug11): (
-				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug11","Uganda: UG11")
+			checkbutton("Uganda: Buturwa, Rukungiri - UG_v2_11" #ug_v2_11): (
+				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug11_buturwa__rukungiri","Uganda: Buturwa, Rukungiri - UG_v2_11")
 				activate_noneu
 			)
-			checkbutton("UG12" #ug12): (
-				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug12","Uganda: UG12")
+			checkbutton("Uganda: Teso East Forest Reserve, Kyotera - UG_v2_12" #ug_v2_12): (
+				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug12_teso_east_forest_reserve__kyotera","Uganda: Teso East Forest Reserve, Kyotera - UG_v2_12")
 				activate_noneu
 			)
-			checkbutton("UG13" #ug13): (
-				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug13","Uganda: UG13")
+			checkbutton("Uganda: Kyabakwerere, Kamwenge - UG_v2_13" #ug_v2_13): (
+				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug13_kyabakwerere__kamwenge","Uganda: Kyabakwerere, Kamwenge - UG_v2_13")
 				activate_noneu
 			)
-			checkbutton("UG14" #ug14): (
-				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug14","Uganda: UG14")
+			checkbutton("Uganda: Kiyombe, Nyagatare District, Eastern Province - UG_v2_14" #ug_v2_14): (
+				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug14_kiyombe__nyagatare_district__eastern_province","Uganda: Kiyombe, Nyagatare District, Eastern Province - UG_v2_14")
 				activate_noneu
 			)
-			checkbutton("UG15" #ug15): (
-				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug15","Uganda: UG15")
+			checkbutton("Uganda: Kikube, Masindi - UG_v2_15" #ug_v2_15): (
+				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug15_kikube__masindi","Uganda: Kikube, Masindi - UG_v2_15")
 				activate_noneu
 			)
-			checkbutton("UG16" #ug16): (
-				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug16","Uganda: UG16")
+			checkbutton("Uganda: Namba, Bugisa sub-region, Namisindwa - UG_v2_16" #ug_v2_16): (
+				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug16_namba__bugisa_sub_region__namisindwa","Uganda: Namba, Bugisa sub-region, Namisindwa - UG_v2_16")
 				activate_noneu
 			)
-			checkbutton("UG17" #ug17): (
-				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug17","Uganda: UG17")
+			checkbutton("Uganda: Nsozi, Kikuube - UG_v2_17" #ug_v2_17): (
+				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug17_nsozi__kikuube","Uganda: Nsozi, Kikuube - UG_v2_17")
 				activate_noneu
 			)
-			checkbutton("UG18" #ug18): (
-				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug18","Uganda: UG18")
+			checkbutton("Uganda: Kamusenene, Mubende - UG_v2_18" #ug_v2_18): (
+				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug18_kamusenene__mubende","Uganda: Kamusenene, Mubende - UG_v2_18")
 				activate_noneu
 			)
-			checkbutton("UG19" #ug19): (
-				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug19","Uganda: UG19")
+			checkbutton("Uganda: Kasyoha Kitomi Fr, Buhweju - UG_v2_19" #ug_v2_19): (
+				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug19_kasyoha_kitomi_fr__buhweju","Uganda: Kasyoha Kitomi Fr, Buhweju - UG_v2_19")
 				activate_noneu
 			)
-			checkbutton("UG20" #ug20): (
-				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug20","Uganda: UG20")
+			checkbutton("Uganda: Kikuube - UG_v2_20" #ug_v2_20): (
+				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug20_kikuube","Uganda: Kikuube - UG_v2_20")
 				activate_noneu
 			)
 			separator(:empty)
 			label(#LL2_CONTEXTS width="100%" fsize="0.95em" :left)
-			checkbutton("Bugungu UG3" #ug3): (
-				disable_ctxs("cu_priority_areas_contexts.uganda_bugungu_ug3","Uganda: Bugungu UG3")
+			checkbutton("Uganda: Kinyanga, Masindi - Bugungu UG3" #ug3): (
+				disable_ctxs("cu_priority_areas_contexts.uganda_bugungu_ug3_kinyanga__masindi","Uganda: Kinyanga, Masindi - Bugungu UG3")
 				activate_noneu
 			)	
 			checkbutton("Generate Confusion Matrix"  #conf_matrtix): (
@@ -917,86 +1042,92 @@ action main:
 			)
 		) :name "Uganda" #uganda
 		(	
+			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
+			checkbutton("Vietnam overview" #vn_nat): (
+				set qgis_download_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/vietnam_IUCN_ML_results.zip"
+				set qgis_download_rb_url "https://github.com/ESA-WEED-project/ESA-WEED-user-guide/raw/refs/heads/feature/data_viewer/qgis_proejcts/data_viewer/vietnam_IUCN_RB_results.zip"
+				disable_ctxs("esa.aries.contexts_national.vietnam_2024","Vietnam overview")
+				activate_national
+			)
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)		
-			checkbutton("VN1" #vn1): (
-				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn1","Vietnam: VN1")
+			checkbutton("Vietnam: Tiên Đồng Commune, Nghệ An Province - VN_v2_01" #vn_v2_01): (
+				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn1_tien_ong_commune__nghe_an_province","Vietnam: Tiên Đồng Commune, Nghệ An Province - VN_v2_01")
 				activate_noneu
 			)
-			checkbutton("VN2" #vn2): (
-				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn2","Vietnam: VN2")
+			checkbutton("Vietnam: Đà Nẵng - VN_v2_02" #vn_v2_02): (
+				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn2_a_nang","Vietnam: Đà Nẵng - VN_v2_02")
 				activate_noneu
 			)
-			checkbutton("VN3" #vn3): (
-				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn3","Vietnam: VN3")
+			checkbutton("Vietnam: Quang Ninh City - VN_v2_03" #vn_v2_03): (
+				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn3_quang_ninh_city","Vietnam: Quang Ninh City - VN_v2_03")
 				activate_noneu
 			)
-			checkbutton("VN4" #vn4): (
-				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn4","Vietnam: VN4")
+			checkbutton("Vietnam: Hoi An - VN_v2_04" #vn_v2_04): (
+				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn4_hoi_an","Vietnam: Hoi An - VN_v2_04")
 				activate_noneu
 			)
-			checkbutton("VN5" #vn5): (
-				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn5","Vietnam: VN5")
+			checkbutton("Vietnam: Quang Ninh City, Vân Đồn - VN_v2_05" #vn_v2_05): (
+				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn5_quang_ninh_city__van_on","Vietnam: Quang Ninh City, Vân Đồn - VN_v2_05")
 				activate_noneu
 			)
-
-			checkbutton("VN6" #vn6): (
-				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn6","Vietnam: VN6")
+			checkbutton("Vietnam: Anh Sơn Commune, Nghệ An Province - VN_v2_06" #vn_v2_06): (
+				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn6_anh_son_commune__nghe_an_province","Vietnam: Anh Sơn Commune, Nghệ An Province - VN_v2_06")
 				activate_noneu
 			)
-			checkbutton("VN7" #vn7): (
-				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn7","Vietnam: VN7")
+			checkbutton("Vietnam: Quang Ninh City - VN_v2_07" #vn_v2_07): (
+				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn7_quang_ninh_city","Vietnam: Quang Ninh City - VN_v2_07")
 				activate_noneu
 			)
-			checkbutton("VN8" #vn8): (
-				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn8","Vietnam: VN8")
+			checkbutton("Vietnam: Yên Hòa Commune, Nghệ An Province - VN_v2_08" #vn_v2_08): (
+				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn8_yen_hoa_commune__nghe_an_province","Vietnam: Yên Hòa Commune, Nghệ An Province - VN_v2_08")
 				activate_noneu
 			)
-			checkbutton("VN9" #vn9): (
-				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn9","Vietnam: VN9")
+			checkbutton("Vietnam: Vân Đồn - VN_v2_09" #vn_v2_09): (
+				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn9_van_on","Vietnam: Vân Đồn - VN_v2_09")
 				activate_noneu
 			)
-			checkbutton("VN10" #vn10): (
-				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn10","Vietnam: VN10")
+			checkbutton("Vietnam: Môn Sơn Commune, Nghệ An Province - VN_v2_10" #vn_v2_10): (
+				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn10_mon_son_commune__nghe_an_province","Vietnam: Môn Sơn Commune, Nghệ An Province - VN_v2_10")
 				activate_noneu
 			)
-			checkbutton("VN11" #vn11): (
-				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn11","Vietnam: VN11")
+			checkbutton("Vietnam: Quang Ninh City - VN_v2_11" #vn_v2_11): (
+				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn11_quang_ninh_city","Vietnam: Quang Ninh City - VN_v2_11")
 				activate_noneu
 			)
-			checkbutton("VN12" #vn12): (
-				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn12","Vietnam: VN12")
+			checkbutton("Vietnam: Vân Đồn - VN_v2_12" #vn_v2_12): (
+				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn12_van_on","Vietnam: Vân Đồn - VN_v2_12")
 				activate_noneu
 			)
-			checkbutton("VN13" #vn13): (
-				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn13","Vietnam: VN13")
+			checkbutton("Vietnam: Vân Đồn - VN_v2_13" #vn_v2_13): (
+				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn13_van_on","Vietnam: Vân Đồn - VN_v2_13")
 				activate_noneu
 			)
-			checkbutton("VN14" #vn14): (
-				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn14","Vietnam: VN14")
+			checkbutton("Vietnam: Tương Dương Commune, Nghệ An Province - VN_v2_14" #vn_v2_14): (
+				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn14_tuong_duong_commune__nghe_an_province","Vietnam: Tương Dương Commune, Nghệ An Province - VN_v2_14")
 				activate_noneu
 			)
-			checkbutton("VN15" #vn15): (
-				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn15","Vietnam: VN15")
+			checkbutton("Vietnam: Hải Phòng - VN_v2_15" #vn_v2_15): (
+				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn15_hai_phong","Vietnam: Hải Phòng - VN_v2_15")
 				activate_noneu
 			)
-			checkbutton("VN16" #vn16): (
-				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn16","Vietnam: VN16")
+			checkbutton("Vietnam: Đà Nẵng - VN_v2_16" #vn_v2_16): (
+				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn16_a_nang","Vietnam: Đà Nẵng - VN_v2_16")
 				activate_noneu
 			)
-			checkbutton("VN17" #vn17): (
-				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn17","Vietnam: VN17")
+			checkbutton("Vietnam: Tam Thái Commune, Nghệ An Province - VN_v2_17" #vn_v2_17): (
+				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn17_tam_thai_commune__nghe_an_province","Vietnam: Tam Thái Commune, Nghệ An Province - VN_v2_17")
 				activate_noneu
 			)
-			checkbutton("VN18" #vn18): (
-				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn18","Vietnam: VN18")
+			checkbutton("Vietnam: Dong Trieu - VN_v2_18" #vn_v2_18): (
+				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn18_dong_trieu","Vietnam: Dong Trieu - VN_v2_18")
 				activate_noneu
 			)
-			checkbutton("VN19" #vn19): (
-				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn19","Vietnam: VN19")
+			checkbutton("Vietnam: Tam Quang Commune, Nghệ An Province - VN_v2_19" #vn_v2_19): (
+				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn19_tam_quang_commune__nghe_an_province","Vietnam: Tam Quang Commune, Nghệ An Province - VN_v2_19")
 				activate_noneu
 			)
-			checkbutton("VN20" #vn20): (
-				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn20","Vietnam: VN20")
+			checkbutton("Vietnam: Mường Lống Commune, Nghệ An Province - VN_v2_20" #vn_v2_20): (
+				disable_ctxs("esa.aries.contexts.vietnam_4326_30m_2024_vn20_muong_long_commune__nghe_an_province","Vietnam: Mường Lống Commune, Nghệ An Province - VN_v2_20")
 				activate_noneu
 			)
 			checkbutton("Generate Confusion Matrix"  #conf_matrtix): (
@@ -1004,94 +1135,156 @@ action main:
 			)
 			separator(:empty)
 			label(#LL2_CONTEXTS width="100%" fsize="0.95em" :left)
-			checkbutton("Quang Ninh - Hai Phong VN1" #vn1): (
-				disable_ctxs("cu_priority_areas_contexts.vietnam_quang_ninh__hai_phong_vn1","Vietnam: Quang Ninh - Hai Phong VN1")
+			checkbutton("Vietnam: Quang Ninh City - Hai Phong VN1" #vn1): (
+				disable_ctxs("cu_priority_areas_contexts.vietnam_quang_ninh__hai_phong_vn1_quang_ninh_city","Vietnam: Quang Ninh City - Hai Phong VN1")
 				activate_noneu
 			)
-			checkbutton("Cu Lao Cham - Hoi An VN3" #vn3): (
-				disable_ctxs("cu_priority_areas_contexts.vietnam_cu_lao_cham__hoi_an_vn3","Vietnam: Cu Lao Cham - Hoi An VN3")
+			checkbutton("Vietnam: Hoi An - Hoi An VN3" #vn3): (
+				disable_ctxs("cu_priority_areas_contexts.vietnam_cu_lao_cham__hoi_an_vn3_hoi_an","Vietnam: Hoi An - Hoi An VN3")
 				activate_noneu
 			)
 			checkbutton("Generate Confusion Matrix"  #conf_matrtix): (
 				conf_matrix_request()
 			)
 		) :name "Vietnam" #vietnam	
-		
-
-
 	) :shelf #contexts
-
 	(	
 			separator("Query Ecosystem Types according to:" :iconname "sprout-outline" )
 			(
-				(
+				label(#ML_RESULTS width="100%" fsize="0.95em" :left)
 					checkbutton("Machine Learning (IUCN GET) results" #noneu_mlr :tooltip "Machine Learning (IUCN GET) results"): (
+						alert("This model is computed on demand and may take up to a few hours to process.<br/>If your results don't appear immediately, the computation is running in the background.")
 						submit(esa.aries.ecosystem_extent.ecosystem_type_iucn_get_level3_machine_learning)
 					)
 					checkbutton("Machine Learning (IUCN GET) summary table" #noneu_mlst :tooltip "Machine Learning (IUCN GET) summary table"): (
+						alert("Some intermediate results needed to run this model are computed on demand <br/> and may take up to a few hours to process.<br/> 
+								If your results don't appear immediately, the computation is running in the background.")
 						submit(esa.aries.ecosystem_extent_table.ecosystem_typology_extent_iucn_machine_learning_static)				
-					)					
-					checkbutton("Rule-based (IUCN GET) results" #noneu_rbigr :tooltip "Rule-based (IUCN GET) results"): (
-						submit(esa.aries.ecosystem_extent.ecosystem_type_iucn_get_level3_rule_based) :
-						submit(esa.aries.ecosystem_extent.ecosystem_characteristics)
 					)
-					checkbutton("Rule-based (IUCN GET) summary table" #noneu_rbigst :tooltip "Rule-based (IUCN GET) summary table"): (
-						submit(esa.aries.ecosystem_extent_table.ecosystem_typology_extent_iucn_get_rule_based_basic)				
-					)
-					checkbutton("Hybrid modelling" #noneu_hm :tooltip "Hybrid modelling" :disabled)
-					checkbutton("Headline Indicator A.2 KMGBF - Extent of Natural Ecosystem from Machine Learning (IUCN GET) results" #noneu_a2mlr :tooltip "Headline Indicator A.2 of the Kunming-Montreal Global Biodiversity Framework (GBF)"): (
+					checkbutton("Indicator A.2 KMGBF - Extent of Natural Ecosystems from Machine Learning (IUCN GET) results" #noneu_a2mlr :tooltip "Headline Indicator A.2 of the Kunming-Montreal Global Biodiversity Framework (GBF)"): (
+						alert("Some intermediate results needed to run this model are computed on demand <br/> and may take up to a few hours to process.<br/> 
+								If your results don't appear immediately, the computation is running in the background.")
 						submit(esa.aries.ecosystem_extent.ecosystem_type_iucn_get_level3_machine_learning)
 						submit(esa.aries.ecosystem_extent_table.natural_ecosystem_extent_iucn_get_machine_learning_net_change)
 					)
-					checkbutton("Headline Indicator A.2 KMGBF - Extent of Natural Ecosystem from Rule-based (IUCN GET) results" #noneu_a2rbr :tooltip "Headline Indicator A.2 of the Kunming-Montreal Global Biodiversity Framework (GBF)"): (
-						 submit(esa.aries.ecosystem_extent.ecosystem_type_iucn_get_level3_rule_based) 
-						 submit(esa.aries.ecosystem_extent_table.natural_ecosystem_extent_iucn_get_rule_based_net_change)
-					)	
-					checkbutton("Generate Confusion Matrix"  #conf_matrtix): (
-						conf_matrix_request()
-					)					
-				) :hidden #noneu_obs								
-				(
-					checkbutton("Machine Learning (EUNIS classification) results" #eu_mlr :tooltip "Machine Learning (EUNIS classification) results"): (
-						submit(esa.aries.ecosystem_extent.ecosystem_type_eunis_level2_machine_learning)
+					
+					separator(:empty)
+				label(#RB_RESULTS width="100%" fsize="0.95em" :left)					
+					checkbutton("Rule-based (IUCN GET) results" #noneu_rbigr :tooltip "Rule-based (IUCN GET) results"): (
+						alert("This model is computed on demand and may take up to a few hours to process.<br/>If your results don't appear immediately, the computation is running in the background.")
+						submit(esa.aries.ecosystem_extent.ecosystem_type_iucn_get_level3_rule_based)// : submit(esa.aries.ecosystem_extent.ecosystem_characteristics)
 					)
-					checkbutton("Machine Learning (EUNIS classification) summary table" #eu_mlst :tooltip "Machine Learning (EUNIS classification) summary table"): (
-						submit(esa.aries.ecosystem_extent_table.ecosystem_typology_extent_eunis_machine_learning_static)				
-					)						
-					checkbutton("Rule-based (IUCN GET) results" #eu_rbigr :tooltip "Rule-based (IUCN GET) results" :disabled): (
-						submit(esa.aries.ecosystem_extent.ecosystem_type_iucn_get_level3_rule_based):
-						submit(esa.aries.ecosystem_extent.ecosystem_characteristics)
-					)
-					checkbutton("Rule-based (IUCN GET) summary table" #eu_rbigst :tooltip "Rule-based (IUCN GET) summary table" :disabled): (
+					checkbutton("Rule-based (IUCN GET) summary table" #noneu_rbigst :tooltip "Rule-based (IUCN GET) summary table"): (
+						alert("Some intermediate results needed to run this model are computed on demand <br/> and may take up to a few hours to process.<br/> 
+								If your results don't appear immediately, the computation is running in the background.")
 						submit(esa.aries.ecosystem_extent_table.ecosystem_typology_extent_iucn_get_rule_based_static)				
-					)					
-					checkbutton("Hybrid modelling" #eu_hm :tooltip "Hybrid modelling" :disabled)
-					checkbutton("Headline Indicator A.2 KMGBF - Extent of Natural Ecosystem from Machine Learning (EUNIS) results" #ey_a2mlr :tooltip "Headline Indicator A.2 of the Kunming-Montreal Global Biodiversity Framework (GBF)":disabled 
-						submit(esa.aries.ecosystem.naturalness.eunis_natural_ecosystem_extent)
-						submit(esa.aries.ecosystem.naturalness.natural_ecosystem_extent_eunis)
 					)
-					checkbutton("Headline Indicator A.2 KMGBF - Extent of Natural Ecosystem from Rule-based (IUCN GET) results" #eu_a2rbr :tooltip "Headline Indicator A.2 of the Kunming-Montreal Global Biodiversity Framework (GBF)"): (
+					checkbutton("Indicator A.2 KMGBF - Extent of Natural Ecosystems from Rule-based (IUCN GET) results" #noneu_a2rbr :tooltip "Headline Indicator A.2 of the Kunming-Montreal Global Biodiversity Framework (GBF)"): (
+						 alert("Some intermediate results needed to run this model are computed on demand <br/> and may take up to a few hours to process.<br/> 
+								If your results don't appear immediately, the computation is running in the background.")
 						submit(esa.aries.ecosystem.naturalness.natural_ecosystem_extent_iucn_get_rule_based)
 						submit(esa.aries.ecosystem.naturalness.gbf_indicator_a2_natural_ecosystem_percentage_iucn_get_rule_based_static) 
 					)
-					checkbutton("Headline Indicator A.2 KMGBF - Extent of Natural Ecosystem from Machine Learning (IUCN GET) results" #eu_a2rbr :tooltip "Headline Indicator A.2 of the Kunming-Montreal Global Biodiversity Framework (GBF)"): (
-						submit(esa.aries.ecosystem.naturalness.natural_ecosystem_extent_iucn_get_machine_learning)
-						submit(esa.aries.ecosystem.naturalness.gbf_indicator_a2_natural_ecosystem_percentage_iucn_get__machine_learning_static) 
-					)		
-					checkbutton("Generate Confusion Matrix"  #conf_matrtix): (
-						conf_matrix_request()
-					)			
+					
+					separator(:empty)
+				label(#REF_DATA width="100%" fsize="0.95em" :left)
+					checkbutton("Reference data points from Global Validation dataset (IUCN GET)" #noneu_ref_data :tooltip "Reference data points from Global Validation dataset: original data and IUCN GET classification (rasterized points)"): (
+						submit(esa.aries.ecosystem.reference.global_validation_points) : submit(esa.aries.ecosystem.reference.global_validation_data_iucn_get)
+					)
+										
+					separator(:empty)
+				label(#HM_RESULTS width="100%" fsize="0.95em" :left)
+					checkbutton("Hybrid modelling" #noneu_hm :tooltip "Hybrid modelling" :disabled)
+					separator(:empty)
+
+				) :hidden #noneu_obs								
+				(
+				
+				label(#ML_RESULTS width="100%" fsize="0.95em" :left)
+					checkbutton("Machine Learning (EUNIS classification) results" #eu_mlr :tooltip "Machine Learning (EUNIS classification) results"): (
+						alert("This model is computed on demand and may take up to a few hours to process.<br/>If your results don't appear immediately, the computation is running in the background.")
+						submit(esa.aries.ecosystem_extent.ecosystem_type_eunis_level2_machine_learning)
+					)
+					checkbutton("Machine Learning (EUNIS classification) summary table" #eu_mlst :tooltip "Machine Learning (EUNIS classification) summary table"): (
+						alert("Some intermediate results needed to run this model are computed on demand <br/> and may take up to a few hours to process.<br/> 
+								If your results don't appear immediately, the computation is running in the background.")
+						submit(esa.aries.ecosystem_extent_table.ecosystem_typology_extent_eunis_machine_learning_static)				
+					)
+					checkbutton("Indicator A.2 KMGBF - Extent of Natural Ecosystems from Machine Learning (IUCN GET) results" #eu_a2mlr :tooltip "Headline Indicator A.2 of the Kunming-Montreal Global Biodiversity Framework (GBF)":disabled): (
+						alert("Some intermediate results needed to run this model are computed on demand <br/> and may take up to a few hours to process.<br/> 
+								If your results don't appear immediately, the computation is running in the background.")
+						submit(esa.aries.ecosystem.naturalness.eunis_natural_ecosystem_extent)
+						submit(esa.aries.ecosystem.naturalness.natural_ecosystem_extent_eunis) 
+					)											
+					
+					separator(:empty)
+				label(#RB_RESULTS width="100%" fsize="0.95em" :left)					
+					checkbutton("Rule-based (IUCN GET) results" #eu_rbigr :tooltip "Rule-based (IUCN GET) results" :disabled): (
+						alert("This model is computed on demand and may take up to a few hours to process.<br/>If your results don't appear immediately, the computation is running in the background.")
+						submit(esa.aries.ecosystem_extent.ecosystem_type_iucn_get_level3_rule_based)// : submit(esa.aries.ecosystem_extent.ecosystem_characteristics)
+					)
+					checkbutton("Rule-based (IUCN GET) summary table" #eu_rbigst :tooltip "Rule-based (IUCN GET) summary table" :disabled): (
+						alert("Some intermediate results needed to run this model are computed on demand <br/> and may take up to a few hours to process.<br/> 
+								If your results don't appear immediately, the computation is running in the background.")
+						submit(esa.aries.ecosystem_extent_table.ecosystem_typology_extent_iucn_get_rule_based_static)				
+					)
+
+					separator(:empty)
+				label(#HM_RESULTS width="100%" fsize="0.95em" :left)											
+					checkbutton("Hybrid modelling" #eu_hm :tooltip "Hybrid modelling" :disabled)
+
+					separator(:empty)
+				label(#REF_DATA width="100%" fsize="0.95em" :left)
+					checkbutton("Reference data points from Global Validation dataset (EUNIS)" #eu_ref_data :tooltip "Reference data points from Global Validation dataset: original data and EUNIS classification (rasterized points)"): (
+						submit(esa.aries.ecosystem.reference.global_validation_points) : submit(esa.aries.ecosystem.reference.global_validation_data_eunis)
+					)										
 					hybrid.disable					
 				) :hidden #eu_obs
-			)
+				(
+					checkbutton("Computed Rule-based tiles") : (
+						submit(esa.aries.contexts_national.type_of_rule_based_classification)
+					)
+					checkbutton("Computed Machine Learning tiles"): (
+						submit(esa.aries.contexts_national.type_of_machine_learning_classification)
+					)
+				) :hidden #nat_non_eu_obs
 	) :hidden #queries
-	
 	(
 			label(context_label width="100%" :info #header_label)
 			button(:tooltip "Interrupt computation and reset context" #breset :iconname "close-circle-outline" 
 					color="red-8"
 				): reset_buttons
 	) :hbox :hidden #headers
+	(
+		label("Use the links below to check if your tile is already computed or currently generating: " width="100%" fsize="0.95em" :left)
+		button("IUCN GET (Machine Learning)"): website_iucnget_ml
+		button("IUCN GET (Rule-Based)"): website_iucnget_rb
+
+	):hidden #noneu_computation_links
+	(
+		label("Use the links below to check if your tile is already computed or currently generating: " width="100%" fsize="0.95em" :left)
+		button("EUNIS (Machine Learning)"): website_eunis_ml
+	):hidden #eu_computation_links
+	(
+		label("Which result are you interested in?" width="100%" fsize="0.95em" :left)
+		
+		(checkbutton("Rule-Based"): submit(esa.aries.contexts_national.type_of_rule_based_classification)	
+		):hidden #national_rb_option	
+		
+		checkbutton("Machine Learning"): submit(esa.aries.contexts_national.type_of_machine_learning_classification)	
+		
+		separator(:empty)
+		label("Use the links below to download the results you are interested in, at national scale, as a project to open in QGIS: " width="100%" fsize="0.95em" :left)
+		(
+			button("Download Machine Learning"): qgis_download_country_project
+		) :hidden #national_download_single
+		(
+			button("Download Rule-Based"): qgis_download_country_rb
+			button("Download Machine Learning"): qgis_download_country_project
+		) :hidden #noneu_download_options
+//		 html("https://drive.google.com/file/d/1KLjCrXF-MUmFJVEuLJjvAeJQeTJHsoVC/view")
+//		
+	):hidden #national_queries
 	
 		
 	action conf_matrix_request(): (
@@ -1101,24 +1294,73 @@ action main:
 	)
 	
 	action activate_noneu: (
+//		eu_obs.hide
+//    	eu_computation_links.hide	
 		noneu_obs.show
-		
+		noneu_computation_links.show
 	)
+	
 	action activate_eu: (
+//	    noneu_obs.hide
+//	    noneu_computation_links.hide    
 		eu_obs.show
+		eu_computation_links.show
 	)
-
+	
+	action activate_national: (
+		national_rb_option.show
+		national_obs.show
+		national_queries.show
+		national_download_single.hide
+		noneu_download_options.show
+	)
+	action activate_national_eu:(
+		national_rb_option.hide
+		national_obs.show
+		national_queries.show
+		noneu_download_options.hide
+		national_download_single.show
+	)
 	action disable_ctxs(context_name, context_label): (
 		contexts.hide
 		reset_context.enable
 		header_label.update([context_label])
 		headers.show
+		computation_links.show
 		context([context_name])
 		queries.show
 	)
+
 	action reset_buttons: (
 		headers.hide
 		queries.hide
+		national_rb_option.hide
+		noneu_download_options.hide
+		national_download_single.hide
+//    	noneu_obs.hide
+//    	eu_obs.hide
+//
+//    	noneu_computation_links.hide
+//    	eu_computation_links.hide			
 		context(:reset)
 		reset(:wait)
 	)
+	
+@modal(width=1100, height=650, title="EUNIS (Machine Learning)")
+action website_eunis_ml:
+	html("https://esa-weed-project.github.io/openeo_jobdb_viewer/#url=https%3A%2F%2Fcatalogue.weed.apex.esa.int%2Fcollections%2FMachineLearning-EUNIS2021plus-PROBA-V320-jobdb&refreshIntervalSeconds=30")
+@modal(width=1100, height=650, title="IUCN GET (Machine Learning)")
+action website_iucnget_ml:
+	html("https://esa-weed-project.github.io/openeo_jobdb_viewer/#url=https%3A%2F%2Fcatalogue.weed.apex.esa.int%2Fcollections%2FMachineLearning-IUCNGET-PROBA-V330-jobdb&refreshIntervalSeconds=30")
+@modal(width=1100, height=650, title="IUCN GET (Rule-based)")
+action website_iucnget_rb:
+	html("https://esa-weed-project.github.io/openeo_jobdb_viewer/#url=https%3A%2F%2Fcatalogue.weed.apex.esa.int%2Fcollections%2FRuleBased-EXTENT-V502-jobdb&refreshIntervalSeconds=30")
+@modal(width=1100, height=250, title="Machine Learning Data viewer downloaded, check your local download folder")
+action qgis_download_country_project:
+	html(qgis_download_url)
+
+@modal(width=1100, height=250, title="Rule-Based Data viewer downloaded, check your local download folder")
+action qgis_download_country_rb:
+	html(qgis_download_rb_url)
+//	html("https://drive.google.com/drive/folders/1tMSXQmo4Hu3ZaA6Mf_anN1fGmIN9MOmX?usp=drive_link")
+	

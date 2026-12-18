@@ -1,0 +1,52 @@
+{
+  "urn" : "local:alessio.bulckaen:esa.aries.sandbox:esa_weed_cu_country_boundaries_simplified_epsg4326",
+  "version" : "0.0.1",
+  "adapterType" : "wfs",
+  "localPath" : "esa.aries.sandbox/resources/esa_weed_cu_country_boundaries_simplified_epsg4326",
+  "geometry" : "#s2(11){bbox=[-79.24261474609375 126.79788208007812 -34.8394775390625 71.3847885131836],proj=EPSG:4326}",
+  "projectName" : "esa.aries.sandbox",
+  "localName" : "esa_weed_cu_country_boundaries_simplified_epsg4326",
+  "type" : "OBJECT",
+  "resourceTimestamp" : 1796300638780,
+  "metadata" : {
+    "im:keywords" : "features,cu_country_boundaries_simplified_epsg4326",
+    "dc:title" : "cu_country_boundaries_simplified_epsg4326"
+  },
+  "parameters" : {
+    "serviceUrl" : "https://integration.integratedmodelling.org/geoserver/esa_weed/ows",
+    "wfsVersion" : "1.0.0",
+    "wfsIdentifier" : "esa_weed:cu_country_boundaries_simplified_epsg4326"
+  },
+  "localPaths" : [ ],
+  "history" : [ ],
+  "notifications" : [ ],
+  "attributes" : [ {
+    "name" : "country_na",
+    "type" : "TEXT",
+    "key" : false,
+    "optional" : true,
+    "exampleValue" : null,
+    "index" : 0
+  }, {
+    "name" : "country_co",
+    "type" : "TEXT",
+    "key" : false,
+    "optional" : true,
+    "exampleValue" : null,
+    "index" : 0
+  } ],
+  "spatialExtent" : {
+    "east" : 126.79788208007812,
+    "west" : -79.24261474609375,
+    "north" : 71.3847885131836,
+    "south" : -34.8394775390625,
+    "gridResolution" : null,
+    "gridUnit" : null
+  },
+  "dependencies" : null,
+  "outputs" : null,
+  "categorizables" : [ ],
+  "codelists" : [ ],
+  "availability" : null,
+  "exportFormats" : { }
+}
