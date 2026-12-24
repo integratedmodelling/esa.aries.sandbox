@@ -85,7 +85,7 @@ action main:
 			checkbutton("Cameroon: Lagdo Lake (Benoue) - CM-v2-15" #cm_v2_15): (
 				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm15_lagdo_lake","Cameroon: Lagdo Lake (Benoue) - CM-v2-15")
 				activate_noneu
-			)		
+			)	
 		) :name "Cameroon" #cameroon	
 		
 		(	
@@ -328,7 +328,6 @@ action main:
 				disable_ctxs("esa.aries.contexts.czech_republic_krkonossky_cz2","Czech Republic: Krkonossky CZ_02")
 				activate_eu
 			)
-			
 		) :name "Czech Republic" #czec
 
 		(		
@@ -593,7 +592,7 @@ action main:
 			checkbutton("Norway: Lunner, Akershus - NO_v2_16" #no_v2_16): (
 				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no16_lunner__akershus","Norway: Lunner, Akershus - NO_v2_16")
 				activate_eu
-			)
+			)				
 			checkbutton("Norway: Hogsetgrenda, Akershus - NO_v2_17" #no_v2_17): (
 				disable_ctxs("esa.aries.contexts.norway_4326_10m_2024_no17_hogsetgrenda__akershus","Norway: Hogsetgrenda, Akershus - NO_v2_17")
 				activate_eu
@@ -747,7 +746,7 @@ action main:
 //			checkbutton("Philippines: Siquijor, Negros Island Region - Siquijor PH4" #ph4): (
 //				disable_ctxs("cu_priority_areas_contexts.philippines_ph4_siquijor__negros_island_region","Philippines: Siquijor, Negros Island Region - Siquijor PH4")
 //				activate_noneu
-//			)
+//			)	
 		) :name "Philippines" #philippines		
 		(
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
@@ -836,7 +835,8 @@ action main:
 			checkbutton("Slovakia: Region of Banská Bystrica - SL_v2_20" #sl_v2_20): (
 				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl20_region_of_banska_bystrica","Slovakia: Region of Banská Bystrica - SL_v2_20")
 				activate_eu
-			)
+			)	
+			
 		) :name "Slovakia" #slovakia					
 		(
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
@@ -941,6 +941,7 @@ action main:
 //				disable_ctxs("","South Africa: Cederberg SA?")
 //				activate_noneu	
 //			)
+	
 		) :name "South Africa" #sa
 		(
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
@@ -1036,7 +1037,7 @@ action main:
 			checkbutton("Uganda: Kinyanga, Masindi - Bugungu UG3" #ug3): (
 				disable_ctxs("cu_priority_areas_contexts.uganda_bugungu_ug3_kinyanga__masindi","Uganda: Kinyanga, Masindi - Bugungu UG3")
 				activate_noneu
-			)	
+			)
 		) :name "Uganda" #uganda
 		(	
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
@@ -1206,7 +1207,25 @@ action main:
 								If your results don't appear immediately, the computation is running in the background.")
 						submit(esa.aries.ecosystem.naturalness.eunis_natural_ecosystem_extent)
 						submit(esa.aries.ecosystem.naturalness.natural_ecosystem_extent_eunis) 
-					)											
+					)	
+					
+					checkbutton("Onsite Generate Confusion Matrix"  #conf_matrix_onsite_eunis_ml): (
+						request(
+							"endpoint:https://nifi-api.integratedmodelling.org",
+							"validation_type:Onsite",
+							"typology:EUNIS",
+							"algorithm:ML",
+							"space:true") : "REQUEST_SENT" -> alert(["Confusion Matrix Generation Started"])conf_matrix_request()
+						)
+						
+					checkbutton("Offsite Generate Confusion Matrix"  #conf_matrix_offiste_eunis_ml): (
+						request(
+							"endpoint:https://nifi-api.integratedmodelling.org",
+							"validation_type:Offsite",
+							"typology:EUNIS",
+							"algorithm:ML",
+							"space:true") : "REQUEST_SENT" -> alert(["Confusion Matrix Generation Started"])conf_matrix_request()
+						)										
 					
 					separator(:empty)
 				label(#RB_RESULTS width="100%" fsize="0.95em" :left)					
@@ -1277,12 +1296,15 @@ action main:
 //		
 	):hidden #national_queries
 	
-		
+	
 	action activate_noneu: (
 //		eu_obs.hide
 //    	eu_computation_links.hide	
 		noneu_obs.show
 		noneu_computation_links.show
+		request(
+				"endpoint:https://nifi-api.integratedmodelling.org",
+				"space:true") : "REQUEST_SENT" -> alert(["Confusion Matrix Generation Started"])
 	)
 	
 	action activate_eu: (
