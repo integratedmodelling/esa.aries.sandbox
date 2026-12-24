@@ -28,39 +28,39 @@ action main:
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("Cameroon: Guider - CM-v2-01" #cm_v2_01): (
 				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm1_guider_mayo_oulo","Cameroon: Guider - CM-v2-01")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("Cameroon: Kilum-Ijim / Lake Oku - CM-v2-02" #cm_v2_02): (
 				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm2_kilum_ijim_lake_oku","Cameroon: Kilum-Ijim / Lake Oku - CM-v2-02")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("Cameroon: Betare-Oya - CM-v2-03" #cm_v2_03): (
 				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm3_betare_oya","Cameroon: Betare-Oya - CM-v2-03")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("Cameroon: Abong-Mbang - CM-v2-04" #cm_v2_04): (
 				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm4_abong_mbang","Cameroon: Abong-Mbang - CM-v2-40")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("Cameroon: Campo-Ma'an / Kribi coast - CM-v2-05" #cm_v2_05): (
 				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm5_campo_man_kribi_coast","Cameroon: Campo-Ma'an / Kribi coast - CM-v2-05")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("Cameroon: Touboro - CM-v2-6" #cm_v2_06): (
 				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm6_touboro","Cameroon: Touboro - CM-v2-6")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("Cameroon: Foumban - Noun plain - CM-v2-07" #cm_v2_07): (
 				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm7_foumban_noun_plain","Cameroon: Foumban - Noun plain - CM-v2-07")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("Cameroon: Deng-Deng area - CM-v2-08" #cm_v2_08): (
 				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm8_deng_deng_area","Cameroon: Deng-Deng area - CM-v2-08")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("Cameroon: Mbankomo - Mefou - CM-v2-09" #cm_v2_09): (
 				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm9","Cameroon: CM-v2-09")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("Cameroon: Banyo - Tignere plateau - CM-v2-10" #cm_v2_10): (
 				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm10_banyo_tignere_plateau","Cameroon: Banyo - Tignere plateau - CM-v2-10")
@@ -836,7 +836,6 @@ action main:
 				disable_ctxs("esa.aries.contexts.slovakia_4326_10m_2024_sl20_region_of_banska_bystrica","Slovakia: Region of Banská Bystrica - SL_v2_20")
 				activate_eu
 			)	
-			
 		) :name "Slovakia" #slovakia					
 		(
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
@@ -849,83 +848,83 @@ action main:
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("South Africa: Cape Agulhas Local Municipality, Overberg District Municipality, Western Cape - SA_v2_01" #sa_v2_01): (
 				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa1_cape_agulhas_local_municipality__overberg_district_municipality__western_cape","South Africa: Cape Agulhas Local Municipality, Overberg District Municipality, Western Cape - SA_v2_01")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("South Africa: Cederberg Local Municipality, West Coast District Municipality, Western Cape - SA_v2_02" #sa_v2_02): (
 				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa2_cederberg_local_municipality__west_coast_district_municipality__western_cape","South Africa: Cederberg Local Municipality, West Coast District Municipality, Western Cape - SA_v2_02")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("South Africa: Cape Town Ward 84, City of Cape Town, Western Cape - SA_v2_03" #sa_v2_03): (
 				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa3_cape_town_ward_84__city_of_cape_town__western_cape","South Africa: Cape Town Ward 84, City of Cape Town, Western Cape - SA_v2_03")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("South Africa: George, Western Cape - SA_v2_04" #sa_v2_04): (
 				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa4_george__western_cape","South Africa: George, Western Cape - SA_v2_04")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("South Africa: George, Western Cape - SA_v2_05" #sa_v2_05): (
 				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa5_george__western_cape","South Africa: George, Western Cape - SA_v2_05")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("South Africa: Saldanha Bay Local Municipality, West Coast District Municipality, Western Cape - SA_v2_06" #sa_v2_06): (
 				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa6_saldanha_bay_local_municipality__west_coast_district_municipality__western_cape","South Africa: Saldanha Bay Local Municipality, West Coast District Municipality, Western Cape - SA_v2_06")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("South Africa: Theewaterskloof Local Municipality, Overberg District Municipality, Western Cape - SA_v2_07" #sa_v2_07): (
 				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa7_theewaterskloof_local_municipality__overberg_district_municipality__western_cape","South Africa: Theewaterskloof Local Municipality, Overberg District Municipality, Western Cape - SA_v2_07")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("South Africa: George, Western Cape - SA_v2_08" #sa_v2_08): (
 				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa8_george__western_cape","South Africa: George, Western Cape - SA_v2_08")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("South Africa: George, Western Cape - SA_v2_09" #sa_v2_09): (
 				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa9_george__western_cape","South Africa: George, Western Cape - SA_v2_09")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("South Africa: George, Western Cape - SA_v2_10" #sa_v2_10): (
 				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa10_george__western_cape","South Africa: George, Western Cape - SA_v2_10")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("South Africa: Western Cape - SA_v2_11" #sa_v2_11): (
 				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa11_western_cape","South Africa: Western Cape - SA_v2_11")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("South Africa: Overstrand Local Municipality, Overberg District Municipality, Western Cape - SA_v2_12" #sa_v2_12): (
 				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa12_overstrand_local_municipality__overberg_district_municipality__western_cape","South Africa: Overstrand Local Municipality, Overberg District Municipality, Western Cape - SA_v2_12")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("South Africa: Western Cape - SA_v2_13" #sa_v2_13): (
 				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa13_western_cape","South Africa: Western Cape - SA_v2_13")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("South Africa: Overstrand Local Municipality, Overberg District Municipality, Western Cape - SA_v2_14" #sa_v2_14): (
 				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa14_overstrand_local_municipality__overberg_district_municipality__western_cape","South Africa: Overstrand Local Municipality, Overberg District Municipality, Western Cape - SA_v2_14")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("South Africa: Overstrand Local Municipality, Overberg District Municipality, Western Cape - SA_v2_15" #sa_v2_15): (
 				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa15_overstrand_local_municipality__overberg_district_municipality__western_cape","South Africa: Overstrand Local Municipality, Overberg District Municipality, Western Cape - SA_v2_15")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("South Africa: Swartland Local Municipality, West Coast District Municipality, Western Cape - SA_v2_16" #sa_v2_16): (
 				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa16_swartland_local_municipality__west_coast_district_municipality__western_cape","South Africa: Swartland Local Municipality, West Coast District Municipality, Western Cape - SA_v2_16")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("South Africa: George, Western Cape - SA_v2_17" #sa_v2_17): (
 				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa17_george__western_cape","South Africa: George, Western Cape - SA_v2_17")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("South Africa: Prince Albert Local Municipality, Central Karoo District Municipality, Western Cape - SA_v2_18" #sa_v2_18): (
 				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa18_prince_albert_local_municipality__central_karoo_district_municipality__western_cape","South Africa: Prince Albert Local Municipality, Central Karoo District Municipality, Western Cape - SA_v2_18")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("South Africa: George, Western Cape - SA_v2_19" #sa_v2_19): (
 				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa19_george__western_cape","South Africa: George, Western Cape - SA_v2_19")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("SA_v2_20" #sa_v2_20): (
 				disable_ctxs("esa.aries.contexts.southafrica_4326_30m_2024_sa20","South Africa: SA_v2_20")
-				activate_noneu
+				activate_african
 			)
 			separator(:empty)
 			label(#LL2_CONTEXTS width="100%" fsize="0.95em" :left)
@@ -935,13 +934,12 @@ action main:
 //			)
 			checkbutton("South Africa: Overstrand Local Municipality, Overberg District Municipality, Western Cape - Grootbos SA2" #sa2): (
 				disable_ctxs("cu_priority_areas_contexts.south_africa_grootbos_sa2_overstrand_local_municipality__overberg_district_municipality__western_cape","South Africa: Overstrand Local Municipality, Overberg District Municipality, Western Cape - Grootbos SA2")
-				activate_noneu	
+				activate_african	
 			)
 //			checkbutton("Hottentots mountains SA?" #sa): (
 //				disable_ctxs("","South Africa: Cederberg SA?")
 //				activate_noneu	
 //			)
-	
 		) :name "South Africa" #sa
 		(
 			label(#NATIONAL_CONTEXTS width="100%" fsize="0.95em" :left)
@@ -954,89 +952,89 @@ action main:
 			label(#DRR_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("Uganda: Kyamuswa, Kalangala - UG_v2_01" #ug_v2_01): (
 				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug1_kyamuswa__kalangala","Uganda: Kyamuswa, Kalangala - UG_v2_01")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("Uganda: Entebbe City, Central Region - UG_v2_02" #ug_v2_02): (
 				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug2_entebbe_city__central_region","Uganda: Entebbe City, Central Region - UG_v2_02")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("Uganda: Buvuma - UG_v2_03" #ug_v2_03): (
 				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug3_buvuma","Uganda: Buvuma - UG_v2_03")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("Uganda: Eastern Region, Namayingo - UG_v2_04" #ug_v2_04): (
 				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug4_eastern_region__namayingo","Uganda: Eastern Region, Namayingo - UG_v2_04")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("Uganda: Kilibi, Koboko - UG_v2_05" #ug_v2_05): (
 				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug5_kilibi__koboko","Uganda: Kilibi, Koboko - UG_v2_05")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("Uganda: Goru, Mpigi - UG_v2_06" #ug_v2_06): (
 				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug6_goru__mpigi","Uganda: Goru, Mpigi - UG_v2_06")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("Uganda: Bilimiti, Zombo - UG_v2_07" #ug_v2_07): (
 				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug7_bilimiti__zombo","Uganda: Bilimiti, Zombo - UG_v2_07")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("Uganda: Kamuri, Rukungiri - UG_v2_08" #ug_v2_08): (
 				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug8_kamuri__rukungiri","Uganda: Kamuri, Rukungiri - UG_v2_08")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("Uganda: Kangoma, Bunyangabu - UG_v2_09" #ug_v2_09): (
 				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug9_kangoma__bunyangabu","Uganda: Kangoma, Bunyangabu - UG_v2_09")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("Uganda: Mbiwe, Hoima - UG_v2_10" #ug_v2_10): (
 				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug10_mbiwe__hoima","Uganda: Mbiwe, Hoima - UG_v2_10")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("Uganda: Buturwa, Rukungiri - UG_v2_11" #ug_v2_11): (
 				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug11_buturwa__rukungiri","Uganda: Buturwa, Rukungiri - UG_v2_11")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("Uganda: Teso East Forest Reserve, Kyotera - UG_v2_12" #ug_v2_12): (
 				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug12_teso_east_forest_reserve__kyotera","Uganda: Teso East Forest Reserve, Kyotera - UG_v2_12")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("Uganda: Kyabakwerere, Kamwenge - UG_v2_13" #ug_v2_13): (
 				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug13_kyabakwerere__kamwenge","Uganda: Kyabakwerere, Kamwenge - UG_v2_13")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("Uganda: Kiyombe, Nyagatare District, Eastern Province - UG_v2_14" #ug_v2_14): (
 				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug14_kiyombe__nyagatare_district__eastern_province","Uganda: Kiyombe, Nyagatare District, Eastern Province - UG_v2_14")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("Uganda: Kikube, Masindi - UG_v2_15" #ug_v2_15): (
 				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug15_kikube__masindi","Uganda: Kikube, Masindi - UG_v2_15")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("Uganda: Namba, Bugisa sub-region, Namisindwa - UG_v2_16" #ug_v2_16): (
 				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug16_namba__bugisa_sub_region__namisindwa","Uganda: Namba, Bugisa sub-region, Namisindwa - UG_v2_16")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("Uganda: Nsozi, Kikuube - UG_v2_17" #ug_v2_17): (
 				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug17_nsozi__kikuube","Uganda: Nsozi, Kikuube - UG_v2_17")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("Uganda: Kamusenene, Mubende - UG_v2_18" #ug_v2_18): (
 				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug18_kamusenene__mubende","Uganda: Kamusenene, Mubende - UG_v2_18")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("Uganda: Kasyoha Kitomi Fr, Buhweju - UG_v2_19" #ug_v2_19): (
 				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug19_kasyoha_kitomi_fr__buhweju","Uganda: Kasyoha Kitomi Fr, Buhweju - UG_v2_19")
-				activate_noneu
+				activate_african
 			)
 			checkbutton("Uganda: Kikuube - UG_v2_20" #ug_v2_20): (
 				disable_ctxs("esa.aries.contexts.uganda_4326_30m_2024_ug20_kikuube","Uganda: Kikuube - UG_v2_20")
-				activate_noneu
+				activate_african
 			)
 			separator(:empty)
 			label(#LL2_CONTEXTS width="100%" fsize="0.95em" :left)
 			checkbutton("Uganda: Kinyanga, Masindi - Bugungu UG3" #ug3): (
 				disable_ctxs("cu_priority_areas_contexts.uganda_bugungu_ug3_kinyanga__masindi","Uganda: Kinyanga, Masindi - Bugungu UG3")
-				activate_noneu
+				activate_african
 			)
 		) :name "Uganda" #uganda
 		(	
@@ -1144,6 +1142,8 @@ action main:
 			separator("Query Ecosystem Types according to:" :iconname "sprout-outline" )
 			(
 				label(#ML_RESULTS width="100%" fsize="0.95em" :left)
+					// Default IUCN GET V330 ML products (not used for African contexts).
+					(
 					checkbutton("Machine Learning (IUCN GET) results" #noneu_mlr :tooltip "Machine Learning (IUCN GET) results"): (
 						alert("This model is computed on demand and may take up to a few hours to process.<br/>If your results don't appear immediately, the computation is running in the background.")
 						submit(esa.aries.ecosystem_extent.ecosystem_type_iucn_get_level3_machine_learning)
@@ -1159,6 +1159,29 @@ action main:
 						submit(esa.aries.ecosystem_extent.ecosystem_type_iucn_get_level3_machine_learning)
 						submit(esa.aries.ecosystem_extent_table.natural_ecosystem_extent_iucn_get_machine_learning_net_change)
 					)
+					
+						separator(:empty)
+						label("Confusion matrix validation (IUCN GET ML)" width="100%" fsize="0.95em" :left)
+						checkbutton("Onsite Generate Confusion Matrix" #conf_matrix_onsite_noneu_ml):
+							conf_matrix_request("validation_type:Onsite", "typology:IUCNGET", "algorithm:ML")
+						checkbutton("Offsite Generate Confusion Matrix" #conf_matrix_offsite_noneu_ml):
+							conf_matrix_request("validation_type:Offsite", "typology:IUCNGET", "algorithm:ML")
+					) :hidden #nonafrican_ml_obs
+					// Africa-specific V331 ML product. Shared IUCN GET RB/reference results remain below.
+					(
+						checkbutton("Machine Learning (IUCN GET - Africa V331) results" #african_mlr :tooltip "African Machine Learning IUCN GET V331 results"): (
+							alert("This model is computed on demand and may take up to a few hours to process.<br/>If your results do not appear immediately, the computation is running in the background.")
+							submit(esa.aries.ecosystem_extent.ecosystem_type_iucn_get_level3_african_machine_learning)
+						)
+						separator(:empty)
+						label("Confusion matrix validation (IUCN GET Africa V331 ML)" width="100%" fsize="0.95em" :left)
+						// Africa and other non-EU ML send the same request metadata.
+						// Confirm with NiFi whether space:true alone identifies V331 correctly.
+						checkbutton("Onsite Generate Confusion Matrix" #conf_matrix_onsite_african_ml):
+							conf_matrix_request("validation_type:Onsite", "typology:IUCNGET", "algorithm:ML")
+						checkbutton("Offsite Generate Confusion Matrix" #conf_matrix_offsite_african_ml):
+							conf_matrix_request("validation_type:Offsite", "typology:IUCNGET", "algorithm:ML")
+					) :hidden #african_ml_obs
 					
 					separator(:empty)
 				label(#RB_RESULTS width="100%" fsize="0.95em" :left)					
@@ -1177,6 +1200,26 @@ action main:
 						submit(esa.aries.ecosystem.naturalness.natural_ecosystem_extent_iucn_get_rule_based)
 						submit(esa.aries.ecosystem.naturalness.gbf_indicator_a2_natural_ecosystem_percentage_iucn_get_rule_based_static) 
 					)
+					
+					// Standard non-EU Rule-Based confusion matrix validation.
+					(
+						separator(:empty)
+						label("Confusion matrix validation (IUCN GET RB)" width="100%" fsize="0.95em" :left)
+						checkbutton("Onsite Generate Confusion Matrix" #conf_matrix_onsite_noneu_rb):
+							conf_matrix_request("validation_type:Onsite", "typology:IUCNGET", "algorithm:RB")
+						checkbutton("Offsite Generate Confusion Matrix" #conf_matrix_offsite_noneu_rb):
+							conf_matrix_request("validation_type:Offsite", "typology:IUCNGET", "algorithm:RB")
+					) :hidden #nonafrican_rb_validation_obs
+
+					// African contexts share the same RB model but have a separate UI group.
+					(
+						separator(:empty)
+						label("Confusion matrix validation (IUCN GET Africa RB)" width="100%" fsize="0.95em" :left)
+						checkbutton("Onsite Generate Confusion Matrix" #conf_matrix_onsite_african_rb):
+							conf_matrix_request("validation_type:Onsite", "typology:IUCNGET", "algorithm:RB")
+						checkbutton("Offsite Generate Confusion Matrix" #conf_matrix_offsite_african_rb):
+							conf_matrix_request("validation_type:Offsite", "typology:IUCNGET", "algorithm:RB")
+					) :hidden #african_rb_validation_obs
 					
 					separator(:empty)
 				label(#REF_DATA width="100%" fsize="0.95em" :left)
@@ -1209,23 +1252,12 @@ action main:
 						submit(esa.aries.ecosystem.naturalness.natural_ecosystem_extent_eunis) 
 					)	
 					
-					checkbutton("Onsite Generate Confusion Matrix"  #conf_matrix_onsite_eunis_ml): (
-						request(
-							"endpoint:https://nifi-api.integratedmodelling.org",
-							"validation_type:Onsite",
-							"typology:EUNIS",
-							"algorithm:ML",
-							"space:true") : "REQUEST_SENT" -> alert(["Confusion Matrix Generation Started"])conf_matrix_request()
-						)
-						
-					checkbutton("Offsite Generate Confusion Matrix"  #conf_matrix_offiste_eunis_ml): (
-						request(
-							"endpoint:https://nifi-api.integratedmodelling.org",
-							"validation_type:Offsite",
-							"typology:EUNIS",
-							"algorithm:ML",
-							"space:true") : "REQUEST_SENT" -> alert(["Confusion Matrix Generation Started"])conf_matrix_request()
-						)										
+					separator(:empty)
+					label("Confusion matrix validation (EUNIS ML)" width="100%" fsize="0.95em" :left)
+					checkbutton("Onsite Generate Confusion Matrix" #conf_matrix_onsite_eunis_ml):
+						conf_matrix_request("validation_type:Onsite", "typology:EUNIS", "algorithm:ML")
+					checkbutton("Offsite Generate Confusion Matrix" #conf_matrix_offsite_eunis_ml):
+						conf_matrix_request("validation_type:Offsite", "typology:EUNIS", "algorithm:ML")
 					
 					separator(:empty)
 				label(#RB_RESULTS width="100%" fsize="0.95em" :left)					
@@ -1276,6 +1308,11 @@ action main:
 		button("EUNIS (Machine Learning)"): website_eunis_ml
 	):hidden #eu_computation_links
 	(
+		label("Use the links below to check if your tile is already computed or currently generating: " width="100%" fsize="0.95em" :left)
+		button("IUCN GET (African Machine Learning V331)"): website_iucnget_african_ml
+		button("IUCN GET (Rule-Based)"): website_iucnget_rb
+	):hidden #african_computation_links
+	(
 		label("Which result are you interested in?" width="100%" fsize="0.95em" :left)
 		
 		(checkbutton("Rule-Based"): submit(esa.aries.contexts_national.type_of_rule_based_classification)	
@@ -1296,21 +1333,58 @@ action main:
 //		
 	):hidden #national_queries
 	
+		
+
+	// Reusable confusion matrix action. Pass complete key:value argument strings.
+	// The request service automatically sends the selected context geometry with space:true.
+	action conf_matrix_request(validation_type, typology, algorithm): (
+		request(
+			"endpoint:https://nifi-api.integratedmodelling.org",
+			validation_type,
+			typology,
+			algorithm,
+			"space:true"
+		) : (
+			"REQUEST_SENT" -> alert("Confusion Matrix Generation Started")
+			"REQUEST_ERROR" -> alert("Confusion Matrix Request Failed")
+		)
+	)
 	
 	action activate_noneu: (
-//		eu_obs.hide
-//    	eu_computation_links.hide	
+		eu_obs.hide
 		noneu_obs.show
+		african_ml_obs.hide
+		nonafrican_ml_obs.show
+		african_rb_validation_obs.hide
+		nonafrican_rb_validation_obs.show
+		eu_computation_links.hide
+		african_computation_links.hide
 		noneu_computation_links.show
-		request(
-				"endpoint:https://nifi-api.integratedmodelling.org",
-				"space:true") : "REQUEST_SENT" -> alert(["Confusion Matrix Generation Started"])
+	)
+
+	// African contexts share the IUCN GET RB and reference controls,
+	// but use the Africa-specific V331 ML result and processing collection.
+	action activate_african: (
+		eu_obs.hide
+		noneu_obs.show
+		nonafrican_ml_obs.hide
+		african_ml_obs.show
+		nonafrican_rb_validation_obs.hide
+		african_rb_validation_obs.show
+		eu_computation_links.hide
+		noneu_computation_links.hide
+		african_computation_links.show
 	)
 	
 	action activate_eu: (
-//	    noneu_obs.hide
-//	    noneu_computation_links.hide    
+		noneu_obs.hide
 		eu_obs.show
+		african_ml_obs.hide
+		nonafrican_ml_obs.hide
+		african_rb_validation_obs.hide
+		nonafrican_rb_validation_obs.hide
+		noneu_computation_links.hide
+		african_computation_links.hide
 		eu_computation_links.show
 	)
 	
@@ -1344,11 +1418,15 @@ action main:
 		national_rb_option.hide
 		noneu_download_options.hide
 		national_download_single.hide
-//    	noneu_obs.hide
-//    	eu_obs.hide
-//
-//    	noneu_computation_links.hide
-//    	eu_computation_links.hide			
+		noneu_obs.hide
+		eu_obs.hide
+		african_ml_obs.hide
+		nonafrican_ml_obs.hide
+		african_rb_validation_obs.hide
+		nonafrican_rb_validation_obs.hide
+		noneu_computation_links.hide
+		eu_computation_links.hide
+		african_computation_links.hide
 		context(:reset)
 		reset(:wait)
 	)
@@ -1359,6 +1437,9 @@ action website_eunis_ml:
 @modal(width=1100, height=650, title="IUCN GET (Machine Learning)")
 action website_iucnget_ml:
 	html("https://esa-weed-project.github.io/openeo_jobdb_viewer/#url=https%3A%2F%2Fcatalogue.weed.apex.esa.int%2Fcollections%2FMachineLearning-IUCNGET-PROBA-V330-jobdb&refreshIntervalSeconds=30")
+@modal(width=1100, height=650, title="IUCN GET (African Machine Learning V331)")
+action website_iucnget_african_ml:
+	html("https://catalogue.weed.apex.esa.int/collections/IUCNGET-V331-MECE")
 @modal(width=1100, height=650, title="IUCN GET (Rule-based)")
 action website_iucnget_rb:
 	html("https://esa-weed-project.github.io/openeo_jobdb_viewer/#url=https%3A%2F%2Fcatalogue.weed.apex.esa.int%2Fcollections%2FRuleBased-EXTENT-V502-jobdb&refreshIntervalSeconds=30")
