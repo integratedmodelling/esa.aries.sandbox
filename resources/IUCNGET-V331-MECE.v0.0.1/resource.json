@@ -1,0 +1,33 @@
+{
+  "urn" : "local:alessio.bulckaen:esa.aries.sandbox:IUCNGET-V331-MECE",
+  "version" : "0.0.1",
+  "adapterType" : "stac",
+  "localPath" : "esa.aries.sandbox/resources/IUCNGET-V331-MECE.v0.0.1",
+  "geometry" : "s2{bbox=[9.180127988025276 32.460479842254486 -34.694985514712634 4.161608286076171],proj=EPSG:4326}",
+  "projectName" : "esa.aries.sandbox",
+  "localName" : "IUCNGET-V331-MECE",
+  "type" : "NUMBER",
+  "resourceTimestamp" : 1797612087898,
+  "metadata" : {
+    "dc:comment" : "This is the STAC metadata for the openEO job 'j-2612031341274087bdff9b781c41c7b0'",
+    "dc:url" : "https://catalogue.weed.apex.esa.int/collections/IUCNGET-V331-MECE"
+  },
+  "parameters" : {
+    "collection" : "https://catalogue.weed.apex.esa.int/collections/IUCNGET-V331-MECE",
+    "band" : "0",
+    "asset" : "openEO",
+    "s3EndpointUrl" : "https://s3.waw4-1.cloudferro.com",
+    "collectionId" : "IUCNGET-V331-MECE"
+  },
+  "localPaths" : [ ],
+  "history" : [ ],
+  "notifications" : [ ],
+  "attributes" : [ ],
+  "spatialExtent" : null,
+  "dependencies" : null,
+  "outputs" : null,
+  "categorizables" : [ ],
+  "codelists" : [ ],
+  "availability" : null,
+  "exportFormats" : { }
+}
