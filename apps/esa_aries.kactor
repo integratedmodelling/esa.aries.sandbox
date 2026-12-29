@@ -59,7 +59,7 @@ action main:
 				activate_noneu
 			)
 			checkbutton("Cameroon: Mbankomo - Mefou - CM-v2-09" #cm_v2_09): (
-				disable_ctxs("esa.aries.contexts.cameroon_4326_30m_2024_cm9","Cameroon: CM-v2-09")
+				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_2024_cm9","Cameroon: CM-v2-09")
 				activate_noneu
 			)
 			checkbutton("Cameroon: Banyo - Tignere plateau - CM-v2-10" #cm_v2_10): (
@@ -85,6 +85,14 @@ action main:
 			checkbutton("Cameroon: Lagdo Lake (Benoue) - CM-v2-15" #cm_v2_15): (
 				disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm15_lagdo_lake","Cameroon: Lagdo Lake (Benoue) - CM-v2-15")
 				activate_noneu
+			)
+			checkbutton("Cameroon: Manouka Island Estaury" #cm_v2_16): (
+			    disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm16_manouka_island_estuary", "Cameroon: Manouka Island Estaury")
+			    activate_noneu
+			)
+			checkbutton("Cameroon: Tissongo Lake" #cm_v2_17): (
+			    disable_ctxs("esa.aries.contexts.cameroon_32633_30m_cm17_tissongo_lake", "Cameroon: Tissongo Lake")
+			    activate_noneu
 			)	
 		) :name "Cameroon" #cameroon	
 		
